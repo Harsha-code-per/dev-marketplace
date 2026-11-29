@@ -6,7 +6,7 @@
     "autoclip-mcp": {
       "command": "uvx",
       "args": [
-        "autoclip-mcp==1.5.7.post1"
+        "autoclip-mcp==1.6.3"
       ]
     }
   }

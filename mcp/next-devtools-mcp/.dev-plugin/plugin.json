@@ -1,0 +1,14 @@
+{
+  "name": "next-devtools-mcp",
+  "description": "Next.js development tools MCP server with stdio transport",
+  "license": "MIT",
+  "mcpServers": {
+    "next-devtools-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "next-devtools-mcp@0.3.6"
+      ]
+    }
+  }
+}

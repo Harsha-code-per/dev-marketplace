@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@muvon/octocode@0.30.0"
+        "@muvon/octocode@0.30.2"
       ]
     }
   }

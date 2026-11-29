@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "docker.io/wholelottahoopla/mcp-js:0.22.0"
+        "docker.io/wholelottahoopla/mcp-js:0.23.2"
       ]
     }
   }

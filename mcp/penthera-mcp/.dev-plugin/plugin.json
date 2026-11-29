@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "penthera@2.4.0"
+        "penthera@2.5.0"
       ]
     }
   }

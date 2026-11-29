@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "hig-mcp@0.2.3"
+        "hig-mcp@0.2.4"
       ]
     }
   }

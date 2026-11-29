@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "dembrandt@0.42.0"
+        "dembrandt@0.43.0"
       ]
     }
   }

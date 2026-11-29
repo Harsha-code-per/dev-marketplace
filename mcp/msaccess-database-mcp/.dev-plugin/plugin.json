@@ -1,0 +1,13 @@
+{
+  "name": "msaccess-database-mcp",
+  "description": "Read and edit Microsoft Access databases (.accdb/.mdb) - forms, VBA, tables, queries. Windows.",
+  "license": "MIT",
+  "mcpServers": {
+    "msaccess-database": {
+      "command": "uvx",
+      "args": [
+        "mcp-msaccess-database==0.7.66"
+      ]
+    }
+  }
+}
