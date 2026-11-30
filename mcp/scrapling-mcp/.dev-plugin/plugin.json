@@ -6,7 +6,7 @@
     "scrapling": {
       "command": "uvx",
       "args": [
-        "scrapling==0.5.1"
+        "scrapling==0.5.2"
       ]
     }
   }

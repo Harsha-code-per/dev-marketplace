@@ -6,7 +6,7 @@
     "financetoolkit": {
       "command": "uvx",
       "args": [
-        "financetoolkit==2.4.0"
+        "financetoolkit==2.4.1"
       ]
     }
   }

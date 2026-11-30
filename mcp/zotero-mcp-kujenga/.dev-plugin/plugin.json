@@ -6,7 +6,7 @@
     "zotero-mcp": {
       "command": "uvx",
       "args": [
-        "zotero-mcp==0.3.1"
+        "zotero-mcp==0.3.2"
       ]
     }
   }

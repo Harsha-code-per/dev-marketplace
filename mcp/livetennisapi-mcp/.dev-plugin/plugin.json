@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "livetennisapi-mcp@1.6.5"
+        "livetennisapi-mcp@1.7.0"
       ]
     }
   }

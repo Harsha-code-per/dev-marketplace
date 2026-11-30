@@ -1,0 +1,13 @@
+{
+  "name": "ippon-mcp",
+  "description": "Ask local decision models on your Mac and get every answer's probability",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "ippon": {
+      "command": "uvx",
+      "args": [
+        "ippon==0.3.0"
+      ]
+    }
+  }
+}

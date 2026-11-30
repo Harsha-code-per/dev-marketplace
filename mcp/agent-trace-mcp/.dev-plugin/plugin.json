@@ -6,7 +6,7 @@
     "agent-trace": {
       "command": "uvx",
       "args": [
-        "agent-strace==0.128.0"
+        "agent-strace==0.129.0"
       ]
     }
   }

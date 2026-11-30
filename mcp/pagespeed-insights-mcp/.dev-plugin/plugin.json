@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "pagespeed-insights-mcp@2.2.0"
+        "pagespeed-insights-mcp@2.5.0"
       ]
     }
   }

@@ -1,0 +1,14 @@
+{
+  "name": "easyeda-pro-mcp",
+  "description": "MCP server and EasyEDA Pro extension bridge for live project assistance.",
+  "license": "MIT",
+  "mcpServers": {
+    "easyeda-pro-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@vlabsoft/easyeda-pro-mcp@1.0.2"
+      ]
+    }
+  }
+}

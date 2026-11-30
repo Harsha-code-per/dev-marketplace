@@ -1,13 +1,13 @@
 {
   "name": "xenon-widgets-mcp",
-  "description": "Build widgets for the Xenon dashboard: SDK reference, install, runtime errors, tile screenshots.",
+  "description": "Widgets, themes and animated backgrounds for the Xenon dashboard: SDK, install, errors, screenshots.",
   "license": "NOASSERTION",
   "mcpServers": {
     "xenon-widgets": {
       "command": "npx",
       "args": [
         "-y",
-        "xenon-mcp@1.1.0"
+        "xenon-mcp@1.2.0"
       ]
     }
   }
