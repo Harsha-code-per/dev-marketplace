@@ -290,9 +290,18 @@ function pluginSource(source: any, repo: string) {
 
 async function main() {
   console.log("Collecting candidates")
-  const pluginRepos = (await Promise.all(PLUGIN_TOPICS.map((topic) => searchRepos(`topic:${topic} stars:>=${MIN_STARS}`)))).flat()
-  const skillRepos = (await Promise.all(SKILL_TOPICS.map((topic) => searchRepos(`topic:${topic} stars:>=${MIN_STARS}`)))).flat()
-  const marketplaceRepos = await searchMarketplaceFiles()
+  // One search at a time: run together, they spent the search allowance before code search began, and the
+  // build failed on HTTP 429 most days.
+  const pluginRepos: string[] = []
+  for (const topic of PLUGIN_TOPICS) pluginRepos.push(...(await searchRepos(`topic:${topic} stars:>=${MIN_STARS}`)))
+  const skillRepos: string[] = []
+  for (const topic of SKILL_TOPICS) skillRepos.push(...(await searchRepos(`topic:${topic} stars:>=${MIN_STARS}`)))
+  // If code search is still refused, the repos the last index found stand in, so a busy day doesn't empty the list.
+  const marketplaceRepos = await searchMarketplaceFiles().catch(async (error) => {
+    console.log(`  code search failed (${error.message}); using the repos from the last index`)
+    const last = await Bun.file(path.join(ROOT, ".dev-plugin", "marketplace.json")).json().catch(() => ({ plugins: [] }))
+    return [...new Set((last.plugins as { metadata?: { repo?: string } }[]).flatMap((item) => item.metadata?.repo ?? []))]
+  })
   const servers = await registry()
   console.log(`  ${pluginRepos.length} plugin, ${skillRepos.length} skill, ${marketplaceRepos.length} marketplace repos; ${servers.length} MCP servers`)
 
