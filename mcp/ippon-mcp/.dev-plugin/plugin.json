@@ -6,7 +6,7 @@
     "ippon": {
       "command": "uvx",
       "args": [
-        "ippon==0.3.0"
+        "ippon==0.3.2"
       ]
     }
   }

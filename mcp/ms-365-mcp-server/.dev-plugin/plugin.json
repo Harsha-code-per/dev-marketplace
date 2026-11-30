@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@softeria/ms-365-mcp-server@0.193.3"
+        "@softeria/ms-365-mcp-server@0.195.0"
       ]
     }
   }
