@@ -6,7 +6,7 @@
     "ableton-live-mcp": {
       "command": "uvx",
       "args": [
-        "mcp-server-ableton-live==2.0.0"
+        "mcp-server-ableton-live==2.0.1"
       ]
     }
   }

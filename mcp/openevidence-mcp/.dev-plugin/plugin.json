@@ -1,0 +1,14 @@
+{
+  "name": "openevidence-mcp",
+  "description": "Unofficial MCP server connecting OpenEvidence to AI agents via authenticated browser sessions",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "openevidence-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "openevidence-mcp@0.2.1"
+      ]
+    }
+  }
+}

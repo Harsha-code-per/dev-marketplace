@@ -6,7 +6,7 @@
     "handle-mcp": {
       "command": "uvx",
       "args": [
-        "handle-mcp==1.12.1"
+        "handle-mcp==1.13.0"
       ]
     }
   }

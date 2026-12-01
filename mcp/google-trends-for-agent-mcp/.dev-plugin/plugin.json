@@ -1,0 +1,14 @@
+{
+  "name": "google-trends-for-agent-mcp",
+  "description": "Google Trends MCP server with calibrated daily search volume via 59 Google Ads anchors.",
+  "license": "MIT",
+  "mcpServers": {
+    "google-trends-for-agent": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "google-trends-for-agent@0.2.53"
+      ]
+    }
+  }
+}

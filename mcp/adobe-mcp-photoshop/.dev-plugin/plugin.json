@@ -1,0 +1,14 @@
+{
+  "name": "adobe-mcp-photoshop",
+  "description": "Drive Adobe Photoshop from any MCP client: layers, selections, adjustments, type and export.",
+  "license": "MIT",
+  "mcpServers": {
+    "adobe-mcp-photoshop": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "adobe-mcp-photoshop@0.1.0"
+      ]
+    }
+  }
+}

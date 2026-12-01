@@ -1,0 +1,13 @@
+{
+  "name": "sugar-memory-mcp",
+  "description": "Local-first shared memory for AI coding agents: search, store and recall project knowledge.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "sugar-memory": {
+      "command": "uvx",
+      "args": [
+        "sugarai==3.11.4"
+      ]
+    }
+  }
+}

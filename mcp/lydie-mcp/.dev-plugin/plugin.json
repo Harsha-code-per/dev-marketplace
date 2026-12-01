@@ -1,0 +1,11 @@
+{
+  "name": "lydie-mcp",
+  "description": "Search, read and edit the pages and databases in your Lydie workspace, and leave notes beside them.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "lydie": {
+      "type": "http",
+      "url": "https://api.lydie.co/mcp"
+    }
+  }
+}

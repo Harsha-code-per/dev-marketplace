@@ -1,0 +1,14 @@
+{
+  "name": "adobe-mcp-aftereffects",
+  "description": "Drive Adobe After Effects from any MCP client: compositions, layers, animation and rendering.",
+  "license": "MIT",
+  "mcpServers": {
+    "adobe-mcp-aftereffects": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "adobe-mcp-aftereffects@0.1.0"
+      ]
+    }
+  }
+}

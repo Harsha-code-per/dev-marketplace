@@ -1,0 +1,20 @@
+{
+  "name": "observatory-mcp",
+  "description": "Ask your AI client about data on your own HealthSave Observatory using a read-only connection.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "observatory": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "HEALTHSAVE_URL",
+        "-e",
+        "HEALTHSAVE_API_KEY",
+        "ghcr.io/umutkeltek/healthsave-observatory:v1.5.4"
+      ]
+    }
+  }
+}

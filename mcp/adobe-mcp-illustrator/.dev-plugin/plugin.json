@@ -1,0 +1,14 @@
+{
+  "name": "adobe-mcp-illustrator",
+  "description": "Drive Adobe Illustrator from any MCP client: artwork, type, colour, effects, data and export.",
+  "license": "MIT",
+  "mcpServers": {
+    "adobe-mcp-illustrator": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "adobe-mcp-illustrator@0.9.1"
+      ]
+    }
+  }
+}

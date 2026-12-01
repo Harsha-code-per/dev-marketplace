@@ -1,0 +1,13 @@
+{
+  "name": "kitsune-mcp",
+  "description": "Let your coding agent use the Firefox, Zen, or LibreWolf browser you already have open.",
+  "license": "MIT",
+  "mcpServers": {
+    "kitsune": {
+      "command": "uvx",
+      "args": [
+        "kitsune-browser-mcp==0.8.3"
+      ]
+    }
+  }
+}

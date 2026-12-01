@@ -1,0 +1,14 @@
+{
+  "name": "adobe-mcp-premiere",
+  "description": "Drive Adobe Premiere Pro from any MCP client: projects, sequences, timeline edits, effects, export.",
+  "license": "MIT",
+  "mcpServers": {
+    "adobe-mcp-premiere": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "adobe-mcp-premiere@0.2.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "d365fo-mcp-server",
+  "description": "X++ code intelligence for Dynamics 365 F&O: search, object info, codegen, build and BP check.",
+  "license": "MIT",
+  "mcpServers": {
+    "d365fo-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "d365fo-mcp@1.26.2"
+      ]
+    }
+  }
+}

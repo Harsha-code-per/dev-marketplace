@@ -6,7 +6,7 @@
     "wechat-devtools-mcp": {
       "command": "uvx",
       "args": [
-        "wechat-devtools-mcp==0.9.22"
+        "wechat-devtools-mcp==0.9.25"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mroffice-mcp@0.1.0"
+        "mroffice-mcp@0.2.0"
       ]
     }
   }

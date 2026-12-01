@@ -1,0 +1,14 @@
+{
+  "name": "adobe-mcp-indesign",
+  "description": "Drive Adobe InDesign from any MCP client: 135+ tools for layout, styles, books and PDF export.",
+  "license": "MIT",
+  "mcpServers": {
+    "adobe-mcp-indesign": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "adobe-mcp-indesign@2.5.0"
+      ]
+    }
+  }
+}
