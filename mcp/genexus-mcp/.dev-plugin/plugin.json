@@ -1,0 +1,14 @@
+{
+  "name": "genexus-mcp",
+  "description": "Read, edit, and analyze GeneXus 18 KB objects from Claude, Cursor, and AI agents.",
+  "license": "MIT",
+  "mcpServers": {
+    "genexus": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "genexus-mcp@2.0.4"
+      ]
+    }
+  }
+}

@@ -6,7 +6,7 @@
     "flameox": {
       "command": "uvx",
       "args": [
-        "flameox==0.2.9"
+        "flameox==0.2.10"
       ]
     }
   }

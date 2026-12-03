@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "argonctl@2.13.2"
+        "argonctl@2.13.3"
       ]
     }
   }

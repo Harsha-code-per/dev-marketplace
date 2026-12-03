@@ -1,0 +1,13 @@
+{
+  "name": "hermit-crm-mcp",
+  "description": "A local CRM as Markdown files in git: read and update pipeline, contacts and interactions.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "hermit-crm": {
+      "command": "uvx",
+      "args": [
+        "hermitcrm==1.3.0"
+      ]
+    }
+  }
+}

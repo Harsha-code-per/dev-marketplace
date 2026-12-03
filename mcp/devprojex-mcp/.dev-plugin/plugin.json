@@ -1,0 +1,14 @@
+{
+  "name": "devprojex-mcp",
+  "description": "Codebase context for AI agents: up to 40% fewer tokens than Repomix. Secrets masked. Live Context.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "devprojex": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "devprojex@5.2.5"
+      ]
+    }
+  }
+}

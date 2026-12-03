@@ -1,0 +1,13 @@
+{
+  "name": "docker-mcp-guardian",
+  "description": "Read-only-by-default Docker MCP server: inspect, logs and gated restarts with secret redaction.",
+  "license": "MIT",
+  "mcpServers": {
+    "docker-mcp-guardian": {
+      "command": "uvx",
+      "args": [
+        "docker-mcp-guardian==0.1.1"
+      ]
+    }
+  }
+}

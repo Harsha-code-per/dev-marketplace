@@ -6,7 +6,7 @@
     "web-algebra": {
       "command": "uvx",
       "args": [
-        "web-algebra==2.0.4"
+        "web-algebra==2.0.6"
       ]
     }
   }

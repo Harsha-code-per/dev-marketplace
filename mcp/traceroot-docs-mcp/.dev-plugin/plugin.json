@@ -1,0 +1,11 @@
+{
+  "name": "traceroot-docs-mcp",
+  "description": "Search and read the traceroot documentation: setup guides, SDK and CLI reference, and API reference.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "traceroot-docs": {
+      "type": "http",
+      "url": "https://traceroot.ai/docs/mcp"
+    }
+  }
+}

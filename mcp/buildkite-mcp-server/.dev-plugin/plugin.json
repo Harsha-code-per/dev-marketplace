@@ -11,7 +11,7 @@
         "--rm",
         "-e",
         "BUILDKITE_API_TOKEN",
-        "docker.io/buildkite/mcp-server:1.39.0"
+        "docker.io/buildkite/mcp-server:1.40.0"
       ]
     }
   }

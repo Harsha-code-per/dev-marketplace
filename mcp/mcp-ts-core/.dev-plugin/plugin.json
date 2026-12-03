@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@cyanheads/mcp-ts-core@0.13.25"
+        "@cyanheads/mcp-ts-core@0.13.26"
       ]
     }
   }

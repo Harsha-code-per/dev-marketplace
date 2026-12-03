@@ -1,0 +1,16 @@
+{
+  "name": "atelier-mcp",
+  "description": "Offline, headless pixel-art editor: draw, animate, inspect, and export sprites and fonts.",
+  "license": "MIT",
+  "mcpServers": {
+    "atelier": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/marmikshah/atelier:0.2.0"
+      ]
+    }
+  }
+}

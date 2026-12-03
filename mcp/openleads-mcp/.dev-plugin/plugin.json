@@ -6,7 +6,7 @@
     "openleads": {
       "command": "uvx",
       "args": [
-        "openleads==5.6.1"
+        "openleads==5.23.1"
       ]
     }
   }

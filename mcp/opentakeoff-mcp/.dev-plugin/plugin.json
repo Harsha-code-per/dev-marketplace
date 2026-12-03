@@ -1,13 +1,13 @@
 {
   "name": "opentakeoff-mcp",
-  "description": "Construction takeoff for AI agents: load plans, set scale, measure, count, export with provenance.",
-  "license": "AGPL-3.0",
+  "description": "Construction takeoff and estimating for your own AI agent, in the OpenTakeoff app on your computer.",
+  "license": "NOASSERTION",
   "mcpServers": {
     "opentakeoff": {
       "command": "npx",
       "args": [
         "-y",
-        "opentakeoff-mcp@0.9.116"
+        "opentakeoff-mcp@1.0.0"
       ]
     }
   }

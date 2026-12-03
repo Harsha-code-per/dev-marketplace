@@ -1,0 +1,11 @@
+{
+  "name": "econumo-mcp",
+  "description": "Personal finance and budgeting: log spending, check where a month stands, plan the next.",
+  "license": "MIT",
+  "mcpServers": {
+    "econumo": {
+      "type": "http",
+      "url": "https://app.econumo.com/mcp"
+    }
+  }
+}

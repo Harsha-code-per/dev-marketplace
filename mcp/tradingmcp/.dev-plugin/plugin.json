@@ -1,0 +1,11 @@
+{
+  "name": "tradingmcp",
+  "description": "Market analysis for AI assistants: quotes, backtests, options, news sentiment, in-chat charts.",
+  "license": "MIT",
+  "mcpServers": {
+    "tradingmcp": {
+      "type": "http",
+      "url": "https://mcp.tradingmcp.ai/mcp"
+    }
+  }
+}

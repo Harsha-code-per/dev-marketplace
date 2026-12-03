@@ -1,0 +1,16 @@
+{
+  "name": "sharp-search-mcp",
+  "description": "Web search and page fetching, passing bot challenges. No config, no API keys.",
+  "license": "MIT",
+  "mcpServers": {
+    "sharp-search": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/belluxx/sharp-search-mcp:1.1.1"
+      ]
+    }
+  }
+}

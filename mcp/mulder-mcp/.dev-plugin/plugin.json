@@ -1,0 +1,16 @@
+{
+  "name": "mulder-mcp",
+  "description": "Local digital forensics and incident response over MCP.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mulder": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/calebevans/mulder-mcp@sha256:bbcc9a72703019e529aa0ce57be1e9579e7ce0112c745d2c88cca05dc9f521f7"
+      ]
+    }
+  }
+}
