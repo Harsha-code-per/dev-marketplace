@@ -11,7 +11,7 @@
         "--rm",
         "-e",
         "WERBOT_SERVER",
-        "ghcr.io/werbot/werbot:v0.2.0"
+        "ghcr.io/werbot/werbot:v1.0.0"
       ]
     }
   }

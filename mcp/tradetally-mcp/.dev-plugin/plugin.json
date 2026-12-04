@@ -1,0 +1,11 @@
+{
+  "name": "tradetally-mcp",
+  "description": "Read-only access to your TradeTally trading journal: performance, trades, P&L, positions, insights.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "tradetally": {
+      "type": "http",
+      "url": "https://tradetally.io/api/mcp"
+    }
+  }
+}

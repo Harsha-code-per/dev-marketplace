@@ -1,0 +1,11 @@
+{
+  "name": "oya-browser-mcp",
+  "description": "Real Chrome for coding agents over MCP: browse, replay playbooks, human takeover, HIPAA & BAA.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "oya-browser": {
+      "type": "http",
+      "url": "https://oyabrowser.com/mcp/pool"
+    }
+  }
+}

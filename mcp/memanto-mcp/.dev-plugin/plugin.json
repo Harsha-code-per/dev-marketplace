@@ -6,7 +6,7 @@
     "memanto": {
       "command": "uvx",
       "args": [
-        "memanto-mcp==0.1.5"
+        "memanto-mcp==0.1.6"
       ]
     }
   }

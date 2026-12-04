@@ -1,14 +1,11 @@
 {
   "name": "memory-mcp",
-  "description": "Persistent memory for an assistant, stored as a knowledge graph of entities and relations",
-  "license": "NOASSERTION",
+  "description": "Cross-session memory for AI agents with a Source Receipt for every memory, over MCP.",
+  "license": "Apache-2.0",
   "mcpServers": {
     "memory": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-memory@2.2.2"
-      ]
+      "type": "http",
+      "url": "https://cairn.ink/api/mcp"
     }
   }
 }

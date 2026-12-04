@@ -6,7 +6,7 @@
     "mesh2cad": {
       "command": "uvx",
       "args": [
-        "mesh2cad==0.35.0"
+        "mesh2cad==0.36.0"
       ]
     }
   }

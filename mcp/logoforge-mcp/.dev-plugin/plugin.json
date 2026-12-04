@@ -1,0 +1,11 @@
+{
+  "name": "logoforge-mcp",
+  "description": "Search 1,000+ brand logos and get clean SVG, React components and shadcn install commands.",
+  "license": "MIT",
+  "mcpServers": {
+    "logoforge": {
+      "type": "http",
+      "url": "https://logoforge.terravidhal.me/mcp"
+    }
+  }
+}

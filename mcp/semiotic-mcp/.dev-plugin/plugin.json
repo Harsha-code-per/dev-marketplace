@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "semiotic@3.15.1"
+        "semiotic@3.15.2"
       ]
     }
   }

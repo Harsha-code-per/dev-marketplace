@@ -1,0 +1,14 @@
+{
+  "name": "b2-mcp",
+  "description": "Official Backblaze B2 MCP server for buckets, files, keys, Object Lock, and S3 storage.",
+  "license": "MIT",
+  "mcpServers": {
+    "b2-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@backblaze-labs/b2-mcp@0.2.3"
+      ]
+    }
+  }
+}

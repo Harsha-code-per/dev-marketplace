@@ -1,13 +1,13 @@
 {
   "name": "dsh-baton-mcp",
-  "description": "Hand tasks from Claude Code, Codex or any MCP client to a local DeepSeek Harness.",
+  "description": "Hand tasks from Claude Code, Codex, Antigravity or any MCP client to a local DeepSeek Harness.",
   "license": "MIT",
   "mcpServers": {
     "dsh-baton": {
       "command": "npx",
       "args": [
         "-y",
-        "dsh-baton-mcp@0.6.19"
+        "dsh-baton-mcp@0.6.20"
       ]
     }
   }

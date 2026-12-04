@@ -1,0 +1,14 @@
+{
+  "name": "swissgroceries-mcp",
+  "description": "Swiss grocery search, promotions, and shopping plans across Migros, Coop, Aldi, Denner, Lidl.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "swissgroceries-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@nicktcode/swissgroceries-mcp@0.1.2"
+      ]
+    }
+  }
+}

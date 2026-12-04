@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@neuledge/context@2.0.2"
+        "@neuledge/context@2.0.3"
       ]
     }
   }

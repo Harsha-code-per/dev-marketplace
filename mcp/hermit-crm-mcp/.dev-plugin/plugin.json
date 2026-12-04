@@ -6,7 +6,7 @@
     "hermit-crm": {
       "command": "uvx",
       "args": [
-        "hermitcrm==1.3.0"
+        "hermitcrm==1.4.0"
       ]
     }
   }

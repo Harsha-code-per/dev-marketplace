@@ -6,7 +6,7 @@
     "docker-mcp-guardian": {
       "command": "uvx",
       "args": [
-        "docker-mcp-guardian==0.1.1"
+        "docker-mcp-guardian==0.3.0"
       ]
     }
   }

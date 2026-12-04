@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "caldav-mcp@2.0.1"
+        "caldav-mcp@2.0.2"
       ]
     }
   }

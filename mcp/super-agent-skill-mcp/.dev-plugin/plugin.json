@@ -1,0 +1,11 @@
+{
+  "name": "super-agent-skill-mcp",
+  "description": "Discover AI agent skills and review version-level evaluation evidence before installing.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "super-agent-skill": {
+      "type": "http",
+      "url": "https://superagentskill.com/api/public/mcp"
+    }
+  }
+}

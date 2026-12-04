@@ -1,0 +1,14 @@
+{
+  "name": "continente-mcp",
+  "description": "Unofficial Continente.pt shopping: search, compare unit prices, read orders and fill the cart.",
+  "license": "MIT",
+  "mcpServers": {
+    "continente-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "continentept-mcp@1.0.0"
+      ]
+    }
+  }
+}

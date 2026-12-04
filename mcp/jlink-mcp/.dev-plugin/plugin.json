@@ -1,0 +1,14 @@
+{
+  "name": "jlink-mcp",
+  "description": "Debug embedded firmware on real hardware: J-Link probes, Cortex-M faults, RTT logs, GDB.",
+  "license": "MIT",
+  "mcpServers": {
+    "jlink-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "jlink-mcp@0.8.0"
+      ]
+    }
+  }
+}
