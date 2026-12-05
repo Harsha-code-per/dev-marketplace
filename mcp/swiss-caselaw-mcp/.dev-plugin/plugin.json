@@ -1,0 +1,11 @@
+{
+  "name": "swiss-caselaw-mcp",
+  "description": "1M+ Swiss court decisions, statutes & doctrine with citation graph (DE/FR/IT). CC0, free, 45 tools.",
+  "license": "MIT",
+  "mcpServers": {
+    "swiss-caselaw": {
+      "type": "http",
+      "url": "https://mcp.opencaselaw.ch"
+    }
+  }
+}

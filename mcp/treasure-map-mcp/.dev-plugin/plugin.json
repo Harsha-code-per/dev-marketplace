@@ -6,7 +6,7 @@
     "treasure-map": {
       "command": "uvx",
       "args": [
-        "tmap-agents==0.2.1"
+        "tmap-agents==0.2.2"
       ]
     }
   }

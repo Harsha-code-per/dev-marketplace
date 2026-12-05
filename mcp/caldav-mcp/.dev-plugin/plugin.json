@@ -1,13 +1,13 @@
 {
   "name": "caldav-mcp",
-  "description": "An MCP server that gives your AI agent the events and tasks of any CalDAV calendar.",
+  "description": "CalDAV MCP server: gives your AI agent the events and tasks of your CalDAV calendars.",
   "license": "MIT",
   "mcpServers": {
     "caldav-mcp": {
       "command": "npx",
       "args": [
         "-y",
-        "caldav-mcp@2.0.2"
+        "caldav-mcp@2.1.0"
       ]
     }
   }

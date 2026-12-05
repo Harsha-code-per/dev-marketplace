@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@modelcontextprotocol/server-everything@2.4.0"
+        "@modelcontextprotocol/server-everything@2.4.1"
       ]
     }
   }

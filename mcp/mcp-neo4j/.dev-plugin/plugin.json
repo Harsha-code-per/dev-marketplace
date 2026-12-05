@@ -1,0 +1,13 @@
+{
+  "name": "mcp-neo4j",
+  "description": "The official Neo4j MCP server",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "mcp": {
+      "command": "uvx",
+      "args": [
+        "neo4j-mcp-server==2.1.2"
+      ]
+    }
+  }
+}

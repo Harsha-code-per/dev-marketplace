@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/beppetemp/cartographer:v0.30.1"
+        "ghcr.io/beppetemp/cartographer:v0.31.0"
       ]
     }
   }

@@ -1,0 +1,14 @@
+{
+  "name": "ordewell-plans-mcp",
+  "description": "Plan coding-agent tasks with Ordewell and read their results. You run the plans yourself.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "ordewell-plans": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ordewell@0.15.5"
+      ]
+    }
+  }
+}

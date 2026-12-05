@@ -1,0 +1,13 @@
+{
+  "name": "chatspatial-mcp",
+  "description": "Schema-enforced spatial transcriptomics analysis with 21 tools and 67 methods via MCP",
+  "license": "MIT",
+  "mcpServers": {
+    "chatspatial": {
+      "command": "uvx",
+      "args": [
+        "chatspatial==1.7.0"
+      ]
+    }
+  }
+}

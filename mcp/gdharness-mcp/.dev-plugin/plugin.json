@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "gdharness@1.4.15"
+        "gdharness@1.4.17"
       ]
     }
   }

@@ -1,0 +1,16 @@
+{
+  "name": "stratavell-mcp",
+  "description": "Local agent memory: archive anything, then search it and read back exact originals.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "stratavell": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/tobiaslogic/stratavell:0.2.1"
+      ]
+    }
+  }
+}

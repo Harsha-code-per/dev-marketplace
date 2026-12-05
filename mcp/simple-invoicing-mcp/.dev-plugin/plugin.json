@@ -1,0 +1,11 @@
+{
+  "name": "simple-invoicing-mcp",
+  "description": "GST invoices, ledgers, stock, payments and GSTR-1 for Indian small businesses. Free, open source.",
+  "license": "MIT",
+  "mcpServers": {
+    "simple-invoicing": {
+      "type": "http",
+      "url": "https://app.gstbill.in/mcp"
+    }
+  }
+}

@@ -6,7 +6,7 @@
     "web-api-mcp": {
       "command": "uvx",
       "args": [
-        "oxylabs-web-api-mcp==0.3.2"
+        "oxylabs-web-api-mcp==0.3.4"
       ]
     }
   }
