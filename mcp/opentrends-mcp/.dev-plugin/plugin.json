@@ -1,0 +1,11 @@
+{
+  "name": "opentrends-mcp",
+  "description": "First-hand AI and tech news: stories merged across outlets, daily digests in 8 languages.",
+  "license": "MIT",
+  "mcpServers": {
+    "opentrends": {
+      "type": "http",
+      "url": "https://api.opentrends.io/mcp"
+    }
+  }
+}

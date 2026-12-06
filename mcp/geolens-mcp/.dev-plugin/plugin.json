@@ -6,7 +6,7 @@
     "geolens": {
       "command": "uvx",
       "args": [
-        "geolens-mcp==1.35.0"
+        "geolens-mcp==1.36.0"
       ]
     }
   }

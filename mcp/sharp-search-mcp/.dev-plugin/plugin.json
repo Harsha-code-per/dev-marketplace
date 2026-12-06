@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/belluxx/sharp-search-mcp:1.1.1"
+        "ghcr.io/belluxx/sharp-search-mcp:1.2.0"
       ]
     }
   }

@@ -1,11 +1,11 @@
 {
   "name": "mcp",
-  "description": "Own, grow and trade portable agent intelligence via TAIP/1 Packs and MCP.",
-  "license": "MIT",
+  "description": "Official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com",
+  "license": "NOASSERTION",
   "mcpServers": {
     "mcp": {
       "type": "http",
-      "url": "https://ex.tetrees.ai/mcp"
+      "url": "https://mcp.quran.ai/"
     }
   }
 }

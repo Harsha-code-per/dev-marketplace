@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "c64bridge@1.7.1"
+        "c64bridge@1.7.2"
       ]
     }
   }

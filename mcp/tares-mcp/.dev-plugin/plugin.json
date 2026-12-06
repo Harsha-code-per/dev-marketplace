@@ -1,0 +1,13 @@
+{
+  "name": "tares-mcp",
+  "description": "Open-source software factory for Claude Code and Codex: from a spec to pull requests merged on main.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "tares": {
+      "command": "uvx",
+      "args": [
+        "tares==2.1.5"
+      ]
+    }
+  }
+}

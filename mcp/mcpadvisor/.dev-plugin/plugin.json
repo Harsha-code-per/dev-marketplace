@@ -1,0 +1,14 @@
+{
+  "name": "mcpadvisor",
+  "description": "Find and compare MCP servers and get installation guidance for your client.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcpadvisor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@xiaohui-wang/mcpadvisor@2.0.0"
+      ]
+    }
+  }
+}

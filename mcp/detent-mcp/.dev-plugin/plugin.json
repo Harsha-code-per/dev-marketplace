@@ -1,0 +1,11 @@
+{
+  "name": "detent-mcp",
+  "description": "Find, read and install Detent React components and AI product screens from your coding agent.",
+  "license": "MIT",
+  "mcpServers": {
+    "detent": {
+      "type": "http",
+      "url": "https://detentui.com/mcp"
+    }
+  }
+}

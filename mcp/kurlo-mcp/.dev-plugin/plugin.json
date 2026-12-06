@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@kurlo/cli@3.3.0"
+        "@kurlo/cli@3.3.1"
       ]
     }
   }

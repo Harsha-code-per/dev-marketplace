@@ -1,0 +1,11 @@
+{
+  "name": "openpremise-mcp",
+  "description": "Formal verification for AI code (Lean 4 + Rust): auth, DB, and post-quantum crypto checks.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "openpremise": {
+      "type": "http",
+      "url": "https://mcp.openpremise.com/mcp"
+    }
+  }
+}
