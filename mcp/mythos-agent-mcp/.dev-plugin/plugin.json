@@ -1,0 +1,14 @@
+{
+  "name": "mythos-agent-mcp",
+  "description": "Open-source AI security agent: SAST, DAST, and policy-as-code over MCP.",
+  "license": "MIT",
+  "mcpServers": {
+    "mythos-agent": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mythos-agent@4.0.1"
+      ]
+    }
+  }
+}

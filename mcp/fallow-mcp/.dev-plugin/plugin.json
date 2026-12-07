@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "fallow@3.53.0"
+        "fallow@3.54.0"
       ]
     }
   }

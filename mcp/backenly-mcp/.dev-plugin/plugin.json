@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@backenly/mcp-server@0.4.0"
+        "@backenly/mcp-server@0.4.1"
       ]
     }
   }

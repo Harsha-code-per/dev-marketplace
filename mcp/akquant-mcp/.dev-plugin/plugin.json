@@ -6,7 +6,7 @@
     "akquant": {
       "command": "uvx",
       "args": [
-        "akquant==0.4.16"
+        "akquant==0.4.17"
       ]
     }
   }

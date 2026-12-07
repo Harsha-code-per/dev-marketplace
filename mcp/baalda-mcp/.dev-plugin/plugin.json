@@ -1,0 +1,11 @@
+{
+  "name": "baalda-mcp",
+  "description": "The team second brain: Markdown notes your team and your AI read and write together.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "baalda": {
+      "type": "http",
+      "url": "https://api.baalda.com/api/mcp"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "kokonutui-mcp",
+  "description": "Search 100+ React components for AI chat and apps, and get the shadcn install command and props.",
+  "license": "MIT",
+  "mcpServers": {
+    "kokonutui": {
+      "type": "http",
+      "url": "https://kokonutui.com/mcp"
+    }
+  }
+}

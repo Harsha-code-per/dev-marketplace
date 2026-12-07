@@ -6,7 +6,7 @@
     "itasca-mcp": {
       "command": "uvx",
       "args": [
-        "itasca-mcp==0.11.7"
+        "itasca-mcp==0.11.9"
       ]
     }
   }

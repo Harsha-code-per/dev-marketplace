@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@agent-custody/receipts@0.16.15"
+        "@agent-custody/receipts@0.18.0"
       ]
     }
   }

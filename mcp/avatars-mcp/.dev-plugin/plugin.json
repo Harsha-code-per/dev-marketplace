@@ -1,0 +1,11 @@
+{
+  "name": "avatars-mcp",
+  "description": "Avatars from a seed: browse the DiceBear styles and their options, get avatar URLs and SVGs.",
+  "license": "MIT",
+  "mcpServers": {
+    "avatars": {
+      "type": "http",
+      "url": "https://api.dicebear.com/mcp"
+    }
+  }
+}

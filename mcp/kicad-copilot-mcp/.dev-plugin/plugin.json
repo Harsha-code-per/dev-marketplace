@@ -1,0 +1,14 @@
+{
+  "name": "kicad-copilot-mcp",
+  "description": "Local KiCad MCP server for schematics, PCB placement, routing, and electrical and thermal analysis.",
+  "license": "MIT",
+  "mcpServers": {
+    "kicad-copilot": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "kicad-copilot-mcp@0.1.1"
+      ]
+    }
+  }
+}

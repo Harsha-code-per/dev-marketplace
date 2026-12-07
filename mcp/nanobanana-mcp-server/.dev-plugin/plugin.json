@@ -6,7 +6,7 @@
     "nanobanana-mcp-server": {
       "command": "uvx",
       "args": [
-        "nanobanana-mcp-server==1.0.0"
+        "nanobanana-mcp-server==0.4.7"
       ]
     }
   }

@@ -1,0 +1,13 @@
+{
+  "name": "apive-mcp",
+  "description": "Search your team's docs, tickets and chat from coding agents, with sources.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "apive": {
+      "command": "uvx",
+      "args": [
+        "apive-mcp==0.4.0b2"
+      ]
+    }
+  }
+}

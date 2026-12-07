@@ -1,0 +1,13 @@
+{
+  "name": "mcp-memgraph",
+  "description": "Run Cypher against a Memgraph graph database, explore its schema and switch databases.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mcp-memgraph": {
+      "command": "uvx",
+      "args": [
+        "mcp-memgraph==0.4.3"
+      ]
+    }
+  }
+}

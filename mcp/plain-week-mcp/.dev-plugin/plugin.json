@@ -1,0 +1,11 @@
+{
+  "name": "plain-week-mcp",
+  "description": "Minimal weekly planner: let an AI agent read and plan your week, Someday list and recurring tasks.",
+  "license": "MIT",
+  "mcpServers": {
+    "plain-week": {
+      "type": "http",
+      "url": "https://plainweek.eu/mcp"
+    }
+  }
+}
