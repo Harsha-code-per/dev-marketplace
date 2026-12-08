@@ -1,0 +1,14 @@
+{
+  "name": "job-application-agent-mcp",
+  "description": "Read-only job-search tools: community job feed, setup guides, and review-mode apply prompts.",
+  "license": "MIT",
+  "mcpServers": {
+    "job-application-agent": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "job-application-agent@3.8.16"
+      ]
+    }
+  }
+}

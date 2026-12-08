@@ -1,0 +1,13 @@
+{
+  "name": "multisim-mcp",
+  "description": "Design circuits, run simulations and review board revisions across EDA platforms.",
+  "license": "MIT",
+  "mcpServers": {
+    "multisim-mcp": {
+      "command": "uvx",
+      "args": [
+        "multisim-mcp==1.3.2"
+      ]
+    }
+  }
+}

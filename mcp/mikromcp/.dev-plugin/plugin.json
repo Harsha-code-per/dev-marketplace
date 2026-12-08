@@ -1,0 +1,14 @@
+{
+  "name": "mikromcp",
+  "description": "MikroTik MCP server for RouterOS and SwOS: typed tools, dry-run, RBAC, audit logs, rollback.",
+  "license": "MIT",
+  "mcpServers": {
+    "mikromcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mikromcp@1.19.0"
+      ]
+    }
+  }
+}

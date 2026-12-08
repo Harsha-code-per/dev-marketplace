@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/calebevans/mulder-mcp@sha256:bbcc9a72703019e529aa0ce57be1e9579e7ce0112c745d2c88cca05dc9f521f7"
+        "ghcr.io/calebevans/mulder-mcp@sha256:252e1c83a452b8b9ac9583931920cae0b4d7e33dfb1b4d975964b788b3943659"
       ]
     }
   }

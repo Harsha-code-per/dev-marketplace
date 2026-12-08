@@ -1,0 +1,14 @@
+{
+  "name": "bazi-mcp",
+  "description": "Sixteen local chart tools with 119 Zi Wei and Western rules, natal evidence and published readings.",
+  "license": "MIT",
+  "mcpServers": {
+    "bazi-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@openfate/bazi-mcp@0.8.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "docs-mcp-cometchat",
+  "description": "CometChat docs and recipes, plus your account after sign-in: apps, users, settings, keys, webhooks.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "docs-mcp": {
+      "type": "http",
+      "url": "https://mcp.cometchat.com/mcp"
+    }
+  }
+}

@@ -6,7 +6,7 @@
     "openadapt-agent": {
       "command": "uvx",
       "args": [
-        "openadapt-agent==2.2.4"
+        "openadapt-agent==2.3.0"
       ]
     }
   }

@@ -1,0 +1,14 @@
+{
+  "name": "ai-resources-mcp",
+  "description": "Search and read daily AI news briefings: models, companies, funding, tools. CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "mcpServers": {
+    "ai-resources": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ai-resources-mcp@1.0.0"
+      ]
+    }
+  }
+}

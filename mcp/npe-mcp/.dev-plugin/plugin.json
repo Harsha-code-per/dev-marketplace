@@ -1,0 +1,14 @@
+{
+  "name": "npe-mcp",
+  "description": "MCP server for AI-driven Node Particle Editor operations in Babylon.js",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "npe": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@babylonjs/npe-mcp-server@9.39.0"
+      ]
+    }
+  }
+}

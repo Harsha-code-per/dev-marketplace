@@ -1,0 +1,16 @@
+{
+  "name": "energyplus-mcp",
+  "description": "Inspect, edit, upgrade and simulate EnergyPlus building energy models (IDF files).",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "energyplus-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/lbnl-eta/energyplus-mcp:0.3.0"
+      ]
+    }
+  }
+}

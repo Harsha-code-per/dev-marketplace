@@ -1,0 +1,11 @@
+{
+  "name": "job-search-mcp",
+  "description": "Find remote jobs, tailor CVs, prepare interviews and track applications with your AI assistant.",
+  "license": "MIT",
+  "mcpServers": {
+    "job-search-mcp": {
+      "type": "http",
+      "url": "https://hiddenjobs.dev/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "docmancer-mcp",
+  "description": "Local-only MCP server for source-attributed Markdown memory and documentation retrieval.",
+  "license": "MIT",
+  "mcpServers": {
+    "docmancer": {
+      "command": "uvx",
+      "args": [
+        "docmancer==0.9.17"
+      ]
+    }
+  }
+}

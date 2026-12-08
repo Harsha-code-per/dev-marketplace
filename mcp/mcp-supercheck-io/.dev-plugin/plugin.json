@@ -1,0 +1,11 @@
+{
+  "name": "mcp-supercheck-io",
+  "description": "Tests, runs, monitors and incidents in Supercheck: read status, manage incidents, run AI root cause.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://app.supercheck.io/api/mcp"
+    }
+  }
+}

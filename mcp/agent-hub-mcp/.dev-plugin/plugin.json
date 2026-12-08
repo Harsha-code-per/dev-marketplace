@@ -1,0 +1,16 @@
+{
+  "name": "agent-hub-mcp",
+  "description": "Private local room for Claude, Codex, Gemini, Cursor & 35 AI apps. 1-click setup, zero telemetry.",
+  "license": "MIT",
+  "mcpServers": {
+    "agent-hub": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/ichikuruma22-star/agent-hub:3.5.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "lava-mcp",
+  "description": "查A股个股/概念最近被多少机构/大V提及、热度高不高。只读数据，机构/大V用匿名ID。量化交易必备。",
+  "license": "MIT",
+  "mcpServers": {
+    "lava-mcp": {
+      "type": "http",
+      "url": "https://lava.ai-dolphin.com/subscribe/v1/mcp"
+    }
+  }
+}

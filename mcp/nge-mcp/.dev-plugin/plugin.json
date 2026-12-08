@@ -1,0 +1,14 @@
+{
+  "name": "nge-mcp",
+  "description": "MCP server for AI-driven Node Geometry Editor operations in Babylon.js",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "nge": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@babylonjs/nge-mcp-server@9.39.0"
+      ]
+    }
+  }
+}

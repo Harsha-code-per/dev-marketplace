@@ -1,0 +1,14 @@
+{
+  "name": "clawdcursor-mcp",
+  "description": "Cross-OS desktop control for any AI agent: accessibility tree first, screenshots last.",
+  "license": "MIT",
+  "mcpServers": {
+    "clawdcursor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "clawdcursor@2.4.0"
+      ]
+    }
+  }
+}

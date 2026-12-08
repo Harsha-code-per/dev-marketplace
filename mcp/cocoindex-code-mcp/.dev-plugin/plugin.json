@@ -1,0 +1,13 @@
+{
+  "name": "cocoindex-code-mcp",
+  "description": "Semantic code search over a local repository, with AST-based chunks and incremental re-indexing.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "cocoindex-code": {
+      "command": "uvx",
+      "args": [
+        "cocoindex-code==0.2.44"
+      ]
+    }
+  }
+}

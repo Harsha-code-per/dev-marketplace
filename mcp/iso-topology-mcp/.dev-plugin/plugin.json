@@ -1,0 +1,14 @@
+{
+  "name": "iso-topology-mcp",
+  "description": "Create and edit architecture diagrams with coding agents; render locally and refine in Studio.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "iso-topology": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@nexusfox88/iso-topology@0.23.2"
+      ]
+    }
+  }
+}

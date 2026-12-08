@@ -1,0 +1,14 @@
+{
+  "name": "nme-mcp",
+  "description": "MCP server for AI-driven Node Material Editor operations in Babylon.js",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "nme": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@babylonjs/nme-mcp-server@9.39.0"
+      ]
+    }
+  }
+}

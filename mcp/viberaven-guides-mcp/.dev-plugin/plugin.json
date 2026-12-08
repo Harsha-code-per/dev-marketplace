@@ -1,0 +1,11 @@
+{
+  "name": "viberaven-guides-mcp",
+  "description": "Test two-user PostgreSQL races from SQL or public migrations. Review Supabase RLS and grants.",
+  "license": "MIT",
+  "mcpServers": {
+    "viberaven-guides": {
+      "type": "http",
+      "url": "https://viberaven.dev/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "anycap-mcp",
+  "description": "Generate and understand media, search and crawl the web, and inspect AnyCap Drive and Page.",
+  "license": "MIT",
+  "mcpServers": {
+    "anycap": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@anycap/cli@0.6.6"
+      ]
+    }
+  }
+}

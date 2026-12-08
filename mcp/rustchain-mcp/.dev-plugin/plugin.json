@@ -1,0 +1,13 @@
+{
+  "name": "rustchain-mcp",
+  "description": "Tools for RustChain wallets and node status, BoTTube video, and Beacon agent messaging.",
+  "license": "MIT",
+  "mcpServers": {
+    "rustchain-mcp": {
+      "command": "uvx",
+      "args": [
+        "rustchain-mcp==0.4.0"
+      ]
+    }
+  }
+}

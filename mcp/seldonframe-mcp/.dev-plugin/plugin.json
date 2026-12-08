@@ -1,0 +1,14 @@
+{
+  "name": "seldonframe-mcp",
+  "description": "Open-source GoHighLevel alternative for agencies. White-label CRM, booking, intake, chatbot via MCP.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "seldonframe-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@seldonframe/mcp@1.45.1"
+      ]
+    }
+  }
+}

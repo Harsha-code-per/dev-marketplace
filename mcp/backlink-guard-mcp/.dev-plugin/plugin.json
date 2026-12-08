@@ -1,0 +1,13 @@
+{
+  "name": "backlink-guard-mcp",
+  "description": "Vet link sources before you submit, verify listings, and audit your backlinks for link spam.",
+  "license": "MIT",
+  "mcpServers": {
+    "backlink-guard": {
+      "command": "uvx",
+      "args": [
+        "backlink-guard==0.12.2"
+      ]
+    }
+  }
+}

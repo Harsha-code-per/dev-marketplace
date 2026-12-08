@@ -1,0 +1,14 @@
+{
+  "name": "git-mcp-server",
+  "description": "Clone, commit, diff, branch, merge, rebase, cherry-pick, stash, tag, and worktrees in local repos.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "git-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@cyanheads/git-mcp-server@3.0.1"
+      ]
+    }
+  }
+}

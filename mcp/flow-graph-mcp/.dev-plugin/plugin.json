@@ -1,0 +1,14 @@
+{
+  "name": "flow-graph-mcp",
+  "description": "MCP server for AI-driven Flow Graph operations in Babylon.js",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "flow-graph": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@babylonjs/flow-graph-mcp-server@9.39.0"
+      ]
+    }
+  }
+}

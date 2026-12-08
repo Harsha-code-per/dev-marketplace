@@ -6,7 +6,7 @@
     "mcp": {
       "command": "uvx",
       "args": [
-        "keboola-mcp-server==1.123.1"
+        "keboola-mcp-server==1.124.0"
       ]
     }
   }

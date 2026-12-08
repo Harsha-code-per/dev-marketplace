@@ -1,0 +1,13 @@
+{
+  "name": "free-search-mcp",
+  "description": "Keyless Rust search, ask & exec MCP server: web, 500+ sources, academic OA fulltext, local docs.",
+  "license": "MIT",
+  "mcpServers": {
+    "free-search-mcp": {
+      "command": "uvx",
+      "args": [
+        "free-search-mcp==1.0.1"
+      ]
+    }
+  }
+}

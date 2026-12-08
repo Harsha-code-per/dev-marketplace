@@ -1,0 +1,14 @@
+{
+  "name": "munim-computer-use-mcp",
+  "description": "Accessibility-first desktop control for any agent: background input, agent pointer, zoom, Chrome.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "munim-computer-use": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "munim-computer-use@0.17.0"
+      ]
+    }
+  }
+}

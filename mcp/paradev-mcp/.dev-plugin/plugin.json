@@ -1,0 +1,11 @@
+{
+  "name": "paradev-mcp",
+  "description": "Run parallel coding agents: Git-worktree workspaces, agent sessions, automations, tasks.",
+  "license": "MIT",
+  "mcpServers": {
+    "paradev": {
+      "type": "http",
+      "url": "https://api.paradev.com/mcp"
+    }
+  }
+}

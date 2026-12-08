@@ -1,0 +1,13 @@
+{
+  "name": "deoptfuscator-mcp",
+  "description": "Sound deobfuscation for AI agents: counter-based opaque predicates in Android apps; native next.",
+  "license": "MIT",
+  "mcpServers": {
+    "deoptfuscator": {
+      "command": "uvx",
+      "args": [
+        "deoptfuscator==2.3.0"
+      ]
+    }
+  }
+}

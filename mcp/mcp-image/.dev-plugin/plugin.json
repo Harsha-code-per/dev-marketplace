@@ -1,0 +1,14 @@
+{
+  "name": "mcp-image",
+  "description": "AI image generation and editing with prompt optimization and quality presets",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp-image": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-image@0.19.0"
+      ]
+    }
+  }
+}

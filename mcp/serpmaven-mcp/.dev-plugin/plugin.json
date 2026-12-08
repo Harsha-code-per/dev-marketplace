@@ -6,7 +6,7 @@
     "serpmaven": {
       "command": "uvx",
       "args": [
-        "serpmaven==0.2.7"
+        "serpmaven==0.2.8"
       ]
     }
   }

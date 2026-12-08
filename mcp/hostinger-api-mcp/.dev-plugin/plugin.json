@@ -1,0 +1,14 @@
+{
+  "name": "hostinger-api-mcp",
+  "description": "Manage Hostinger domains, hosting and VPS. Hosted server: mcp.hostinger.com (OAuth).",
+  "license": "MIT",
+  "mcpServers": {
+    "hostinger-api-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@hostinger/mcp@7.12.0"
+      ]
+    }
+  }
+}

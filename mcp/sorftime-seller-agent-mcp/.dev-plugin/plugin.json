@@ -1,0 +1,11 @@
+{
+  "name": "sorftime-seller-agent-mcp",
+  "description": "132 MCP tools across 8 endpoints for Amazon, Walmart, TikTok Shop, Shopee, TEMU, 1688 & Reddit.",
+  "license": "MIT",
+  "mcpServers": {
+    "sorftime-seller-agent": {
+      "type": "http",
+      "url": "https://mcp.sorftime.com/"
+    }
+  }
+}

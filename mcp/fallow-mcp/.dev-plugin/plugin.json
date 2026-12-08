@@ -1,13 +1,13 @@
 {
   "name": "fallow-mcp",
-  "description": "Codebase intelligence for TypeScript and JavaScript, exposed as structured MCP analysis tools.",
+  "description": "MCP tools for TS and JS: dead code, duplication, architecture rules, complexity, and PR gates.",
   "license": "MIT",
   "mcpServers": {
     "fallow": {
       "command": "npx",
       "args": [
         "-y",
-        "fallow@3.54.0"
+        "fallow@3.55.0"
       ]
     }
   }

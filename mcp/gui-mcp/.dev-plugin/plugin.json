@@ -1,0 +1,14 @@
+{
+  "name": "gui-mcp",
+  "description": "MCP server for AI-driven Babylon.js GUI layout and design",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "gui": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@babylonjs/gui-mcp-server@9.39.0"
+      ]
+    }
+  }
+}

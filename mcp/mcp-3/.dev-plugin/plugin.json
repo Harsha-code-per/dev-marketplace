@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "sceneview-mcp@4.5.3"
+        "sceneview-mcp@4.6.0"
       ]
     }
   }

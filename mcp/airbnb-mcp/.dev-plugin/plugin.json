@@ -1,0 +1,14 @@
+{
+  "name": "airbnb-mcp",
+  "description": "Search Airbnb listings and get listing details. Runs locally via npx. Hosted version: openbnb.ai",
+  "license": "MIT",
+  "mcpServers": {
+    "airbnb": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@openbnb/mcp-server-airbnb@0.4.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "task-orchestrator-mcp",
+  "description": "Workflow discipline for AI agents: work items, gates, role-scoped tool profiles and runs",
+  "license": "MIT",
+  "mcpServers": {
+    "task-orchestrator": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/jpicklyk/task-orchestrator:4.0.2"
+      ]
+    }
+  }
+}

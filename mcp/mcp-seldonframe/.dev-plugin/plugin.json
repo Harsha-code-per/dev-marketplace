@@ -1,0 +1,14 @@
+{
+  "name": "mcp-seldonframe",
+  "description": "Build, deploy, and sell AI agents for local-service businesses - from your IDE.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@seldonframe/mcp@1.59.2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "nautilus-compass-mcp",
+  "description": "Cross-agent memory layer, zero LLM calls at write · LongMemEval-S P@1 0.890 vs mem0 0.774",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "nautilus-compass": {
+      "command": "uvx",
+      "args": [
+        "nautilus-compass==3.3.3"
+      ]
+    }
+  }
+}

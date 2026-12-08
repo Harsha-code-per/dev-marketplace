@@ -1,0 +1,14 @@
+{
+  "name": "nowaikit-mcp",
+  "description": "AI toolkit for ServiceNow: 500+ tools for Claude, ChatGPT, Copilot and any MCP client.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "nowaikit": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "nowaikit@5.1.0"
+      ]
+    }
+  }
+}
