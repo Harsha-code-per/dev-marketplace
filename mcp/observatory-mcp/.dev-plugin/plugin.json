@@ -13,7 +13,7 @@
         "HEALTHSAVE_URL",
         "-e",
         "HEALTHSAVE_API_KEY",
-        "ghcr.io/umutkeltek/healthsave-observatory:v1.5.4"
+        "ghcr.io/umutkeltek/healthsave-observatory:v1.6.0"
       ]
     }
   }

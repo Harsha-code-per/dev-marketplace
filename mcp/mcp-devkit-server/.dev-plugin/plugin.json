@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mapbox/mcp-devkit-server@0.10.1"
+        "@mapbox/mcp-devkit-server@0.10.2"
       ]
     }
   }

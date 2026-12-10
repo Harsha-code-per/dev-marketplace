@@ -1,7 +1,7 @@
 {
   "name": "nika-mcp",
   "description": "Read-only oracle: check .nika workflows before they run and learn the language. Never executes.",
-  "license": "AGPL-3.0",
+  "license": "Apache-2.0",
   "mcpServers": {
     "nika": {
       "command": "npx",

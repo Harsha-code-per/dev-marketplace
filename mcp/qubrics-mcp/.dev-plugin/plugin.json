@@ -1,13 +1,13 @@
 {
   "name": "qubrics-mcp",
-  "description": "AI email inbox and sending tools with attachments, search, live events, and webhooks.",
+  "description": "Marketing APIs for AI. Send email and manage agent mailboxes with Qubrics.",
   "license": "MIT",
   "mcpServers": {
     "qubrics-mcp": {
       "command": "npx",
       "args": [
         "-y",
-        "sendmux-mcp@1.0.2"
+        "@qubrics/mcp@1.1.0"
       ]
     }
   }

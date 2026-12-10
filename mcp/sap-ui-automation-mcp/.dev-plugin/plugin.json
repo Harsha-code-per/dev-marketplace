@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "sap-ui-automation@0.6.2"
+        "sap-ui-automation@0.7.0"
       ]
     }
   }

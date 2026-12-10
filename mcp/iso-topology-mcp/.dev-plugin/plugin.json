@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@nexusfox88/iso-topology@0.23.2"
+        "@nexusfox88/iso-topology@0.23.6"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "execbro@2.29.0"
+        "execbro@2.30.0"
       ]
     }
   }

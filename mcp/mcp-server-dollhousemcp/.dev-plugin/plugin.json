@@ -1,0 +1,14 @@
+{
+  "name": "mcp-server-dollhousemcp",
+  "description": "OSS to create Personas, Skills, Templates, Agents, and Memories to customize your AI experience.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@dollhousemcp/mcp-server@2.0.45"
+      ]
+    }
+  }
+}

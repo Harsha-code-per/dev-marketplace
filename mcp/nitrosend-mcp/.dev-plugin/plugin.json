@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@nitrosend/mcp@0.8.4"
+        "@nitrosend/mcp@0.8.6"
       ]
     }
   }

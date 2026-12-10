@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@nvidia-elements/cli@2.2.18"
+        "@nvidia-elements/cli@2.2.19"
       ]
     }
   }

@@ -1,12 +1,12 @@
 {
   "name": "edgartools-mcp",
-  "description": "Open-source SEC EDGAR toolkit — 13 tools, 7 prompts, every filing type. No API key required.",
+  "description": "Local open-source SEC EDGAR toolkit: 13 tools, 7 prompts, every filing type. No account or API key.",
   "license": "MIT",
   "mcpServers": {
     "edgartools": {
       "command": "uvx",
       "args": [
-        "edgartools==6.5.0"
+        "edgartools==6.6.0"
       ]
     }
   }

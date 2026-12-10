@@ -1,0 +1,11 @@
+{
+  "name": "issuerd-mcp",
+  "description": "Synthetic Issuerd realm demo with scoped tools, OAuth, PKCE, and DPoP; no admin write scope.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "issuerd": {
+      "type": "http",
+      "url": "https://idp.demo.issuerd.org/realms/mcp-admin-demo/mcp"
+    }
+  }
+}

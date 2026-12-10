@@ -1,0 +1,14 @@
+{
+  "name": "mcp-docs-server",
+  "description": "AI access to Mapbox docs, API references, style specs, and guides. No token required.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp-docs-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mapbox/mcp-docs-server@0.4.1"
+      ]
+    }
+  }
+}

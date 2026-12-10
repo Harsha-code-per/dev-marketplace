@@ -1,0 +1,11 @@
+{
+  "name": "mcp-nuonco",
+  "description": "Let a coding agent inspect, deploy, and troubleshoot your software in customers' cloud accounts.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://mcp.nuon.co/mcp"
+    }
+  }
+}

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "dynoxide@1.9.0"
+        "dynoxide@1.9.1"
       ]
     }
   }

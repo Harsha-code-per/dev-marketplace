@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "ssh-mcp@2.31.1"
+        "ssh-mcp@2.32.0"
       ]
     }
   }

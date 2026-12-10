@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@raytrace-cli/cli@1.2.4"
+        "@raytrace-cli/cli@1.3.0"
       ]
     }
   }

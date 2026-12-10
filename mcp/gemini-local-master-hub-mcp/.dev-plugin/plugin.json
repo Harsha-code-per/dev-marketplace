@@ -1,13 +1,13 @@
 {
   "name": "gemini-local-master-hub-mcp",
-  "description": "Cross-platform MCP hub (48 tools): OAuth 2.1+PIN, Secret Shield, Admin UI, Tailscale & agents.",
+  "description": "Universal MCP & OpenAPI hub (53 tools) for Gemini, Muse, Today, Cue, Claude & ChatGPT.",
   "license": "AGPL-3.0",
   "mcpServers": {
     "gemini-local-master-hub": {
       "command": "npx",
       "args": [
         "-y",
-        "gemini-local-master-hub@1.7.0"
+        "gemini-local-master-hub@2.0.6"
       ]
     }
   }

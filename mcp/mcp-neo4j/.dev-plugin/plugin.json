@@ -6,7 +6,7 @@
     "mcp": {
       "command": "uvx",
       "args": [
-        "neo4j-mcp-server==2.1.2"
+        "neo4j-mcp-server==2.2.0"
       ]
     }
   }

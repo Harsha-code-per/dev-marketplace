@@ -6,7 +6,7 @@
     "oxylabs-mcp": {
       "command": "uvx",
       "args": [
-        "oxylabs-mcp==0.10.2"
+        "oxylabs-mcp==0.10.4"
       ]
     }
   }

@@ -1,0 +1,13 @@
+{
+  "name": "sop-md-mcp",
+  "description": "Zero-dependency MCP server for plain-text workflow contracts, run.yaml resume, and trails routing.",
+  "license": "MIT",
+  "mcpServers": {
+    "sop-md": {
+      "command": "uvx",
+      "args": [
+        "sop-md==0.3.10"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "monoscope-mcp",
+  "description": "Production context for agents: search logs, traces and API payloads, query metrics, triage issues.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "monoscope": {
+      "type": "http",
+      "url": "https://api.monoscope.tech/api/v1/mcp"
+    }
+  }
+}

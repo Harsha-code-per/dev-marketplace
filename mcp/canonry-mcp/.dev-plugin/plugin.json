@@ -1,0 +1,14 @@
+{
+  "name": "canonry-mcp",
+  "description": "Check which pages AI answers cite by location and which pages AI crawlers visited.",
+  "license": "MIT",
+  "mcpServers": {
+    "canonry": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@canonry/canonry@7.147.3"
+      ]
+    }
+  }
+}

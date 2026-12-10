@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "lilbee@0.6.90-beta.693"
+        "lilbee@0.6.90-beta.694"
       ]
     }
   }

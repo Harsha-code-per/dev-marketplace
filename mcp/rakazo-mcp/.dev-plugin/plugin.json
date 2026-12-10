@@ -1,0 +1,11 @@
+{
+  "name": "rakazo-mcp",
+  "description": "Send tasks to your Rakazo bots, read their replies, and answer follow-up questions.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "rakazo": {
+      "type": "http",
+      "url": "https://app.rakazo.com/api/mcp"
+    }
+  }
+}

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@overpod/mcp-telegram@1.48.3"
+        "@overpod/mcp-telegram@1.49.0"
       ]
     }
   }

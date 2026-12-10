@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mcp-music-studio@0.14.0"
+        "mcp-music-studio@0.14.1"
       ]
     }
   }

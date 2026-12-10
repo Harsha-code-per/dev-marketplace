@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@sentry/mcp-server@4.7.0"
+        "@sentry/mcp-server@4.8.0"
       ]
     }
   }

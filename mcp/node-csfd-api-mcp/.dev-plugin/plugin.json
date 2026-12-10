@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "node-csfd-api@5.18.1"
+        "node-csfd-api@5.19.0"
       ]
     }
   }

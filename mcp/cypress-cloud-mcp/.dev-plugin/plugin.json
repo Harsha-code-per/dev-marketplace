@@ -1,0 +1,11 @@
+{
+  "name": "cypress-cloud-mcp",
+  "description": "Direct access to Cypress tests results and accessibility reports in your AI workflow.",
+  "license": "MIT",
+  "mcpServers": {
+    "cypress-cloud": {
+      "type": "http",
+      "url": "https://mcp.cypress.io/mcp"
+    }
+  }
+}

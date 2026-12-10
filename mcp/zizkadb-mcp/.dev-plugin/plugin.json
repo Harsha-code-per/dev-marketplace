@@ -1,12 +1,12 @@
 {
   "name": "zizkadb-mcp",
-  "description": "Causal memory and tamper-evident audit log for AI agents: log, why, search, time travel.",
+  "description": "Compliance records for AI agents: each decision with its cause, human reviews and controls.",
   "license": "AGPL-3.0",
   "mcpServers": {
     "zizkadb-mcp": {
       "command": "uvx",
       "args": [
-        "zizkadb-mcp==0.1.14"
+        "zizkadb-mcp==0.2.1"
       ]
     }
   }

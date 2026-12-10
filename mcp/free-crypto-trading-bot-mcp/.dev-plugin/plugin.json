@@ -6,7 +6,7 @@
     "free-crypto-trading-bot": {
       "command": "uvx",
       "args": [
-        "free-crypto-trading-bot==1.0.5"
+        "free-crypto-trading-bot==1.0.6"
       ]
     }
   }

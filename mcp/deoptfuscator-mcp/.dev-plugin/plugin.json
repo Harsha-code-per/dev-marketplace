@@ -6,7 +6,7 @@
     "deoptfuscator": {
       "command": "uvx",
       "args": [
-        "deoptfuscator==2.3.0"
+        "deoptfuscator==2.5.0"
       ]
     }
   }

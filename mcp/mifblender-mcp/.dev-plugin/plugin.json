@@ -1,0 +1,13 @@
+{
+  "name": "mifblender-mcp",
+  "description": "AI in a running Blender: typed tools that read their result back, and each change is one undo step.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "mifblender": {
+      "command": "uvx",
+      "args": [
+        "mifblender-mcp==1.5.4"
+      ]
+    }
+  }
+}

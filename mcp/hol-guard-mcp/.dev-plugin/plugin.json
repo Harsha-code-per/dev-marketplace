@@ -6,7 +6,7 @@
     "hol-guard": {
       "command": "uvx",
       "args": [
-        "hol-guard==3.59.0"
+        "hol-guard==3.62.0"
       ]
     }
   }

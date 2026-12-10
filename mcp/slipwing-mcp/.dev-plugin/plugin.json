@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "slipwing@0.5.0"
+        "slipwing@0.5.1"
       ]
     }
   }

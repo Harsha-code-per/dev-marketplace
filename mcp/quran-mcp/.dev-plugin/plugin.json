@@ -5,7 +5,7 @@
   "mcpServers": {
     "quran-mcp": {
       "type": "http",
-      "url": "https://mcp.quran.ai/"
+      "url": "https://quran.ai/mcp"
     }
   }
 }

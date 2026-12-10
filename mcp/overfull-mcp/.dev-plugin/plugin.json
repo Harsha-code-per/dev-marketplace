@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/amet13/overfull:4.1.0-check"
+        "ghcr.io/amet13/overfull:4.2.0-check"
       ]
     }
   }

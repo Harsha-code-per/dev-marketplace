@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "fablecut@1.23.1"
+        "fablecut@1.23.3"
       ]
     }
   }

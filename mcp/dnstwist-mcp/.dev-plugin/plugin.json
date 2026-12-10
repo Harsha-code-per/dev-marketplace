@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@burtthecoder/mcp-dnstwist@1.1.4"
+        "@burtthecoder/mcp-dnstwist@1.1.5"
       ]
     }
   }

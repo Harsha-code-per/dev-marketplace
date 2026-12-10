@@ -1,0 +1,14 @@
+{
+  "name": "aiworkdeck-mcp",
+  "description": "Agents propose Word (.docx) tracked changes; a person accepts them in AI WorkDeck. Local only.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "aiworkdeck": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@aiworkdeck/mcp-stdio-bridge@0.1.2"
+      ]
+    }
+  }
+}

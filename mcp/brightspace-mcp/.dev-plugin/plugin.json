@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "brightspace-mcp-server@6.0.4"
+        "brightspace-mcp-server@7.0.0"
       ]
     }
   }

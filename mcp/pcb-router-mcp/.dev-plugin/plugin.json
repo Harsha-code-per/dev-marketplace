@@ -1,0 +1,13 @@
+{
+  "name": "pcb-router-mcp",
+  "description": "Agent-driven layout loop for KiCad: BGA escapes, FPGA pin swaps, buses, checked by KiCad DRC.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "pcb-router": {
+      "command": "uvx",
+      "args": [
+        "pcb-router==0.1.0a2"
+      ]
+    }
+  }
+}

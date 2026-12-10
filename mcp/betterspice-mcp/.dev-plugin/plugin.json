@@ -1,0 +1,11 @@
+{
+  "name": "betterspice-mcp",
+  "description": "Build and simulate circuits in the BetterSPICE web app (vendor models need the desktop app).",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "betterspice": {
+      "type": "http",
+      "url": "https://app.bspicesim.com/mcp"
+    }
+  }
+}

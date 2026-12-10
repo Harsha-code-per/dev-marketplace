@@ -1,0 +1,14 @@
+{
+  "name": "libgen-mcp",
+  "description": "Federated search of books and papers, formatted citations, open-access retrieval and reading.",
+  "license": "MIT",
+  "mcpServers": {
+    "libgen-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@jmrp.io/libgen-mcp@2.2.1"
+      ]
+    }
+  }
+}
