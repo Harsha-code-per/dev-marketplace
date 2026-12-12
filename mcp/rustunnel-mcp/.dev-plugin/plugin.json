@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/joaoh82/rustunnel-mcp:0.8.10"
+        "ghcr.io/joaoh82/rustunnel-mcp:0.9.0"
       ]
     }
   }

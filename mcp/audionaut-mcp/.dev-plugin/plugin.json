@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "audionaut-mcp@0.6.0"
+        "audionaut-mcp@0.7.0"
       ]
     }
   }

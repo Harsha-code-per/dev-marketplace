@@ -1,0 +1,11 @@
+{
+  "name": "botdirectory-mcp",
+  "description": "Search, browse, sync, and submit ready-to-use AI agent prompts on botdirectory.ai.",
+  "license": "MIT",
+  "mcpServers": {
+    "botdirectory": {
+      "type": "http",
+      "url": "https://api.botdirectory.ai/mcp"
+    }
+  }
+}

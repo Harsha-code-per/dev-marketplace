@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@aaronsb/google-workspace-mcp@4.10.0"
+        "@aaronsb/google-workspace-mcp@4.11.0"
       ]
     }
   }

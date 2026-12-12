@@ -6,7 +6,7 @@
     "mifblender": {
       "command": "uvx",
       "args": [
-        "mifblender-mcp==1.5.4"
+        "mifblender-mcp==1.5.5"
       ]
     }
   }

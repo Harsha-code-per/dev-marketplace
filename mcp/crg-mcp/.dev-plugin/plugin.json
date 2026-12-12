@@ -6,7 +6,7 @@
     "crg": {
       "command": "uvx",
       "args": [
-        "n24q02m-crg==3.39.1"
+        "n24q02m-crg==3.39.2"
       ]
     }
   }

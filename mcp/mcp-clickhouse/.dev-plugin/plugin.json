@@ -6,7 +6,7 @@
     "mcp-clickhouse": {
       "command": "uvx",
       "args": [
-        "mcp-clickhouse==0.9.0"
+        "mcp-clickhouse==0.10.0"
       ]
     }
   }

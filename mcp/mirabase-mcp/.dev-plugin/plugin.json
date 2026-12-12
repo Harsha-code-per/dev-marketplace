@@ -1,0 +1,11 @@
+{
+  "name": "mirabase-mcp",
+  "description": "Versioned files, knowledge base and long-term memory for agents, with cited token-budgeted context",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mirabase": {
+      "type": "http",
+      "url": "https://api.mirabase.io/mcp"
+    }
+  }
+}

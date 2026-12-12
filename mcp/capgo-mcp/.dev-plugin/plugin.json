@@ -1,0 +1,11 @@
+{
+  "name": "capgo-mcp",
+  "description": "Build Capacitor apps, upload and deploy live update bundles, and manage releases with Capgo.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "capgo": {
+      "type": "http",
+      "url": "https://api.capgo.app/mcp"
+    }
+  }
+}

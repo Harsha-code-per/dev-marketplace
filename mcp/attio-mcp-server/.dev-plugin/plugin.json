@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "attio-mcp@3.1.0"
+        "attio-mcp@3.1.1"
       ]
     }
   }

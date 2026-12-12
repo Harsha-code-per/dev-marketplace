@@ -1,6 +1,6 @@
 {
   "name": "synap-mcp",
-  "description": "Persistent memory for AI agents — log and recall conversation context over MCP.",
+  "description": "Persistent memory for AI agents: store, retrieve and recall long-term user context across sessions.",
   "license": "Apache-2.0",
   "mcpServers": {
     "synap": {

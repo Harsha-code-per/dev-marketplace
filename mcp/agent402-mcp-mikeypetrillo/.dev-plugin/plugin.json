@@ -1,13 +1,13 @@
 {
   "name": "agent402-mcp-mikeypetrillo",
-  "description": "Agentic Finance: your AI acts on live pages, market data, images and voice, paid over x402 and MPP",
+  "description": "Agentic Finance: your AI acts on live pages, market data, images and voice, paid by card or x402/MPP",
   "license": "AGPL-3.0",
   "mcpServers": {
     "agent402": {
       "command": "npx",
       "args": [
         "-y",
-        "agent402-mcp@0.22.2"
+        "agent402-mcp@0.23.2"
       ]
     }
   }

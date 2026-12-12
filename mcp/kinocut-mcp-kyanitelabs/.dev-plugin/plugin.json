@@ -6,7 +6,7 @@
     "kinocut": {
       "command": "uvx",
       "args": [
-        "kinocut==2.2.0"
+        "kinocut==2.4.0"
       ]
     }
   }

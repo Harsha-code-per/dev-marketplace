@@ -6,7 +6,7 @@
     "opendockit": {
       "command": "uvx",
       "args": [
-        "opendockit-mcp==0.4.1"
+        "opendockit-mcp==0.4.2"
       ]
     }
   }

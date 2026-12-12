@@ -1,12 +1,12 @@
 {
   "name": "eos-mcp",
-  "description": "Git-native coordination, Metaswarm messaging, and Chief of Staff MCP tools for AI agents.",
+  "description": "The agentic nervous system: Git-native coordination layer and MCP server for AI agents and swarms.",
   "license": "AGPL-3.0",
   "mcpServers": {
     "eos": {
       "command": "uvx",
       "args": [
-        "epic-operating-system==1.9.1"
+        "epic-operating-system==1.10.4"
       ]
     }
   }

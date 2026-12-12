@@ -1,0 +1,13 @@
+{
+  "name": "decision-cascade-mcp",
+  "description": "Typed calibrated decisions (Noul/Choice/Score) as MCP tools",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "decision-cascade": {
+      "command": "uvx",
+      "args": [
+        "decision-cascade==1.16.3"
+      ]
+    }
+  }
+}

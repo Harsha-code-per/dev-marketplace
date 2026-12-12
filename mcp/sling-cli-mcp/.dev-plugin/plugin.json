@@ -1,0 +1,13 @@
+{
+  "name": "sling-cli-mcp",
+  "description": "Sling CLI MCP server: query 34 databases, manage files and validate pipelines over stdio.",
+  "license": "GPL-3.0",
+  "mcpServers": {
+    "sling-cli": {
+      "command": "uvx",
+      "args": [
+        "sling==1.6.9"
+      ]
+    }
+  }
+}

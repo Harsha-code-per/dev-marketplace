@@ -6,7 +6,7 @@
     "redmine-mcp-server": {
       "command": "uvx",
       "args": [
-        "redmine-mcp-server==2.25.0"
+        "redmine-mcp-server==2.26.0"
       ]
     }
   }

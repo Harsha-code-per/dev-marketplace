@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "pitroom@0.29.0"
+        "pitroom@0.30.0"
       ]
     }
   }

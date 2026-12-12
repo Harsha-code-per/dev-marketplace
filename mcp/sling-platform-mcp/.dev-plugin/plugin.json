@@ -1,0 +1,11 @@
+{
+  "name": "sling-platform-mcp",
+  "description": "Hosted Sling Platform MCP over HTTP with OAuth. No install: connect an AI app to Sling projects.",
+  "license": "GPL-3.0",
+  "mcpServers": {
+    "sling-platform": {
+      "type": "http",
+      "url": "https://api.slingdata.io/mcp"
+    }
+  }
+}

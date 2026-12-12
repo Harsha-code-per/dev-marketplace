@@ -1,7 +1,7 @@
 {
   "name": "opentakeoff-mcp",
   "description": "Construction takeoff and estimating for your own AI agent, in the OpenTakeoff app on your computer.",
-  "license": "NOASSERTION",
+  "license": "AGPL-3.0",
   "mcpServers": {
     "opentakeoff": {
       "command": "npx",

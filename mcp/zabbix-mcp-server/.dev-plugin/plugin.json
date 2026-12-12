@@ -1,0 +1,20 @@
+{
+  "name": "zabbix-mcp-server",
+  "description": "The complete Zabbix API as MCP tools: 250+ tools, Zabbix 5.0 to 8.0, self-hosted, OAuth 2.1",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "zabbix-mcp-server": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "ZABBIX_URL",
+        "-e",
+        "ZABBIX_API_TOKEN",
+        "ghcr.io/initmax/zabbix-mcp-server:1.50"
+      ]
+    }
+  }
+}

@@ -6,7 +6,7 @@
     "sop-md": {
       "command": "uvx",
       "args": [
-        "sop-md==0.3.10"
+        "sop-md==0.3.11"
       ]
     }
   }

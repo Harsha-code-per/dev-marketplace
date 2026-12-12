@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@atlassian-dc-mcp/jira@0.43.1"
+        "@atlassian-dc-mcp/jira@0.44.0"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "scrcpy-mcp@0.5.0"
+        "scrcpy-mcp@0.7.0"
       ]
     }
   }

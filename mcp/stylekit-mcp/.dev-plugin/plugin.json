@@ -1,13 +1,13 @@
 {
   "name": "stylekit-mcp",
-  "description": "MCP server for StyleKit styles, tokens, recipes, lint and repair over stdio or HTTP.",
+  "description": "StyleKit styles, assets and implementation prompts for layouts, animations and interactions.",
   "license": "MIT",
   "mcpServers": {
     "stylekit-mcp": {
       "command": "npx",
       "args": [
         "-y",
-        "stylekit-mcp@0.6.0"
+        "stylekit-mcp@0.7.0"
       ]
     }
   }

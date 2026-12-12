@@ -1,6 +1,6 @@
 {
   "name": "everyinfra-mcp",
-  "description": "Structured data from 110 platforms (RedNote, Douyin, TikTok, Amazon), web search, CAPTCHA solving.",
+  "description": "Structured data from 100+ platforms (RedNote, Douyin, TikTok, Amazon), web search, CAPTCHA solving.",
   "license": "Apache-2.0",
   "mcpServers": {
     "everyinfra": {
