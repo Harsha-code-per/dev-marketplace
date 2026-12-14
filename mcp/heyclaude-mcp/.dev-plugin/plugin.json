@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@heyclaude/mcp@0.14.12"
+        "@heyclaude/mcp@0.15.0"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "stylekit-mcp@0.7.0"
+        "stylekit-mcp@0.7.1"
       ]
     }
   }

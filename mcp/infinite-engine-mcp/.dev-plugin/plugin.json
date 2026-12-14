@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "infinite-engine@2.0.0"
+        "infinite-engine@2.3.1"
       ]
     }
   }

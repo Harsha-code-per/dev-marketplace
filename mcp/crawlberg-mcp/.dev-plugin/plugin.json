@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@xberg-io/crawlberg-cli@2.0.1"
+        "@xberg-io/crawlberg-cli@2.1.1"
       ]
     }
   }

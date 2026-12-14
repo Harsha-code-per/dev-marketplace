@@ -1,0 +1,11 @@
+{
+  "name": "specpilot-mcp",
+  "description": "Set up .specs/ for your repo from your AI IDE, then plan and review the work in the SpecPilot App",
+  "license": "MIT",
+  "mcpServers": {
+    "specpilot": {
+      "type": "http",
+      "url": "https://init.specpilot.dev/mcp"
+    }
+  }
+}

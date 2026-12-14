@@ -1,6 +1,6 @@
 {
   "name": "monoscope-mcp",
-  "description": "Production context for agents: search logs, traces and API payloads, query metrics, triage issues.",
+  "description": "Search logs, traces and API payloads, query metrics and triage issues in Monoscope. OAuth sign-in.",
   "license": "AGPL-3.0",
   "mcpServers": {
     "monoscope": {

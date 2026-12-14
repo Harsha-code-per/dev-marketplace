@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@conorbronsdon/substack-mcp@1.4.0"
+        "@conorbronsdon/substack-mcp@1.6.0"
       ]
     }
   }

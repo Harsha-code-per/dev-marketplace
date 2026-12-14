@@ -1,0 +1,11 @@
+{
+  "name": "calculators-mcp",
+  "description": "Time, cron schedules, Unicode, color contrast, QR codes, hashes, version ordering, and ECB rates.",
+  "license": "MIT",
+  "mcpServers": {
+    "calculators": {
+      "type": "http",
+      "url": "https://gen.pollinations.ai/mcp/calculators"
+    }
+  }
+}

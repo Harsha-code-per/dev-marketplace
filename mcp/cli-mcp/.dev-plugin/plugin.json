@@ -1,13 +1,13 @@
 {
   "name": "cli-mcp",
-  "description": "Start the Capgo MCP (Model Context Protocol) server for AI agent integration.",
-  "license": "AGPL-3.0",
+  "description": "Connect MCP clients to 2,900+ AI models without managing provider API keys.",
+  "license": "Apache-2.0",
   "mcpServers": {
     "cli": {
       "command": "npx",
       "args": [
         "-y",
-        "@capgo/cli@8.124.0"
+        "@sandbaseai/cli@0.3.14"
       ]
     }
   }

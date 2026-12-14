@@ -1,12 +1,12 @@
 {
-  "name": "eos-mcp",
+  "name": "swarmcns-mcp",
   "description": "The agentic nervous system: Git-native coordination layer and MCP server for AI agents and swarms.",
-  "license": "AGPL-3.0",
+  "license": "NOASSERTION",
   "mcpServers": {
-    "eos": {
+    "swarmcns": {
       "command": "uvx",
       "args": [
-        "epic-operating-system==1.10.4"
+        "swarmcns==2.2.3"
       ]
     }
   }

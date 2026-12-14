@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@babylonjs/flow-graph-mcp-server@9.39.0"
+        "@babylonjs/flow-graph-mcp-server@9.40.0"
       ]
     }
   }

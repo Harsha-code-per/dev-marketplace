@@ -1,13 +1,13 @@
 {
   "name": "olcli-mcp",
-  "description": "Overleaf MCP server: live OT edit, files, compile/PDF, diff, history, comments & tracked changes",
+  "description": "Overleaf MCP server: live OT edit, read/search/outline, compile diagnostics, history & reviews",
   "license": "MIT",
   "mcpServers": {
     "olcli": {
       "command": "npx",
       "args": [
         "-y",
-        "@aloth/olcli@1.2.1"
+        "@aloth/olcli@1.3.0"
       ]
     }
   }

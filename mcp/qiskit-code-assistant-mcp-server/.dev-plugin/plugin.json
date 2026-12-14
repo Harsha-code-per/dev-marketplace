@@ -1,0 +1,13 @@
+{
+  "name": "qiskit-code-assistant-mcp-server",
+  "description": "MCP server for the Qiskit Code Assistant intelligent code completion",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "qiskit-code-assistant-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "qiskit-code-assistant-mcp-server==0.4.0"
+      ]
+    }
+  }
+}

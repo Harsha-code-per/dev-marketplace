@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@babylonjs/gui-mcp-server@9.39.0"
+        "@babylonjs/gui-mcp-server@9.40.0"
       ]
     }
   }

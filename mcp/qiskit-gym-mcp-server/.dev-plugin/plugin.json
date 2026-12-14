@@ -1,0 +1,13 @@
+{
+  "name": "qiskit-gym-mcp-server",
+  "description": "MCP server for qiskit-gym reinforcement learning quantum circuit synthesis",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "qiskit-gym-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "qiskit-gym-mcp-server==0.4.2"
+      ]
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "ai-memory-mcp",
-  "description": "Persistent memory for any AI — zero token cost until recall",
+  "description": "Persistent local-first memory for AI agents: SQLite MCP server, HTTPS API and CLI. Apache-2.0.",
   "license": "Apache-2.0",
   "mcpServers": {
     "ai-memory": {
@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/alphaonedev/ai-memory:0.5.1"
+        "ghcr.io/alphaonedev/ai-memory:1.0.0"
       ]
     }
   }

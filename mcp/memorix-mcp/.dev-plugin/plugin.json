@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "memorix@1.12.0"
+        "memorix@1.13.0"
       ]
     }
   }

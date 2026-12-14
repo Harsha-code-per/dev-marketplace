@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@hostinger/mcp@10.5.3"
+        "@hostinger/mcp@10.9.0"
       ]
     }
   }

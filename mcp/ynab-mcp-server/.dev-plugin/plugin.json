@@ -1,0 +1,14 @@
+{
+  "name": "ynab-mcp-server",
+  "description": "Read and manage your YNAB plan: accounts, transactions, categories, spending and forecasts.",
+  "license": "MIT",
+  "mcpServers": {
+    "ynab-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "ynab-mcp-server@0.13.0"
+      ]
+    }
+  }
+}

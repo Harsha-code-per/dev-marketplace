@@ -1,0 +1,13 @@
+{
+  "name": "qiskit-ibm-runtime-mcp-server",
+  "description": "MCP server for IBM Quantum computing services through Qiskit IBM Runtime",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "qiskit-ibm-runtime-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "qiskit-ibm-runtime-mcp-server==0.6.2"
+      ]
+    }
+  }
+}

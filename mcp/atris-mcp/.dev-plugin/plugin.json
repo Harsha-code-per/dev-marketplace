@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "atris@3.102.1"
+        "atris@3.102.4"
       ]
     }
   }

@@ -1,12 +1,12 @@
 {
   "name": "poe2brain-mcp",
-  "description": "Path of Exile 2 MCP engine: synced gamedata, headless PoB2, crafting solver, trade2 & loot filters.",
+  "description": "Path of Exile 2 1.0 game data, headless PoB2 calculations, crafting, Trade2 and loot filters.",
   "license": "GPL-3.0",
   "mcpServers": {
     "poe2brain": {
       "command": "uvx",
       "args": [
-        "poe2brain==0.4.2"
+        "poe2brain==0.6.1"
       ]
     }
   }

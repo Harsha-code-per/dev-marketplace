@@ -1,0 +1,13 @@
+{
+  "name": "qiskit-docs-mcp-server",
+  "description": "MCP server for querying and retrieving Qiskit documentation, guides, and API references",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "qiskit-docs-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "qiskit-docs-mcp-server==0.3.0"
+      ]
+    }
+  }
+}

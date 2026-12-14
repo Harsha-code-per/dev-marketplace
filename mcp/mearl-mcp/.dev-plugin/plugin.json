@@ -1,0 +1,14 @@
+{
+  "name": "mearl-mcp",
+  "description": "Browser, desktop, and mobile automation & debugging for AI agents with live Fetch mocks.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mearl": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mearl/mcp-server@3.9.0"
+      ]
+    }
+  }
+}

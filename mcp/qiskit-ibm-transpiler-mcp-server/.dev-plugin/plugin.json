@@ -1,0 +1,13 @@
+{
+  "name": "qiskit-ibm-transpiler-mcp-server",
+  "description": "MCP server for AI Transpiler IBM Quantum services",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "qiskit-ibm-transpiler-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "qiskit-ibm-transpiler-mcp-server==0.4.1"
+      ]
+    }
+  }
+}

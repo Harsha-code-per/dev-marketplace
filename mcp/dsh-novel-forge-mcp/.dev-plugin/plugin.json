@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "dsh-novel-forge@1.15.6"
+        "dsh-novel-forge@1.15.7"
       ]
     }
   }

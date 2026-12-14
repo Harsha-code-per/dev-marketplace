@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@touchskyer/memex@0.1.8"
+        "@touchskyer/memex@0.4.3"
       ]
     }
   }

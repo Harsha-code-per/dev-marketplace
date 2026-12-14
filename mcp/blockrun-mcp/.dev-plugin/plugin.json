@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@blockrun/mcp@0.60.2"
+        "@blockrun/mcp@0.60.3"
       ]
     }
   }

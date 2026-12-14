@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "glitchless-mcp@0.25.1"
+        "glitchless-mcp@0.25.3"
       ]
     }
   }

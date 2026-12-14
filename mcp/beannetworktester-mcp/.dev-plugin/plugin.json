@@ -1,0 +1,13 @@
+{
+  "name": "beannetworktester-mcp",
+  "description": "Plan and run bad-network tests: slow down, break or cut one program's traffic.",
+  "license": "GPL-3.0",
+  "mcpServers": {
+    "beannetworktester": {
+      "command": "uvx",
+      "args": [
+        "beannetworktester==1.2.0"
+      ]
+    }
+  }
+}

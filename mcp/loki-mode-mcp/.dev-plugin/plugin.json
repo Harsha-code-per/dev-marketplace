@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "loki-mode@11.244.0"
+        "loki-mode@11.245.0"
       ]
     }
   }

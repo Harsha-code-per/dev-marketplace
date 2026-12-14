@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mikromcp@1.21.0"
+        "mikromcp@1.21.1"
       ]
     }
   }

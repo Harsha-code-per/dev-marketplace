@@ -6,7 +6,7 @@
     "decision-cascade": {
       "command": "uvx",
       "args": [
-        "decision-cascade==1.16.3"
+        "decision-cascade==1.16.4"
       ]
     }
   }
