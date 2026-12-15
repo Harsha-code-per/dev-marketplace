@@ -1,0 +1,11 @@
+{
+  "name": "uistacks-mcp",
+  "description": "Search animated React components, blocks and templates, then get their code and install commands.",
+  "license": "MIT",
+  "mcpServers": {
+    "uistacks": {
+      "type": "http",
+      "url": "https://uistacks.dev/mcp"
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "mcp-js",
-  "description": "Run JavaScript and TypeScript in sandboxed V8 isolates with policy-controlled host capabilities.",
+  "description": "Code mode with policy: one run_js tool, sandboxed V8, OPA/Rego-gated capabilities, heap snapshots.",
   "license": "AGPL-3.0",
   "mcpServers": {
     "mcp-js": {
@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "docker.io/wholelottahoopla/mcp-js:0.23.3"
+        "docker.io/wholelottahoopla/mcp-js:0.24.0"
       ]
     }
   }

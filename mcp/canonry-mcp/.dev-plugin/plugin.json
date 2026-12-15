@@ -1,13 +1,13 @@
 {
   "name": "canonry-mcp",
-  "description": "Check which pages AI answers cite by location and which pages AI crawlers visited.",
+  "description": "Find AI visibility gaps, check site and traffic evidence, and build briefs from the findings.",
   "license": "MIT",
   "mcpServers": {
     "canonry": {
       "command": "npx",
       "args": [
         "-y",
-        "@canonry/canonry@7.147.3"
+        "@canonry/canonry@7.167.0"
       ]
     }
   }

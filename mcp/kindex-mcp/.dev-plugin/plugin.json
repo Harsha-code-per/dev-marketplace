@@ -6,7 +6,7 @@
     "kindex": {
       "command": "uvx",
       "args": [
-        "kindex==0.54.2"
+        "kindex==0.54.3"
       ]
     }
   }

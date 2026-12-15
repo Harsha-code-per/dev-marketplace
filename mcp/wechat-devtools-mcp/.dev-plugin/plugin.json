@@ -1,12 +1,12 @@
 {
   "name": "wechat-devtools-mcp",
-  "description": "MCP Server for WeChat DevTools CLI - Automate development & testing with 7 aggregated APIs.",
+  "description": "AI agents compile, screenshot, debug and automate WeChat Mini Programs (微信小程序) via WeChat DevTools.",
   "license": "MIT",
   "mcpServers": {
     "wechat-devtools-mcp": {
       "command": "uvx",
       "args": [
-        "wechat-devtools-mcp==0.9.25"
+        "wechat-devtools-mcp==0.9.32"
       ]
     }
   }

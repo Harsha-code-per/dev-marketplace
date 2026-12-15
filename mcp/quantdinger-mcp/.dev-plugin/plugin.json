@@ -1,0 +1,13 @@
+{
+  "name": "quantdinger-mcp",
+  "description": "Research factors, backtest strategies, inspect portfolios and submit authorized trading orders.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "quantdinger": {
+      "command": "uvx",
+      "args": [
+        "quantdinger-mcp==0.9.2"
+      ]
+    }
+  }
+}

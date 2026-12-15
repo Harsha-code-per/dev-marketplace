@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@betterdb/mcp@1.8.0"
+        "@betterdb/mcp@1.9.0"
       ]
     }
   }

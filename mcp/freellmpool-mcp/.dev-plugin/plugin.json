@@ -1,12 +1,12 @@
 {
   "name": "freellmpool-mcp",
-  "description": "OpenAI-compatible MCP gateway cataloging 22 LLM providers, with routing, failover, and tools.",
+  "description": "OpenAI-compatible MCP gateway cataloging 23 LLM providers, with routing, failover, and tools.",
   "license": "MIT",
   "mcpServers": {
     "freellmpool": {
       "command": "uvx",
       "args": [
-        "freellmpool==0.13.0"
+        "freellmpool==0.14.0"
       ]
     }
   }

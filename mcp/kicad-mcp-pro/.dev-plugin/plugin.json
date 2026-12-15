@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "kicad-mcp-pro@4.30.4"
+        "kicad-mcp-pro@4.31.1"
       ]
     }
   }

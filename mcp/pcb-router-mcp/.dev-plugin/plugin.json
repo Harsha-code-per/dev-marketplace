@@ -6,7 +6,7 @@
     "pcb-router": {
       "command": "uvx",
       "args": [
-        "pcb-router==0.1.2"
+        "pcb-router==0.1.3"
       ]
     }
   }

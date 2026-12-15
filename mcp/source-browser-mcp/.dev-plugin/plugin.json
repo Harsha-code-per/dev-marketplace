@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@walkeros/mcp-source-browser@4.5.0"
+        "@walkeros/mcp-source-browser@4.11.0"
       ]
     }
   }

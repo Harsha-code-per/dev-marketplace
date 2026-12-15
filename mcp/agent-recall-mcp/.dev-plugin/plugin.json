@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "agent-recall-mcp@3.5.3"
+        "agent-recall-mcp@3.6.4"
       ]
     }
   }

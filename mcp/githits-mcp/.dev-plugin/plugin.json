@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "githits@0.45.0"
+        "githits@0.46.0"
       ]
     }
   }

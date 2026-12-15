@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "manina@0.2.19"
+        "manina@0.2.20"
       ]
     }
   }

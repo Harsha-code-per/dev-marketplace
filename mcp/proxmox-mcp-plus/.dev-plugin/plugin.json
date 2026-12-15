@@ -6,7 +6,7 @@
     "proxmox-mcp-plus": {
       "command": "uvx",
       "args": [
-        "proxmox-mcp-plus==0.8.0"
+        "proxmox-mcp-plus==0.8.1"
       ]
     }
   }

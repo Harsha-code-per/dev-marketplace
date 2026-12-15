@@ -6,7 +6,7 @@
     "poe2brain": {
       "command": "uvx",
       "args": [
-        "poe2brain==0.6.1"
+        "poe2brain==0.8.0"
       ]
     }
   }

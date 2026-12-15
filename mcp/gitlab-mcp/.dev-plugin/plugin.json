@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@zereight/mcp-gitlab@3.2.0"
+        "@zereight/mcp-gitlab@3.3.0"
       ]
     }
   }

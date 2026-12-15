@@ -6,7 +6,7 @@
     "crowdsentinel-mcp-server": {
       "command": "uvx",
       "args": [
-        "crowdsentinel-mcp-server==0.7.4"
+        "crowdsentinel-mcp-server==0.7.5"
       ]
     }
   }

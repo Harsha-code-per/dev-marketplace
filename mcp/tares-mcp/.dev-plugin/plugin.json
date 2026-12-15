@@ -6,7 +6,7 @@
     "tares": {
       "command": "uvx",
       "args": [
-        "tares==2.1.5"
+        "tares==2.2.1"
       ]
     }
   }

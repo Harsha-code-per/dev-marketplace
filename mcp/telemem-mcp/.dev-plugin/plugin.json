@@ -6,7 +6,7 @@
     "telemem": {
       "command": "uvx",
       "args": [
-        "telemem==1.10.1"
+        "telemem==1.11.0"
       ]
     }
   }

@@ -1,13 +1,13 @@
 {
   "name": "flow-mcp",
-  "description": "Build, validate, simulate, and deploy walkerOS event pipelines",
+  "description": "Local flow tools: validate, simulate, bundle, push. Remote: projects, saved flows, deployments.",
   "license": "MIT",
   "mcpServers": {
     "flow": {
       "command": "npx",
       "args": [
         "-y",
-        "@walkeros/mcp@4.5.0"
+        "@walkeros/mcp@4.11.0"
       ]
     }
   }

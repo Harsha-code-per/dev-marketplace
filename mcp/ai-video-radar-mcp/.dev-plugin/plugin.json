@@ -1,0 +1,11 @@
+{
+  "name": "ai-video-radar-mcp",
+  "description": "Free read-only MCP server for daily AI video trends from YouTube, TikTok, Bilibili, Douyin and X.",
+  "license": "MIT",
+  "mcpServers": {
+    "ai-video-radar": {
+      "type": "http",
+      "url": "https://lab.ytdeepsea.com/mcp"
+    }
+  }
+}

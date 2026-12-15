@@ -1,0 +1,13 @@
+{
+  "name": "news-fetch-mcp",
+  "description": "Fetch news articles as Markdown with confidence scores; discover articles via RSS and sitemaps.",
+  "license": "MIT",
+  "mcpServers": {
+    "news-fetch": {
+      "command": "uvx",
+      "args": [
+        "news-fetch==1.2.1"
+      ]
+    }
+  }
+}

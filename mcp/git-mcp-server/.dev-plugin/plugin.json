@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@cyanheads/git-mcp-server@3.0.1"
+        "@cyanheads/git-mcp-server@3.0.2"
       ]
     }
   }

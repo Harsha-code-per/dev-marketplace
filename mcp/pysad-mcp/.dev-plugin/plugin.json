@@ -1,0 +1,13 @@
+{
+  "name": "pysad-mcp",
+  "description": "Streaming anomaly detection, drift monitoring, and feature attribution over MCP.",
+  "license": "BSD-3-Clause",
+  "mcpServers": {
+    "pysad": {
+      "command": "uvx",
+      "args": [
+        "pysad==0.10.0"
+      ]
+    }
+  }
+}
