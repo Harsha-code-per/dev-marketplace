@@ -6,7 +6,7 @@
     "pysad": {
       "command": "uvx",
       "args": [
-        "pysad==0.10.0"
+        "pysad==0.10.1"
       ]
     }
   }

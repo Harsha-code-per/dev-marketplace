@@ -1,12 +1,13 @@
 {
   "name": "virustotal-mcp",
-  "description": "Official VirusTotal MCP server: threat reports, file and URL submissions, and analysis recovery.",
-  "license": "Apache-2.0",
+  "description": "MCP server for querying VirusTotal API with comprehensive security analysis tools.",
+  "license": "MIT",
   "mcpServers": {
-    "virustotal-mcp": {
-      "command": "uvx",
+    "virustotal": {
+      "command": "npx",
       "args": [
-        "vt-mcp==0.9.9"
+        "-y",
+        "@burtthecoder/mcp-virustotal@1.0.42"
       ]
     }
   }

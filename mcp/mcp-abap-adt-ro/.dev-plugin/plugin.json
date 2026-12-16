@@ -1,13 +1,13 @@
 {
   "name": "mcp-abap-adt-ro",
-  "description": "Read-only MCP server for SAP ABAP ADT over HTTP, RFC or SNC: the readonly, system and search tools",
+  "description": "Read-only SAP ABAP ADT, onprem and BTP: where-used, search, source, ATC results, transports, abapGit",
   "license": "Apache-2.0",
   "mcpServers": {
     "mcp-abap-adt-ro": {
       "command": "npx",
       "args": [
         "-y",
-        "@mcp-abap-adt/core-ro@20.0.0"
+        "@mcp-abap-adt/core-ro@26.5.14"
       ]
     }
   }

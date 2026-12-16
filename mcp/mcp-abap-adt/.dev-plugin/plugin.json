@@ -1,13 +1,13 @@
 {
   "name": "mcp-abap-adt",
-  "description": "MCP server for SAP ABAP ADT over HTTP, RFC or SNC: repository analysis and RAP/classic ABAP CRUD",
+  "description": "SAP ABAP ADT, onprem and BTP: CRUD, where-used, ATC, unit tests, transports, debugger, abapGit",
   "license": "Apache-2.0",
   "mcpServers": {
     "mcp-abap-adt": {
       "command": "npx",
       "args": [
         "-y",
-        "@mcp-abap-adt/core@23.1.0"
+        "@mcp-abap-adt/core@26.5.14"
       ]
     }
   }

@@ -1,13 +1,13 @@
 {
   "name": "mcp-abap-adt-compact-ro",
-  "description": "Read-only compact MCP server for SAP ABAP ADT: the compact tools that change nothing",
+  "description": "Read-only compact SAP ABAP ADT for onprem and BTP: reads, where-used, checks, transports, abapGit",
   "license": "Apache-2.0",
   "mcpServers": {
     "mcp-abap-adt-compact-ro": {
       "command": "npx",
       "args": [
         "-y",
-        "@mcp-abap-adt/compact-ro@20.0.0"
+        "@mcp-abap-adt/compact-ro@26.5.14"
       ]
     }
   }

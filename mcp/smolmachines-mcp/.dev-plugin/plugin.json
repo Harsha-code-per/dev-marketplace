@@ -1,0 +1,14 @@
+{
+  "name": "smolmachines-mcp",
+  "description": "Gives any agent its own branchable microVM: run commands, branch, checkpoint and restore.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "smolmachines-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "smolmachines-mcp@1.41.3"
+      ]
+    }
+  }
+}

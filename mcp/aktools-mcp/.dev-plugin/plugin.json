@@ -6,7 +6,7 @@
     "aktools": {
       "command": "uvx",
       "args": [
-        "aktools==0.1.13"
+        "aktools==0.1.14"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "claude-prompts@4.0.1"
+        "claude-prompts@5.1.1"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "dsh-baton-mcp@0.7.0"
+        "dsh-baton-mcp@0.7.1"
       ]
     }
   }
