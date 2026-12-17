@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@dollhousemcp/mcp-server@2.1.0"
+        "@dollhousemcp/mcp-server@2.1.1"
       ]
     }
   }

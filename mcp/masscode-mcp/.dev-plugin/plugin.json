@@ -1,0 +1,14 @@
+{
+  "name": "masscode-mcp",
+  "description": "Local stdio-to-loopback MCP bridge for the massCode Markdown developer workspace.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "masscode": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@masscode/mcp-bridge@0.1.1"
+      ]
+    }
+  }
+}

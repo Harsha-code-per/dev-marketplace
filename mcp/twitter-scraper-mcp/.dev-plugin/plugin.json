@@ -1,0 +1,11 @@
+{
+  "name": "twitter-scraper-mcp",
+  "description": "Scrape X/Twitter tweets, posts, replies, profiles and followers by keyword, user or date. No login.",
+  "license": "MIT",
+  "mcpServers": {
+    "twitter-scraper": {
+      "type": "http",
+      "url": "https://mcp.apify.com/?tools=altimis/scweet"
+    }
+  }
+}

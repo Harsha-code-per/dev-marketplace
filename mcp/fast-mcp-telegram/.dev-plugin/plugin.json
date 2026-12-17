@@ -1,12 +1,12 @@
 {
   "name": "fast-mcp-telegram",
-  "description": "Multi-tenant Telegram gateway for AI agents — HTTP+stdio, 8 tools, MTProto User API",
+  "description": "Multi-tenant Telegram gateway for AI agents — HTTP+stdio, 9 tools, MTProto User API",
   "license": "MIT",
   "mcpServers": {
     "fast-mcp-telegram": {
       "command": "uvx",
       "args": [
-        "fast-mcp-telegram==0.46.2"
+        "fast-mcp-telegram==0.47.0"
       ]
     }
   }

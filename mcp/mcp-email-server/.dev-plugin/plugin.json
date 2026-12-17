@@ -1,0 +1,13 @@
+{
+  "name": "mcp-email-server",
+  "description": "Local multi-account IMAP and SMTP MCP server for reading, organizing, and sending email.",
+  "license": "BSD-3-Clause",
+  "mcpServers": {
+    "mcp-email-server": {
+      "command": "uvx",
+      "args": [
+        "mcp-email-server==1.20.3"
+      ]
+    }
+  }
+}

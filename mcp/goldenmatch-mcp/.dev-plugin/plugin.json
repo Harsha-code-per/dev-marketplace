@@ -6,7 +6,7 @@
     "goldenmatch": {
       "command": "uvx",
       "args": [
-        "goldenmatch==3.25.0"
+        "goldenmatch==3.25.1"
       ]
     }
   }

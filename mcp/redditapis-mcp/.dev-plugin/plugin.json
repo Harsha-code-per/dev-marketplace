@@ -1,0 +1,14 @@
+{
+  "name": "redditapis-mcp",
+  "description": "Reddit API as 76 MCP tools: search, subreddits, posts, comments, users, monitors, writes, feedback.",
+  "license": "MIT",
+  "mcpServers": {
+    "redditapis-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "redditapis-mcp@0.22.1"
+      ]
+    }
+  }
+}
