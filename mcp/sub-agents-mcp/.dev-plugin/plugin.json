@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "sub-agents-mcp@0.15.1"
+        "sub-agents-mcp@0.16.0"
       ]
     }
   }

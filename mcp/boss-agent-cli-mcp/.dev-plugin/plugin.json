@@ -1,6 +1,6 @@
 {
   "name": "boss-agent-cli-mcp",
-  "description": "BOSS Zhipin job search, welfare filtering, applications, recruiter workflows and resumes for agents.",
+  "description": "Schema-driven BOSS Zhipin CLI and MCP harness with structured JSON and resumable workflows.",
   "license": "MIT",
   "mcpServers": {
     "boss-agent-cli": {
@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/can4hou6joeng4/boss-agent-cli:4.0.0"
+        "ghcr.io/can4hou6joeng4/boss-agent-cli:4.1.0"
       ]
     }
   }

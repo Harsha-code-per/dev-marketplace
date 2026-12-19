@@ -1,0 +1,11 @@
+{
+  "name": "rdyrct-mcp",
+  "description": "Create and manage short links and QR codes, and read click analytics, on your own domain.",
+  "license": "MIT",
+  "mcpServers": {
+    "rdyrct": {
+      "type": "http",
+      "url": "https://rdyrct.com/api/mcp"
+    }
+  }
+}

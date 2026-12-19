@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mobai-mcp@1.2.1"
+        "mobai-mcp@2.12.0"
       ]
     }
   }

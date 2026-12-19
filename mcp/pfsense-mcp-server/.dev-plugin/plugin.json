@@ -1,0 +1,13 @@
+{
+  "name": "pfsense-mcp-server",
+  "description": "Manage pfSense firewalls over the REST API v2: rules, NAT, VPN, DHCP, DNS, diagnostics.",
+  "license": "MIT",
+  "mcpServers": {
+    "pfsense-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "pfsense-mcp==1.2.1"
+      ]
+    }
+  }
+}

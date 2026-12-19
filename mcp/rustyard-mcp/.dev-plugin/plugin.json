@@ -1,0 +1,11 @@
+{
+  "name": "rustyard-mcp",
+  "description": "Search Rustyard's registry of apps written in Rust and find Rust alternatives to common programs.",
+  "license": "MIT",
+  "mcpServers": {
+    "rustyard": {
+      "type": "http",
+      "url": "https://api.rustyard.store/mcp"
+    }
+  }
+}

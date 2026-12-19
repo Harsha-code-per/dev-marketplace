@@ -1,0 +1,14 @@
+{
+  "name": "scrt-link-mcp",
+  "description": "Let AI agents request and share secrets without the values ever entering the model's context.",
+  "license": "MIT",
+  "mcpServers": {
+    "scrt-link": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@scrt-link/mcp@0.1.2"
+      ]
+    }
+  }
+}

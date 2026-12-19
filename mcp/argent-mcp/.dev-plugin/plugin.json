@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@swmansion/argent@0.38.0"
+        "@swmansion/argent@0.39.0"
       ]
     }
   }

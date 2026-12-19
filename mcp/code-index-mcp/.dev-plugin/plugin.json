@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@regsorm/code-index-mcp@1.20.2"
+        "@regsorm/code-index-mcp@1.20.5"
       ]
     }
   }

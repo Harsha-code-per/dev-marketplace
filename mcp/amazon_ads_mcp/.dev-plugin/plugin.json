@@ -1,0 +1,11 @@
+{
+  "name": "amazon_ads_mcp",
+  "description": "Manage Amazon Ads campaigns, pull reports and run AMC queries. Browser OAuth or self-hosted.",
+  "license": "MIT",
+  "mcpServers": {
+    "amazon_ads_mcp": {
+      "type": "http",
+      "url": "https://ads.kuudo.com/mcp"
+    }
+  }
+}

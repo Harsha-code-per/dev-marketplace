@@ -1,0 +1,13 @@
+{
+  "name": "open-computeruse-mcp",
+  "description": "Cross-platform Windows & macOS Computer Use MCP: lean UIA DSL, local OCR, Playbooks, OAuth 2.1.",
+  "license": "MIT",
+  "mcpServers": {
+    "open-computeruse": {
+      "command": "uvx",
+      "args": [
+        "open-computeruse==3.0.7"
+      ]
+    }
+  }
+}

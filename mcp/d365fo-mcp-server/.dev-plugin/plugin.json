@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "d365fo-mcp@1.27.1"
+        "d365fo-mcp@1.28.0"
       ]
     }
   }

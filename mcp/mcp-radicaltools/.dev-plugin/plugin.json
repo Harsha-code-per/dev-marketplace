@@ -1,0 +1,14 @@
+{
+  "name": "mcp-radicaltools",
+  "description": "Read and edit a C4 architecture model with ADRs and requirements, kept as Markdown in your repo.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@radicaltools/mcp@0.7.0"
+      ]
+    }
+  }
+}

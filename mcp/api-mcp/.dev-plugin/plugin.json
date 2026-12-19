@@ -1,0 +1,13 @@
+{
+  "name": "api-mcp",
+  "description": "Connect AI agents to primary sources - markets, macro, news, earth, network, entities and research.",
+  "license": "MIT",
+  "mcpServers": {
+    "api-mcp": {
+      "command": "uvx",
+      "args": [
+        "sugra-api-mcp==0.14.1"
+      ]
+    }
+  }
+}

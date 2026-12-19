@@ -1,0 +1,20 @@
+{
+  "name": "capsa-mcp",
+  "description": "A memory and knowledge base for AI agents: OKF markdown in PostgreSQL, served over MCP.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "capsa": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "CAPSA_SERVER_URL",
+        "-e",
+        "CAPSA_TOKEN",
+        "ghcr.io/svetlovtech/capsa-server:0.7.1"
+      ]
+    }
+  }
+}

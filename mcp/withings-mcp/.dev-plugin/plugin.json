@@ -1,0 +1,11 @@
+{
+  "name": "withings-mcp",
+  "description": "MCP server for Withings health data — sleep, activity, heart, and body metrics.",
+  "license": "MIT",
+  "mcpServers": {
+    "withings": {
+      "type": "http",
+      "url": "https://withings-mcp.com/mcp"
+    }
+  }
+}

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "figma-developer-mcp@0.13.2"
+        "figma-developer-mcp@0.13.3"
       ]
     }
   }

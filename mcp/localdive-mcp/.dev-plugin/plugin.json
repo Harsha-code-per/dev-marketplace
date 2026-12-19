@@ -1,0 +1,14 @@
+{
+  "name": "localdive-mcp",
+  "description": "Local audio computer use for macOS, Windows and Linux. Open source alternative to OpenAI Skydive.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "localdive": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "localdive@0.2.3"
+      ]
+    }
+  }
+}

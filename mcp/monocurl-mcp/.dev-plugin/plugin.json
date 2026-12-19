@@ -1,0 +1,14 @@
+{
+  "name": "monocurl-mcp",
+  "description": "Check, render and live-preview Monocurl math animations; language and stdlib docs.",
+  "license": "MIT",
+  "mcpServers": {
+    "monocurl-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@enigmurl/monocurl-mcp@0.4.0"
+      ]
+    }
+  }
+}

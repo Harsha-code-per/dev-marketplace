@@ -1,0 +1,14 @@
+{
+  "name": "narrowband-mcp",
+  "description": "Drop-in stdio MCP proxy that slims tool definitions and bounds oversized responses.",
+  "license": "MIT",
+  "mcpServers": {
+    "narrowband": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@narrowband/proxy@0.1.1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "pay-mcp",
+  "description": "Discover priced APIs and pay per request (HTTP 402, x402, MPP) with stablecoins.",
+  "license": "MIT",
+  "mcpServers": {
+    "pay": {
+      "type": "http",
+      "url": "https://mcp.pay.sh/connect"
+    }
+  }
+}
