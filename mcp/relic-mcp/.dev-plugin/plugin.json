@@ -1,0 +1,14 @@
+{
+  "name": "relic-mcp",
+  "description": "End-to-end encrypted secrets: list key names and run commands with values redacted from output.",
+  "license": "MIT",
+  "mcpServers": {
+    "relic": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "relic@0.12.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "qrdx-mcp",
+  "description": "QR codes and barcodes that scan: styled designs with a scan check, plus Wi-Fi and payment codes.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "qrdx": {
+      "type": "http",
+      "url": "https://mcp.qrdx.dev/mcp"
+    }
+  }
+}

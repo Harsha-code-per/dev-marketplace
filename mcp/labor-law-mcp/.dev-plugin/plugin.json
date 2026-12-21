@@ -1,0 +1,14 @@
+{
+  "name": "labor-law-mcp",
+  "description": "Japanese labor & social insurance law MCP: e-Gov statutes, MHLW and JAISH safety circulars",
+  "license": "MIT",
+  "mcpServers": {
+    "labor-law-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "labor-law-mcp@0.3.1"
+      ]
+    }
+  }
+}

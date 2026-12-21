@@ -1,0 +1,11 @@
+{
+  "name": "pentru-firme-mcp",
+  "description": "Find a Romanian business page on VreauEstimare.ro and claim it, or sign up a new business.",
+  "license": "MIT",
+  "mcpServers": {
+    "pentru-firme": {
+      "type": "http",
+      "url": "https://mcp.vreauestimare.ro/mcp"
+    }
+  }
+}

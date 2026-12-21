@@ -13,7 +13,7 @@
         "ZABBIX_URL",
         "-e",
         "ZABBIX_API_TOKEN",
-        "ghcr.io/initmax/zabbix-mcp-server:1.50"
+        "ghcr.io/initmax/zabbix-mcp-server:1.51"
       ]
     }
   }

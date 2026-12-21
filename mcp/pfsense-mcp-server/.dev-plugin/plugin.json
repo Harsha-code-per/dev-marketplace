@@ -6,7 +6,7 @@
     "pfsense-mcp-server": {
       "command": "uvx",
       "args": [
-        "pfsense-mcp==1.2.1"
+        "pfsense-mcp==1.4.0"
       ]
     }
   }

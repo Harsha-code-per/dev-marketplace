@@ -1,0 +1,14 @@
+{
+  "name": "mcp-sinogate-hq",
+  "description": "China's frontier LLMs (DeepSeek, Qwen, GLM, Kimi), Seedream image & Seedance video via one key.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sinogate/mcp@0.2.24"
+      ]
+    }
+  }
+}

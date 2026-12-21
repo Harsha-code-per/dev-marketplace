@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "smolmachines-mcp@1.41.3"
+        "smolmachines-mcp@1.43.0"
       ]
     }
   }

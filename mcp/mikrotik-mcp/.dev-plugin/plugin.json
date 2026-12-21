@@ -6,7 +6,7 @@
     "mikrotik-mcp": {
       "command": "uvx",
       "args": [
-        "mcp-server-mikrotik==0.37.0.0"
+        "mcp-server-mikrotik==0.40.0.0"
       ]
     }
   }

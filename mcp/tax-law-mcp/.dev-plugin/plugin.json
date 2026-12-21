@@ -1,0 +1,14 @@
+{
+  "name": "tax-law-mcp",
+  "description": "Japanese tax law MCP: e-Gov statutes, NTA administrative circulars, KFS tax tribunal decisions",
+  "license": "MIT",
+  "mcpServers": {
+    "tax-law-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "tax-law-mcp@0.8.1"
+      ]
+    }
+  }
+}

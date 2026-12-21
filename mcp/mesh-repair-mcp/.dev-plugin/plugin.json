@@ -1,0 +1,13 @@
+{
+  "name": "mesh-repair-mcp",
+  "description": "Repair local meshes, verify CAD exports and generate offline visual inspection reports.",
+  "license": "MIT",
+  "mcpServers": {
+    "mesh-repair-mcp": {
+      "command": "uvx",
+      "args": [
+        "mesh-repair-mcp==0.6.0"
+      ]
+    }
+  }
+}

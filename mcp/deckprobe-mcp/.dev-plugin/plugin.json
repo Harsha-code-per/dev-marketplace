@@ -1,0 +1,14 @@
+{
+  "name": "deckprobe-mcp",
+  "description": "Inspect PDF, Office, and iWork documents without rendering: counts, metadata, security signals",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "deckprobe": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@deckprobe/mcp@0.1.3"
+      ]
+    }
+  }
+}

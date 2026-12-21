@@ -6,7 +6,7 @@
     "kitsune": {
       "command": "uvx",
       "args": [
-        "kitsune-browser-mcp==0.9.2"
+        "kitsune-browser-mcp==0.9.3"
       ]
     }
   }

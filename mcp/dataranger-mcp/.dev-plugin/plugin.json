@@ -1,0 +1,13 @@
+{
+  "name": "dataranger-mcp",
+  "description": "Read-only data patrol for AI agents: find broken partitions, prove fixes, escalate the rest.",
+  "license": "MIT",
+  "mcpServers": {
+    "dataranger": {
+      "command": "uvx",
+      "args": [
+        "dataranger==0.9.5"
+      ]
+    }
+  }
+}

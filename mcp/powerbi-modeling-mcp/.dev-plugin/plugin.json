@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@microsoft/powerbi-modeling-mcp@1.0.1"
+        "@microsoft/powerbi-modeling-mcp@1.0.2"
       ]
     }
   }

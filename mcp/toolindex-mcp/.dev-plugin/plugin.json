@@ -1,0 +1,11 @@
+{
+  "name": "toolindex-mcp",
+  "description": "Search the ToolIndex directory of agent tools, and draft and submit your own listings for review.",
+  "license": "MIT",
+  "mcpServers": {
+    "toolindex": {
+      "type": "http",
+      "url": "https://toolindex.org/mcp"
+    }
+  }
+}

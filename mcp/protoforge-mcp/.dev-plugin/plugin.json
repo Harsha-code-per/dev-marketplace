@@ -1,0 +1,13 @@
+{
+  "name": "protoforge-mcp",
+  "description": "MCP server driving a simulated industrial IoT lab: 39 protocols, fault injection, capture triage.",
+  "license": "MIT",
+  "mcpServers": {
+    "protoforge": {
+      "command": "uvx",
+      "args": [
+        "protoforge-sim==1.19.2"
+      ]
+    }
+  }
+}

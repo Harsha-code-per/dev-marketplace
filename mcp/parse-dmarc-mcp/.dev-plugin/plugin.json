@@ -1,0 +1,16 @@
+{
+  "name": "parse-dmarc-mcp",
+  "description": "Query your DMARC aggregate reports: compliance, sending IPs, SPF and DKIM results.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "parse-dmarc": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/dmarcguardhq/parse-dmarc:v1.8.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "jellyfin-mcp",
+  "description": "Search, play, and manage the media on your Jellyfin server, and troubleshoot or administer it.",
+  "license": "MIT",
+  "mcpServers": {
+    "jellyfin-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@jaredtrent/jellyfin-mcp@2026.1219.1"
+      ]
+    }
+  }
+}
