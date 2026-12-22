@@ -1,0 +1,14 @@
+{
+  "name": "codebase-memory-mcp",
+  "description": "Local code intelligence connecting code, docs and infrastructure for developers and AI agents.",
+  "license": "MIT",
+  "mcpServers": {
+    "codebase-memory-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "codebase-memory-mcp@0.13.0"
+      ]
+    }
+  }
+}

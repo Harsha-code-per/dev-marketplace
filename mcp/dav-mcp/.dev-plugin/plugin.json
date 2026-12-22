@@ -1,0 +1,14 @@
+{
+  "name": "dav-mcp",
+  "description": "AI-orchestrated calendars, contacts & tasks across any DAV platform. 27 tools, field-agnostic.",
+  "license": "MIT",
+  "mcpServers": {
+    "dav-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "dav-mcp@6.0.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "cli-mcp",
+  "description": "Connect MCP clients to 2,900+ AI models without managing provider API keys.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "cli": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sandbaseai/cli@0.3.14"
+      ]
+    }
+  }
+}

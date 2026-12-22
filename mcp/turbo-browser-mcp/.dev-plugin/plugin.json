@@ -1,0 +1,14 @@
+{
+  "name": "turbo-browser-mcp",
+  "description": "Playwright MCP server with compact DOM deltas, 1-call form filling, and default Submit guards.",
+  "license": "MIT",
+  "mcpServers": {
+    "turbo-browser-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "turbo-browser-mcp@0.7.8"
+      ]
+    }
+  }
+}

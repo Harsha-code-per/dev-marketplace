@@ -1,0 +1,14 @@
+{
+  "name": "gemini-local-master-hub-mcp",
+  "description": "Universal MCP & OpenAPI hub (53 tools) for Gemini, Muse, Today, Cue, Claude, ChatGPT & local PCs.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "gemini-local-master-hub": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "gemini-local-master-hub@2.11.5"
+      ]
+    }
+  }
+}

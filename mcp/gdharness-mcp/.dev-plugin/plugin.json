@@ -1,13 +1,13 @@
 {
   "name": "gdharness-mcp",
-  "description": "A harness for driving a Godot 4 project from an agent: addons, runtime bridge, MCP server, CLI.",
+  "description": "Lets an AI coding agent play, test and debug your Godot 4 game. MCP server, addons and CLI.",
   "license": "MIT",
   "mcpServers": {
     "gdharness": {
       "command": "npx",
       "args": [
         "-y",
-        "gdharness@1.4.54"
+        "gdharness@1.4.56"
       ]
     }
   }

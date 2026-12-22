@@ -1,0 +1,11 @@
+{
+  "name": "flightclaw-mcp",
+  "description": "Search, price-track and book flights from about 300 airlines, paid on a hosted checkout link.",
+  "license": "MIT",
+  "mcpServers": {
+    "flightclaw": {
+      "type": "http",
+      "url": "https://mcp.flightclaw.com/mcp"
+    }
+  }
+}

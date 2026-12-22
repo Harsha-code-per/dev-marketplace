@@ -1,0 +1,13 @@
+{
+  "name": "gflow-cli-mcp",
+  "description": "Google Flow MCP server and CLI: Veo 3.1 and Omni video, Nano Banana images",
+  "license": "MIT",
+  "mcpServers": {
+    "gflow-cli": {
+      "command": "uvx",
+      "args": [
+        "gflow-cli==0.121.0"
+      ]
+    }
+  }
+}

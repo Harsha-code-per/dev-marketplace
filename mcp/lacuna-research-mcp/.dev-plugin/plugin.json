@@ -1,0 +1,13 @@
+{
+  "name": "lacuna-research-mcp",
+  "description": "Search 2.3M ML and AI papers, benchmarks, code, datasets, authors and research directions.",
+  "license": "MIT",
+  "mcpServers": {
+    "lacuna-research-mcp": {
+      "command": "uvx",
+      "args": [
+        "lacuna-research-mcp==0.6.25"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "bitview-mcp",
+  "description": "Read-only Bitcoin chain, mempool, mining, market and on-chain analytics, with a skill; no API key.",
+  "license": "MIT",
+  "mcpServers": {
+    "bitview": {
+      "type": "http",
+      "url": "https://bitview.space/mcp"
+    }
+  }
+}

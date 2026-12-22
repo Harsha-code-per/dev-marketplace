@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "kokon-mcp@0.13.2"
+        "kokon-mcp@0.14.0"
       ]
     }
   }

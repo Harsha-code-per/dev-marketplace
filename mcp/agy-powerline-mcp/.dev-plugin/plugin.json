@@ -1,0 +1,14 @@
+{
+  "name": "agy-powerline-mcp",
+  "description": "Read-only MCP stdio server for agy-powerline config, widgets, themes, usage, and diagnostics.",
+  "license": "MIT",
+  "mcpServers": {
+    "agy-powerline-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "agy-powerline-mcp@0.1.2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "linkedin-mcp-server",
+  "description": "Access LinkedIn profiles, companies, jobs and messages through your own logged-in browser session.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "linkedin-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-linkedin==4.33.0"
+      ]
+    }
+  }
+}

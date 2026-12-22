@@ -1,0 +1,11 @@
+{
+  "name": "viberaven-guides-mcp",
+  "description": "Review Supabase SQL and prove PostgreSQL races and data integrity bugs in-process with fixes.",
+  "license": "MIT",
+  "mcpServers": {
+    "viberaven-guides": {
+      "type": "http",
+      "url": "https://viberaven.dev/mcp?src=official-registry"
+    }
+  }
+}

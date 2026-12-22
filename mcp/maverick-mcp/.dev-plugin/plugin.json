@@ -1,0 +1,16 @@
+{
+  "name": "maverick-mcp",
+  "description": "Stock analysis MCP server with market data, technical indicators, and AI research tools.",
+  "license": "MIT",
+  "mcpServers": {
+    "maverick-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/wshobson/maverick-mcp:1.2.2"
+      ]
+    }
+  }
+}

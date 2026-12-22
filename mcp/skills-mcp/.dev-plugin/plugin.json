@@ -1,0 +1,13 @@
+{
+  "name": "skills-mcp",
+  "description": "9-tool MCP server for brand-consistent video ads, reels, and carousels.",
+  "license": "MIT",
+  "mcpServers": {
+    "skills": {
+      "command": "uvx",
+      "args": [
+        "openclips-core==0.6.2"
+      ]
+    }
+  }
+}

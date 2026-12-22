@@ -6,7 +6,7 @@
     "open-computeruse": {
       "command": "uvx",
       "args": [
-        "open-computeruse==3.7.1"
+        "open-computeruse==3.8.0"
       ]
     }
   }

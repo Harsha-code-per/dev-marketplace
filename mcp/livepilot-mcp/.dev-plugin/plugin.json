@@ -1,0 +1,14 @@
+{
+  "name": "livepilot-mcp",
+  "description": "Ableton Live 12: 474 tools, 57 domains, nested devices, native modulation, and audio analysis.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "livepilot": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "livepilot@1.31.1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "wafflebase-mcp",
+  "description": "Read and edit Wafflebase docs, sheets, slides, notes and boards. OAuth 2.1, read-only by default.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "wafflebase": {
+      "type": "http",
+      "url": "https://api.wafflebase.io/mcp"
+    }
+  }
+}

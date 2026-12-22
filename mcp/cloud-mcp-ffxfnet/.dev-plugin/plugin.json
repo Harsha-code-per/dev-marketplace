@@ -1,0 +1,11 @@
+{
+  "name": "cloud-mcp-ffxfnet",
+  "description": "Create and manage VMs, managed databases, firewalls and load balancers in Montréal, Canada.",
+  "license": "MIT",
+  "mcpServers": {
+    "cloud": {
+      "type": "http",
+      "url": "https://ffxf.net/mcp"
+    }
+  }
+}

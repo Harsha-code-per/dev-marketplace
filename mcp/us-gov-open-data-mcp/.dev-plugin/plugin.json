@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "us-gov-open-data-mcp@2026.10.8"
+        "us-gov-open-data-mcp@2026.12.22"
       ]
     }
   }

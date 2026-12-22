@@ -1,0 +1,13 @@
+{
+  "name": "swarmcns-mcp",
+  "description": "The agentic nervous system: Git-native coordination layer and MCP server for AI agents and swarms.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "swarmcns": {
+      "command": "uvx",
+      "args": [
+        "swarmcns==2.7.2"
+      ]
+    }
+  }
+}

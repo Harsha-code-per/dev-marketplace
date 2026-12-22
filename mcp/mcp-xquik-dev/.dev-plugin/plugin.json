@@ -1,0 +1,11 @@
+{
+  "name": "mcp-xquik-dev",
+  "description": "Xquik is the world's fastest and cheapest X (Twitter) data API with the most complete X data.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://xquik.com/mcp"
+    }
+  }
+}

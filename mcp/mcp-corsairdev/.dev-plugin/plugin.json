@@ -1,0 +1,11 @@
+{
+  "name": "mcp-corsairdev",
+  "description": "One MCP URL for Gmail, Slack, GitHub, Notion and 1,000+ more apps, with your rules on every change.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://mcp.corsair.dev/mcp"
+    }
+  }
+}

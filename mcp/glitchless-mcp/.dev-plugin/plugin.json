@@ -1,0 +1,14 @@
+{
+  "name": "glitchless-mcp",
+  "description": "Coding agents can build a game. They don't know how anyone plays it. Glitchless tells them.",
+  "license": "MIT",
+  "mcpServers": {
+    "glitchless": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "glitchless-mcp@0.27.1"
+      ]
+    }
+  }
+}

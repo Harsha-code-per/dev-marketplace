@@ -1,0 +1,11 @@
+{
+  "name": "anarlog-mcp",
+  "description": "Local-first meeting notes for agents: search notes, summaries and transcripts. Cloud via OAuth.",
+  "license": "MIT",
+  "mcpServers": {
+    "anarlog": {
+      "type": "http",
+      "url": "https://api.anarlog.so/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "biomcp",
+  "description": "Search biomedical source records for research. Stdio supports dataset sync and file saves.",
+  "license": "MIT",
+  "mcpServers": {
+    "biomcp": {
+      "command": "uvx",
+      "args": [
+        "biomcp-cli==1.0.0"
+      ]
+    }
+  }
+}
