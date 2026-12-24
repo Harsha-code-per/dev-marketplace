@@ -6,7 +6,7 @@
     "build123d-mcp": {
       "command": "uvx",
       "args": [
-        "build123d-mcp==0.3.93"
+        "build123d-mcp==0.3.94"
       ]
     }
   }

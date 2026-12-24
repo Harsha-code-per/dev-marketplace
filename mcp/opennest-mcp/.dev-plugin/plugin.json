@@ -1,0 +1,13 @@
+{
+  "name": "opennest-mcp",
+  "description": "Nest parts on sheets with little waste: DXF, SVG or shapes in, checked cutting layout out.",
+  "license": "MIT",
+  "mcpServers": {
+    "opennest-mcp": {
+      "command": "uvx",
+      "args": [
+        "opennest-mcp==0.5.0"
+      ]
+    }
+  }
+}

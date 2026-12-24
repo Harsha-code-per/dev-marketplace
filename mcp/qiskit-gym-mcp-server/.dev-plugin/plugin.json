@@ -6,7 +6,7 @@
     "qiskit-gym-mcp-server": {
       "command": "uvx",
       "args": [
-        "qiskit-gym-mcp-server==0.4.2"
+        "qiskit-gym-mcp-server==0.4.3"
       ]
     }
   }

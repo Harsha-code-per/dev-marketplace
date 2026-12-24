@@ -1,0 +1,14 @@
+{
+  "name": "freellmapi-mcp",
+  "description": "Set up FreeLLMAPI and use free LLM models from many providers through one self-hosted router.",
+  "license": "MIT",
+  "mcpServers": {
+    "freellmapi": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "freellmapi@0.10.0"
+      ]
+    }
+  }
+}

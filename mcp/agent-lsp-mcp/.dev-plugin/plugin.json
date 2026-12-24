@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@blackwell-systems/agent-lsp@0.30.0"
+        "@blackwell-systems/agent-lsp@0.30.1"
       ]
     }
   }

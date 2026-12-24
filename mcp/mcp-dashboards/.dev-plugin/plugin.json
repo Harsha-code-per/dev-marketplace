@@ -1,13 +1,13 @@
 {
   "name": "mcp-dashboards",
-  "description": "45+ interactive charts, dashboards, flowcharts, and KPIs inside any AI conversation",
+  "description": "Interactive charts, dashboards, flowcharts and a shared AI + human project board inside AI chats",
   "license": "NOASSERTION",
   "mcpServers": {
     "mcp-dashboards": {
       "command": "npx",
       "args": [
         "-y",
-        "mcp-dashboards@2.4.0"
+        "mcp-dashboards@2.5.0"
       ]
     }
   }

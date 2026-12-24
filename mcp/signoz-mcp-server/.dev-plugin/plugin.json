@@ -1,6 +1,6 @@
 {
   "name": "signoz-mcp-server",
-  "description": "SigNoz MCP server: access metrics, traces, logs, alerts, and dashboards via AI assistants",
+  "description": "Query SigNoz metrics, traces, and logs. Manage dashboards, alerts, and saved views.",
   "license": "Apache-2.0",
   "mcpServers": {
     "signoz-mcp-server": {
@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "docker.io/signoz/signoz-mcp-server:v1.2.0"
+        "docker.io/signoz/signoz-mcp-server:v1.3.0"
       ]
     }
   }

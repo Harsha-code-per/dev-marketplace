@@ -1,0 +1,11 @@
+{
+  "name": "mcp-server-blockscout",
+  "description": "MCP server for Blockscout",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "mcp-server": {
+      "type": "http",
+      "url": "https://mcp.blockscout.com/mcp"
+    }
+  }
+}

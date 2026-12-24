@@ -1,0 +1,11 @@
+{
+  "name": "collective-ai-tools-mcp",
+  "description": "Search AI tools and MCP servers with checked pricing tiers.",
+  "license": "MIT",
+  "mcpServers": {
+    "collective-ai-tools": {
+      "type": "http",
+      "url": "https://collectiveai.tools/mcp"
+    }
+  }
+}

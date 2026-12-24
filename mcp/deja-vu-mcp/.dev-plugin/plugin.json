@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@vshulcz/deja-vu@0.26.2"
+        "@vshulcz/deja-vu@0.26.3"
       ]
     }
   }

@@ -1,6 +1,6 @@
 {
   "name": "beancount-mcp",
-  "description": "Query, edit, and reconcile a hosted Beancount ledger: BQL, reports, files, and bank imports.",
+  "description": "Hosted bookkeeping at Beancount.io: BQL, reports, ledger edits, reconciliation, and bank imports.",
   "license": "MIT",
   "mcpServers": {
     "beancount": {

@@ -1,6 +1,6 @@
 {
   "name": "labwired-mcp",
-  "description": "Design circuits, simulate and verify embedded firmware, and lay out PCBs with AI agents.",
+  "description": "Build real hardware with your AI agent: circuit, firmware, PCB and 3D case, verified.",
   "license": "MIT",
   "mcpServers": {
     "labwired": {

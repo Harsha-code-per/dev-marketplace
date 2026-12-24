@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "proton-mail-bridge-client@2.24.0"
+        "proton-mail-bridge-client@2.25.2"
       ]
     }
   }

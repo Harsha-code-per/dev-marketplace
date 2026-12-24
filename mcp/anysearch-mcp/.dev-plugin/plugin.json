@@ -1,0 +1,11 @@
+{
+  "name": "anysearch-mcp",
+  "description": "Search the web and domain-specific sources, run parallel queries, and extract web page content.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "anysearch-mcp": {
+      "type": "http",
+      "url": "https://api.anysearch.com/mcp"
+    }
+  }
+}

@@ -6,7 +6,7 @@
     "mesh-repair-mcp": {
       "command": "uvx",
       "args": [
-        "mesh-repair-mcp==0.6.0"
+        "mesh-repair-mcp==0.7.1"
       ]
     }
   }

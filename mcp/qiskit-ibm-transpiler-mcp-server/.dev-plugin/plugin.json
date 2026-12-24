@@ -6,7 +6,7 @@
     "qiskit-ibm-transpiler-mcp-server": {
       "command": "uvx",
       "args": [
-        "qiskit-ibm-transpiler-mcp-server==0.4.1"
+        "qiskit-ibm-transpiler-mcp-server==0.4.2"
       ]
     }
   }

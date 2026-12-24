@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/wshobson/maverick-mcp:1.2.2"
+        "ghcr.io/wshobson/maverick-mcp:1.2.3"
       ]
     }
   }

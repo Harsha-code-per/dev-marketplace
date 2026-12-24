@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@open-pencil/mcp@0.18.0"
+        "@open-pencil/mcp@0.19.0"
       ]
     }
   }

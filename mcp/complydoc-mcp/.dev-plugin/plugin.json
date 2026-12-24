@@ -1,0 +1,13 @@
+{
+  "name": "complydoc-mcp",
+  "description": "Open documents with personal details masked and hidden instructions taken out, on your machine.",
+  "license": "MIT",
+  "mcpServers": {
+    "complydoc": {
+      "command": "uvx",
+      "args": [
+        "complydoc==0.8.10"
+      ]
+    }
+  }
+}

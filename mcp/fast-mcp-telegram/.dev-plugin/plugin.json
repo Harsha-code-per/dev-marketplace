@@ -6,7 +6,7 @@
     "fast-mcp-telegram": {
       "command": "uvx",
       "args": [
-        "fast-mcp-telegram==0.47.0"
+        "fast-mcp-telegram==0.47.1"
       ]
     }
   }

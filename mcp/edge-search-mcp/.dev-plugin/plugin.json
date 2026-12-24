@@ -1,0 +1,11 @@
+{
+  "name": "edge-search-mcp",
+  "description": "EdgeSearch MCP: drop-in Elasticsearch & Algolia search with AI vectors, hybrid RRF and SQL.",
+  "license": "MIT",
+  "mcpServers": {
+    "edge-search": {
+      "type": "http",
+      "url": "https://edgesearch.dev/mcp"
+    }
+  }
+}

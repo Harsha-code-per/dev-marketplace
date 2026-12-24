@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@clipy/mcp@0.24.0"
+        "@clipy/mcp@0.25.0"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mcp-ssh-manager@4.4.15"
+        "mcp-ssh-manager@4.4.16"
       ]
     }
   }

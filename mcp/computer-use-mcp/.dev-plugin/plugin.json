@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "computer-use-mcp@2.0.0"
+        "computer-use-mcp@3.1.0"
       ]
     }
   }

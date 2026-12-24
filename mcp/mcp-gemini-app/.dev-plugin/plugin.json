@@ -1,0 +1,14 @@
+{
+  "name": "mcp-gemini-app",
+  "description": "Zero-dep Google Gemini HTTP/2 MCP: Gemini 4, Nano Banana, Lyria 3.5, Veo, Search & quota UI.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp-gemini-app": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-gemini-app@0.2.5"
+      ]
+    }
+  }
+}

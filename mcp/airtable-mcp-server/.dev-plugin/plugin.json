@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "airtable-mcp-server@1.14.0"
+        "airtable-mcp-server@2.0.0"
       ]
     }
   }

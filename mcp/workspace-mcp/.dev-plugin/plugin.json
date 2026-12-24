@@ -6,7 +6,7 @@
     "workspace-mcp": {
       "command": "uvx",
       "args": [
-        "workspace-mcp==2.10.0"
+        "workspace-mcp==2.11.0"
       ]
     }
   }

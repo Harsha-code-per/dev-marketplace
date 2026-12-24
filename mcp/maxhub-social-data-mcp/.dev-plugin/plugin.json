@@ -1,0 +1,11 @@
+{
+  "name": "maxhub-social-data-mcp",
+  "description": "Search posts, videos, creators and trends across TikTok, Douyin, Xiaohongshu and 19 platforms.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "maxhub-social-data": {
+      "type": "http",
+      "url": "https://www.aconfig.cn/mcp"
+    }
+  }
+}

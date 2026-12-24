@@ -1,13 +1,13 @@
 {
   "name": "narrowband-mcp",
-  "description": "Drop-in stdio MCP proxy that slims tool definitions and bounds oversized responses.",
+  "description": "Cut MCP token usage: slims tool definitions, loads tools on demand and caps big responses.",
   "license": "MIT",
   "mcpServers": {
     "narrowband": {
       "command": "npx",
       "args": [
         "-y",
-        "@narrowband/proxy@0.1.1"
+        "@narrowband/proxy@0.2.0"
       ]
     }
   }

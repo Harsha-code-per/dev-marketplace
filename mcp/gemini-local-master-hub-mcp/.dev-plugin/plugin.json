@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "gemini-local-master-hub@2.11.5"
+        "gemini-local-master-hub@2.11.8"
       ]
     }
   }

@@ -6,7 +6,7 @@
     "reversecore-mcp": {
       "command": "uvx",
       "args": [
-        "reversecore-mcp==3.2.1"
+        "reversecore-mcp==3.3.0"
       ]
     }
   }

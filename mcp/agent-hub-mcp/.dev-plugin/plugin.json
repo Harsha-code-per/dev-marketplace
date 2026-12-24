@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/ichikuruma22-star/agent-hub:4.3.4"
+        "ghcr.io/ichikuruma22-star/agent-hub:4.4.0"
       ]
     }
   }

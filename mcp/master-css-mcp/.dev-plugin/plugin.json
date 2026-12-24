@@ -1,13 +1,13 @@
 {
   "name": "master-css-mcp",
   "description": "Inspect Master CSS classes, generated CSS, and project stylesheets from your AI client.",
-  "license": "NOASSERTION",
+  "license": "MIT",
   "mcpServers": {
     "master-css": {
       "command": "npx",
       "args": [
         "-y",
-        "@master/css-mcp@2.2.1"
+        "@master/css-mcp@2.3.0"
       ]
     }
   }

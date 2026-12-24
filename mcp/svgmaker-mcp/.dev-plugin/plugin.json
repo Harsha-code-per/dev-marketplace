@@ -1,0 +1,11 @@
+{
+  "name": "svgmaker-mcp",
+  "description": "Generate, edit and convert SVG images with AI. Official SVGMaker.io MCP server.",
+  "license": "MIT",
+  "mcpServers": {
+    "svgmaker-mcp": {
+      "type": "http",
+      "url": "https://mcp.svgmaker.io/mcp"
+    }
+  }
+}

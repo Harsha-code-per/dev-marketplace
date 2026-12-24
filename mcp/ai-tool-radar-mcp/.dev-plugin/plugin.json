@@ -1,7 +1,7 @@
 {
   "name": "ai-tool-radar-mcp",
   "description": "MCP server for the Rise of Machine AI tools directory.",
-  "license": "NOASSERTION",
+  "license": "MIT",
   "mcpServers": {
     "ai-tool-radar-mcp": {
       "command": "npx",

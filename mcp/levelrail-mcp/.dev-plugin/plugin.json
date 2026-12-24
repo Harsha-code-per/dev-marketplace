@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "levelrail-mcp@1.8.2"
+        "levelrail-mcp@2.0.0"
       ]
     }
   }

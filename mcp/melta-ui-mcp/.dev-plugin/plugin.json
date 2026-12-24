@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "melta-ds-mcp@1.9.1"
+        "melta-ds-mcp@1.10.0"
       ]
     }
   }

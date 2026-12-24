@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@gitwand/mcp@3.15.3"
+        "@gitwand/mcp@3.15.6"
       ]
     }
   }

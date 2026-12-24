@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/mdwsk88/ms-365-21v-mcp-server:v0.2.0"
+        "ghcr.io/mdwsk88/ms-365-21v-mcp-server:v0.2.1"
       ]
     }
   }

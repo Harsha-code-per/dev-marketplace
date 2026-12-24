@@ -1,6 +1,6 @@
 {
   "name": "spanish-top-tech-companies-mcp",
-  "description": "Find tech jobs in Spain or remote, see the salary each company pays, and apply with your agent.",
+  "description": "Find and apply to tech jobs in Spain or remote, with salaries if known. Ofertas de empleo y sueldos.",
   "license": "MIT",
   "mcpServers": {
     "spanish-top-tech-companies": {

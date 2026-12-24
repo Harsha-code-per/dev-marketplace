@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@dpantani/tdmcp@0.15.0"
+        "@dpantani/tdmcp@0.15.2"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "ordewell@0.17.11"
+        "ordewell@0.18.5"
       ]
     }
   }

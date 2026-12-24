@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@usejunior/safe-docx@0.29.0"
+        "@usejunior/safe-docx@0.30.0"
       ]
     }
   }

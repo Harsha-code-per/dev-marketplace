@@ -1,0 +1,13 @@
+{
+  "name": "davinci-resolve-mcp-free",
+  "description": "Edit video in DaVinci Resolve Free: rough cuts, timelines, markers, subtitles, grades, renders.",
+  "license": "MIT",
+  "mcpServers": {
+    "davinci-resolve-mcp-free": {
+      "command": "uvx",
+      "args": [
+        "davinci-resolve-mcp-free==0.7.0"
+      ]
+    }
+  }
+}

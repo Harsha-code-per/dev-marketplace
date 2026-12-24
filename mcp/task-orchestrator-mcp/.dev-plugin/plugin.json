@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/jpicklyk/task-orchestrator:5.0.0"
+        "ghcr.io/jpicklyk/task-orchestrator:5.0.1"
       ]
     }
   }

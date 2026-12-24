@@ -1,12 +1,12 @@
 {
   "name": "hotato-mcp",
-  "description": "Voice agent testing (Vapi, Retell, LiveKit, Pipecat): find talk-over, pin it, prove the fix in CI.",
+  "description": "Voice agent testing (Vapi, Retell, LiveKit, Pipecat): find talk-over, pin it, replay it in CI.",
   "license": "MIT",
   "mcpServers": {
     "hotato": {
       "command": "uvx",
       "args": [
-        "hotato-mcp==2.9.1"
+        "hotato-mcp==2.11.1"
       ]
     }
   }

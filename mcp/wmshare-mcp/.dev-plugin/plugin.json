@@ -1,0 +1,13 @@
+{
+  "name": "wmshare-mcp",
+  "description": "Python SDK MCP server: offline catalog + 3,056 precomputed A-share/HK/US metrics for AI agents.",
+  "license": "BSD-3-Clause",
+  "mcpServers": {
+    "wmshare": {
+      "command": "uvx",
+      "args": [
+        "wmshare==4.56.0"
+      ]
+    }
+  }
+}

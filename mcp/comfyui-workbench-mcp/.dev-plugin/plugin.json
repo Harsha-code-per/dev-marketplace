@@ -1,0 +1,14 @@
+{
+  "name": "comfyui-workbench-mcp",
+  "description": "Drive local or cloud ComfyUI workflows with IO inference, batch sweeps, progress and materials.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "comfyui-workbench-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "comfyui-workbench-mcp@0.11.5"
+      ]
+    }
+  }
+}

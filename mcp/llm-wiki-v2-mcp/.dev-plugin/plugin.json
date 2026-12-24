@@ -6,7 +6,7 @@
     "llm-wiki-v2": {
       "command": "uvx",
       "args": [
-        "llmwiki2==2.1.0"
+        "llmwiki2==2.1.1"
       ]
     }
   }

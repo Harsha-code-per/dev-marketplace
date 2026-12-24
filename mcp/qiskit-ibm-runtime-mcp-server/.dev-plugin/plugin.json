@@ -6,7 +6,7 @@
     "qiskit-ibm-runtime-mcp-server": {
       "command": "uvx",
       "args": [
-        "qiskit-ibm-runtime-mcp-server==0.6.2"
+        "qiskit-ibm-runtime-mcp-server==0.6.3"
       ]
     }
   }

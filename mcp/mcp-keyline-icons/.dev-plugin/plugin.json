@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@keyline-icons/mcp@3.9.2"
+        "@keyline-icons/mcp@4.0.1"
       ]
     }
   }

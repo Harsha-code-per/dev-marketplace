@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@radicaltools/mcp@0.7.2"
+        "@radicaltools/mcp@0.8.0"
       ]
     }
   }

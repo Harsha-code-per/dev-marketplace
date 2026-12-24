@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "lelu-mcp@0.1.9"
+        "lelu-mcp@0.1.12"
       ]
     }
   }

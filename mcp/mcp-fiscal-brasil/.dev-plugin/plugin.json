@@ -6,7 +6,7 @@
     "mcp-fiscal-brasil": {
       "command": "uvx",
       "args": [
-        "mcp-fiscal-brasil==0.5.1"
+        "mcp-fiscal-brasil==0.6.0"
       ]
     }
   }

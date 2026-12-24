@@ -6,7 +6,7 @@
     "paper-radar": {
       "command": "uvx",
       "args": [
-        "paper-radar==0.3.0"
+        "paper-radar==0.4.0"
       ]
     }
   }

@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/can4hou6joeng4/boss-agent-cli:4.2.7"
+        "ghcr.io/can4hou6joeng4/boss-agent-cli:4.2.14"
       ]
     }
   }

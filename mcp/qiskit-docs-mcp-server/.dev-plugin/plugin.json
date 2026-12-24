@@ -6,7 +6,7 @@
     "qiskit-docs-mcp-server": {
       "command": "uvx",
       "args": [
-        "qiskit-docs-mcp-server==0.3.0"
+        "qiskit-docs-mcp-server==0.3.1"
       ]
     }
   }

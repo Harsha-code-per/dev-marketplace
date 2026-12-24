@@ -6,7 +6,7 @@
     "mcp-suno": {
       "command": "uvx",
       "args": [
-        "mcp-suno==2026.12.15.2"
+        "mcp-suno==2026.12.22.0"
       ]
     }
   }

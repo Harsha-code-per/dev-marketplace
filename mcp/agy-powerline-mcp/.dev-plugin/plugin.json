@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "agy-powerline-mcp@0.1.2"
+        "agy-powerline-mcp@0.1.4"
       ]
     }
   }

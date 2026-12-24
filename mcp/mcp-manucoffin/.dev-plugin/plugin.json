@@ -1,0 +1,11 @@
+{
+  "name": "mcp-manucoffin",
+  "description": "Read, fix and resolve the feedback clients leave on your website, from your coding agent.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://www.faster-fixes.com/api/mcp"
+    }
+  }
+}

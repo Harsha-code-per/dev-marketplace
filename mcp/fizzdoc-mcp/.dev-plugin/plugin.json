@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "fizzdoc-mcp@0.2.0"
+        "fizzdoc-mcp@1.3.0"
       ]
     }
   }

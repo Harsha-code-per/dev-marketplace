@@ -1,0 +1,14 @@
+{
+  "name": "tablex-mcp",
+  "description": "Governed AI agent access to saved database connections: off until enabled, risky changes ask you.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "tablex-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@tablex/mcp-server@0.1.11"
+      ]
+    }
+  }
+}
