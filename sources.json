@@ -1,0 +1,41 @@
+[
+  {
+    "repo": "anthropics/claude-plugins-official",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/skills",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/knowledge-work-plugins",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/financial-services",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/claude-for-legal",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/claude-for-financial-advisors",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/k12-teacher-skills",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/claude-tag-plugins",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/life-sciences",
+    "verified": true
+  },
+  {
+    "repo": "anthropics/claude-plugins-community"
+  }
+]

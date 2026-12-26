@@ -1,18 +1,21 @@
 name: build index
 on:
   schedule:
+    # Twice a day, so one failed run doesn't leave the list a day old.
     - cron: "17 3 * * *"
+    - cron: "17 15 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [scripts/**, verified.json]
+    paths: [scripts/**, verified.json, sources.json]
 permissions:
   contents: write
 concurrency: build
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    # A run takes 28 to 45 minutes; the old limit of 40 stopped it every few days.
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2

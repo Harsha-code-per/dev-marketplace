@@ -20,6 +20,12 @@ const TOKEN = process.env.GITHUB_TOKEN ?? ""
 const PLUGIN_TOPICS = ["claude-code-plugin", "claude-code-plugins", "claude-plugins", "claude-plugin", "plugin-marketplace", "agent-plugins"]
 const SKILL_TOPICS = ["agent-skills", "agent-skill", "claude-skills", "claude-skill", "skills-collection"]
 const NAME = /^[a-zA-Z0-9][\w.-]*$/
+// Marketplaces that are always read, whatever GitHub's search returns: their repos carry no topics, so searching
+// never found them. In order, so the first one to use a name keeps it. "verified" gives every entry the badge.
+const SOURCES: { repo: string; verified?: boolean }[] = await Bun.file(path.join(ROOT, "sources.json")).json()
+const always = new Map(SOURCES.map((item, index) => [item.repo.toLowerCase(), { ...item, index }]))
+// What a marketplace entry may say about a plugin itself, for plugins whose own folder doesn't.
+const ENTRY_FIELDS = ["version", "strict", "skills", "commands", "agents", "hooks", "mcpServers", "lspServers", "outputStyles"]
 
 type Repo = {
   full: string
@@ -41,6 +47,7 @@ type Entry = {
   tags?: string[]
   license?: string
   homepage?: string
+  [field: string]: unknown
   metadata: { stars: number; updated: string; repo: string; verified?: boolean; from?: string; needs?: string[] }
 }
 
@@ -173,8 +180,18 @@ async function repos(names: string[], withFiles: boolean) {
   }
 }
 
+async function rawMarketplace(repo: string) {
+  for (const dir of [".claude-plugin", ".dev-plugin"]) {
+    const response = await fetch(`https://raw.githubusercontent.com/${repo}/HEAD/${dir}/marketplace.json`, {
+      signal: AbortSignal.timeout(60_000),
+    })
+    if (response.ok) return response.text()
+  }
+  throw new Error(`No marketplace.json in ${repo}`)
+}
+
 function listed(repo: Repo | undefined, id: string) {
-  if (verified.has(id)) return true
+  if (verified.has(id) || (repo && always.has(repo.full.toLowerCase()))) return true
   if (!repo || repo.archived || !repo.license) return false
   if (repo.stars < MIN_STARS) return false
   return Date.now() - Date.parse(repo.pushedAt) < MAX_AGE_DAYS * 86_400_000
@@ -201,6 +218,14 @@ function owns(serverName: string, repo: string) {
 function githubRepo(url: string | undefined) {
   const match = url?.match(/github\.com[/:]([\w.-]+)\/([\w.-]+?)(?:\.git)?(?:[/#?].*)?$/)
   return match ? `${match[1]}/${match[2]}` : undefined
+}
+
+/** The GitHub repo a plugin source points at. */
+function repoOf(source: unknown) {
+  if (!source || typeof source !== "object") return undefined
+  const { repo, url } = source as { repo?: string; url?: string }
+  if (repo) return repo
+  return url && /^[\w.-]+\/[\w.-]+$/.test(url) ? url : githubRepo(url)
 }
 
 // ---------- MCP Registry ----------
@@ -276,9 +301,10 @@ function unique(name: string, owner: string) {
   throw new Error(`no free name for ${name}`)
 }
 
-function pluginSource(source: any, repo: string) {
+/** `base` is the folder a marketplace keeps its plugins in (metadata.pluginRoot), for sources given by name alone. */
+function pluginSource(source: any, repo: string, base = "") {
   if (typeof source === "string") {
-    const sub = source.replace(/^\.\//, "").replace(/\/$/, "")
+    const sub = path.posix.join(source.startsWith("./") ? "" : base, source).replace(/^\.\//, "").replace(/\/$/, "")
     if (sub.includes("..")) return undefined
     return sub === "" || sub === "."
       ? { source: "github", repo }
@@ -306,7 +332,16 @@ async function main() {
   console.log(`  ${pluginRepos.length} plugin, ${skillRepos.length} skill, ${marketplaceRepos.length} marketplace repos; ${servers.length} MCP servers`)
 
   console.log("Checking repos")
-  const withFiles = await repos([...pluginRepos, ...skillRepos, ...marketplaceRepos, ...verifiedRepos()], true)
+  const withFiles = await repos(
+    [...SOURCES.map((item) => item.repo), ...pluginRepos, ...skillRepos, ...marketplaceRepos, ...verifiedRepos()],
+    true,
+  )
+  // GitHub leaves out the text of a file over 512 KB, which the largest marketplaces are.
+  for (const item of SOURCES) {
+    const repo = withFiles.get(item.repo.toLowerCase())
+    if (!repo) throw new Error(`${item.repo} in sources.json was not found`)
+    repo.marketplace = await rawMarketplace(repo.full)
+  }
   // Only servers DeV can run (an npm, PyPI or Docker package, or a fixed URL) are worth looking up.
   const runnable = servers.filter((server) => runSpec(server))
   console.log(`  ${runnable.length} of ${servers.length} MCP servers are runnable`)
@@ -315,15 +350,26 @@ async function main() {
   const entries: Entry[] = []
   const seenSources = new Set<string>()
   const add = (entry: Entry) => {
-    const key = JSON.stringify(entry.source)
+    // One plugin is often in several lists, each writing its address its own way or pinning another commit.
+    // Plugins can also share one folder and differ only in the skills their entry names.
+    const where = entry.source as { path?: string }
+    const key = JSON.stringify([repoOf(entry.source) ?? entry.source, where.path ?? "", entry.skills ?? null]).toLowerCase()
     if (seenSources.has(key)) return
     seenSources.add(key)
     entries.push(entry)
   }
 
   // Plugins from the marketplaces popular repos publish, each pointing back at its own repo.
-  for (const repo of [...withFiles.values()].sort((a, b) => b.stars - a.stars)) {
+  // A listed marketplace points at other people's repos too; each plugin shows its own repo's stars, not the list's.
+  const elsewhere = SOURCES.flatMap((item) => {
+    const plugins = JSON.parse(withFiles.get(item.repo.toLowerCase())!.marketplace!).plugins as { source: unknown }[]
+    return plugins.flatMap((plugin) => repoOf(plugin.source) ?? [])
+  })
+  const home = await repos(elsewhere, false)
+  const place = (repo: Repo) => always.get(repo.full.toLowerCase())?.index ?? Infinity
+  for (const repo of [...withFiles.values()].sort((a, b) => place(a) - place(b) || b.stars - a.stars)) {
     if (!repo.marketplace) continue
+    const source = always.get(repo.full.toLowerCase())
     const manifest = (() => {
       try {
         return JSON.parse(repo.marketplace)
@@ -331,21 +377,24 @@ async function main() {
         return undefined
       }
     })()
-    for (const plugin of (manifest?.plugins ?? []).slice(0, 200)) {
+    for (const plugin of (manifest?.plugins ?? []).slice(0, source ? Infinity : 200)) {
       if (typeof plugin?.name !== "string" || !NAME.test(plugin.name)) continue
       const id = `${plugin.name}@${repo.full}`
       if (!listed(repo, id)) continue
-      const source = pluginSource(plugin.source, repo.full)
-      if (!source) continue
+      const from = pluginSource(plugin.source, repo.full, manifest.metadata?.pluginRoot)
+      if (!from) continue
+      const own = home.get(repoOf(from)?.toLowerCase() ?? "") ?? repo
+      const fields = Object.fromEntries(ENTRY_FIELDS.flatMap((key) => (plugin[key] === undefined ? [] : [[key, plugin[key]]])))
       add({
+        ...fields,
         name: unique(slug(plugin.name), repo.full.split("/")[0]!),
         description: plugin.description ?? repo.description,
-        source,
+        source: from,
         category: "plugin",
         tags: [...(plugin.tags ?? []), ...(plugin.keywords ?? [])].filter((tag: unknown) => typeof tag === "string").slice(0, 8),
-        license: plugin.license ?? repo.license,
-        homepage: plugin.homepage ?? `https://github.com/${repo.full}`,
-        metadata: { stars: repo.stars, updated: repo.pushedAt, repo: repo.full, verified: verified.has(repo.full) || undefined, from: manifest.name },
+        license: plugin.license ?? own.license,
+        homepage: plugin.homepage ?? `https://github.com/${own.full}`,
+        metadata: { stars: own.stars, updated: own.pushedAt, repo: own.full, verified: source?.verified || verified.has(repo.full) || undefined, from: manifest.name },
       })
     }
   }
@@ -416,7 +465,7 @@ async function main() {
     $schema: "https://trydev.work/schema/marketplace.json",
     name: "dev",
     owner: { name: "DeV", url: "https://trydev.work" },
-    description: "Popular, maintained plugins, skills and MCP servers, rebuilt nightly from public sources.",
+    description: "Popular, maintained plugins, skills and MCP servers, rebuilt twice a day from public sources.",
     metadata: { generated: new Date().toISOString(), minStars: MIN_STARS },
     plugins: entries,
   }

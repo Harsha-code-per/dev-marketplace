@@ -1,9 +1,10 @@
 # DeV marketplace
 
-The default marketplace in [DeV Code](https://trydev.work): popular, maintained plugins, skills and MCP servers, rebuilt every night from public sources.
+The default marketplace in [DeV Code](https://trydev.work): popular, maintained plugins, skills and MCP servers, rebuilt twice a day from public sources.
 
 ## What gets listed
 
+- **Marketplaces in [`sources.json`](sources.json)**, always and in full, such as Anthropic's official plugins, its skills and its community directory. Each entry installs from its own author's repo.
 - **MCP servers** from the official [MCP Registry](https://registry.modelcontextprotocol.io) that can run from an npm, PyPI or Docker package, or a fixed URL.
 - **Plugins** from the plugin marketplaces that popular GitHub repos publish.
 - **Skills** from GitHub repos of agent skills.
