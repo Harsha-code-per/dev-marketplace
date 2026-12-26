@@ -1,0 +1,14 @@
+{
+  "name": "fud-ai-mcp",
+  "description": "Free calorie tracker. Log food and read your diary, on this computer or from the Fud AI phone app.",
+  "license": "MIT",
+  "mcpServers": {
+    "fud-ai": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "fud-ai@2.2.0"
+      ]
+    }
+  }
+}

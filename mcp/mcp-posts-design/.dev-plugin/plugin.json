@@ -1,0 +1,11 @@
+{
+  "name": "mcp-posts-design",
+  "description": "Find design references and video breakdowns for your next post. Free account: 100 credits a month.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://posts.design/mcp"
+    }
+  }
+}

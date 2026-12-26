@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mikkoparkkola/mcp-gateway@3.5.4"
+        "@mikkoparkkola/mcp-gateway@3.5.7"
       ]
     }
   }

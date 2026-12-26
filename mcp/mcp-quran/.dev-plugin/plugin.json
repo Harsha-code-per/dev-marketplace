@@ -1,0 +1,11 @@
+{
+  "name": "mcp-quran",
+  "description": "Official MCP server for Quran, translation, tafsir, grammar and interactive AI reader from quran.com",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://quran.ai/mcp"
+    }
+  }
+}

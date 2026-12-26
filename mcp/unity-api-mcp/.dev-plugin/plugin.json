@@ -6,7 +6,7 @@
     "unity-api-mcp": {
       "command": "uvx",
       "args": [
-        "unity-api-mcp==2.1.1"
+        "unity-api-mcp==2.1.2"
       ]
     }
   }

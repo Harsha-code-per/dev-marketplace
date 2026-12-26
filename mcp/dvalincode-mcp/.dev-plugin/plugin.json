@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "dvalincode@0.28.0"
+        "dvalincode@0.29.1"
       ]
     }
   }

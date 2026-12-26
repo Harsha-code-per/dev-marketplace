@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@aicanvas/mcp@0.4.8"
+        "@aicanvas/mcp@0.4.9"
       ]
     }
   }

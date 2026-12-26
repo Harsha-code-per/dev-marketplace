@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mcp-gemini-app@0.2.5"
+        "mcp-gemini-app@0.2.6"
       ]
     }
   }

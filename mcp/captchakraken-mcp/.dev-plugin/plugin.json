@@ -1,0 +1,14 @@
+{
+  "name": "captchakraken-mcp",
+  "description": "Solve the captcha in a browser your agent is already driving, and manage the account it bills.",
+  "license": "LGPL-3.0",
+  "mcpServers": {
+    "captchakraken": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "captchakraken-mcp@0.2.0"
+      ]
+    }
+  }
+}

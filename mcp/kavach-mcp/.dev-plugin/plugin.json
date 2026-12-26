@@ -1,0 +1,11 @@
+{
+  "name": "kavach-mcp",
+  "description": "AST-verified state maps, system invariants, causal traces, and contracts for GitHub repositories.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "kavach": {
+      "type": "http",
+      "url": "https://mcp.kavachlabs.dev/mcp"
+    }
+  }
+}

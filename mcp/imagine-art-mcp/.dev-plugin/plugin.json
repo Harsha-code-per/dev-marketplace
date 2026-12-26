@@ -1,0 +1,11 @@
+{
+  "name": "imagine-art-mcp",
+  "description": "Generate AI images, videos, and music in chat using your ImagineArt account via OAuth.",
+  "license": "MIT",
+  "mcpServers": {
+    "imagine-art": {
+      "type": "http",
+      "url": "https://mcp.imagine.art"
+    }
+  }
+}

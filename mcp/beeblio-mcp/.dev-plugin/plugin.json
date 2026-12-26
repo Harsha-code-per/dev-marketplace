@@ -1,0 +1,11 @@
+{
+  "name": "beeblio-mcp",
+  "description": "Academic research workspace: literature search, references, cited writing, Python analysis, exports.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "beeblio": {
+      "type": "http",
+      "url": "https://beeblio.org/api/mcp"
+    }
+  }
+}

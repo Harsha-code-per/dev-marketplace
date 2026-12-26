@@ -1,0 +1,14 @@
+{
+  "name": "copilot-studio-mcp",
+  "description": "A single entry point for working across the Copilot Studio agent and automation lifecycle.",
+  "license": "MIT",
+  "mcpServers": {
+    "copilot-studio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@microsoft/copilot-studio-mcp@1.0.4"
+      ]
+    }
+  }
+}

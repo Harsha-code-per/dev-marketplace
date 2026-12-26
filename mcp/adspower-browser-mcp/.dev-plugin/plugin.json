@@ -1,0 +1,14 @@
+{
+  "name": "adspower-browser-mcp",
+  "description": "Manage AdsPower browser profiles, proxies and RPA workflows through the local AdsPower client.",
+  "license": "MIT",
+  "mcpServers": {
+    "adspower-browser": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "local-api-mcp-typescript@2.1.6"
+      ]
+    }
+  }
+}

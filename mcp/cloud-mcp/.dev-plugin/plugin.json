@@ -1,11 +1,11 @@
 {
   "name": "cloud-mcp",
-  "description": "Manage your Isomux Cloud account: Hosted Isomux offices and your Enterprise license",
-  "license": "NOASSERTION",
+  "description": "Create and manage VMs, managed databases, firewalls and load balancers in Montréal, Canada.",
+  "license": "MIT",
   "mcpServers": {
     "cloud": {
       "type": "http",
-      "url": "https://cloud.isomux.com/mcp"
+      "url": "https://ffxf.net/mcp"
     }
   }
 }

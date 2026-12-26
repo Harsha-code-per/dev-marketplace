@@ -1,0 +1,13 @@
+{
+  "name": "testing-files-generator-mcp",
+  "description": "A standalone program that makes real test files of exact sizes, formats and names, or broken ones.",
+  "license": "GPL-3.0",
+  "mcpServers": {
+    "testing-files-generator": {
+      "command": "uvx",
+      "args": [
+        "testing-files-generator==1.0.0"
+      ]
+    }
+  }
+}

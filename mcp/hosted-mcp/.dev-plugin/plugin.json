@@ -1,0 +1,11 @@
+{
+  "name": "hosted-mcp",
+  "description": "Bring any AI agent into Google Meet, Zoom or Teams calls: it listens, talks, draws and more.",
+  "license": "MIT",
+  "mcpServers": {
+    "hosted": {
+      "type": "http",
+      "url": "https://mcp.openmeetings.ai/mcp"
+    }
+  }
+}

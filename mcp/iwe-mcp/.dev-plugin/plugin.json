@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@iwe-org/mcp@0.40.0"
+        "@iwe-org/mcp@0.41.0"
       ]
     }
   }

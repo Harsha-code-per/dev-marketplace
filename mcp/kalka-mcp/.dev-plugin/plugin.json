@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "kalka-mcp@0.3.0"
+        "@kalka-design/mcp@0.3.2"
       ]
     }
   }

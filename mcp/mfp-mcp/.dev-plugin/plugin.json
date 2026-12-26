@@ -1,0 +1,13 @@
+{
+  "name": "mfp-mcp",
+  "description": "Log MyFitnessPal by talking to your AI: search foods with macros, log meals, weight, water and more.",
+  "license": "MIT",
+  "mcpServers": {
+    "mfp-mcp": {
+      "command": "uvx",
+      "args": [
+        "mfp-mcp==0.7.0"
+      ]
+    }
+  }
+}

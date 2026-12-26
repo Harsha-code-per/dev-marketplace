@@ -1,0 +1,14 @@
+{
+  "name": "agentsafe-mcp",
+  "description": "Governs a streamable-HTTP MCP server's tools by policy; each governed call is recorded.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "agentsafe": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@decionis/agentsafe@1.6.0"
+      ]
+    }
+  }
+}

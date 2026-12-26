@@ -1,0 +1,13 @@
+{
+  "name": "mcp-memory-service",
+  "description": "Self-hosted memory for AI agents: semantic search, knowledge graph and REST API.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mcp-memory-service": {
+      "command": "uvx",
+      "args": [
+        "mcp-memory-service==14.1.0"
+      ]
+    }
+  }
+}

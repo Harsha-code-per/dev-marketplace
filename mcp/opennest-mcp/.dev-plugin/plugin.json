@@ -6,7 +6,7 @@
     "opennest-mcp": {
       "command": "uvx",
       "args": [
-        "opennest-mcp==0.5.0"
+        "opennest-mcp==0.6.0"
       ]
     }
   }

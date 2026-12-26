@@ -6,7 +6,7 @@
     "wmshare": {
       "command": "uvx",
       "args": [
-        "wmshare==4.56.0"
+        "wmshare==4.59.0"
       ]
     }
   }

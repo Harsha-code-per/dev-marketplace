@@ -1,0 +1,14 @@
+{
+  "name": "slg-mcp",
+  "description": "Let your AI agent play a Three Kingdoms strategy game (SLG): build, recruit, march, scout, battle.",
+  "license": "MIT",
+  "mcpServers": {
+    "slg-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "slg-mcp@0.2.2"
+      ]
+    }
+  }
+}

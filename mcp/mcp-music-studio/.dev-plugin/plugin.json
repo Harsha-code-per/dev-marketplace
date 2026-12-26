@@ -1,13 +1,13 @@
 {
   "name": "mcp-music-studio",
-  "description": "ABC sheet music + Strudel live coding: songs, videos and live jam sessions in ext-apps widgets.",
+  "description": "Ask for music in a chat, and a band comes to play it: ABC sheet music and Strudel live coding.",
   "license": "AGPL-3.0",
   "mcpServers": {
     "mcp-music-studio": {
       "command": "npx",
       "args": [
         "-y",
-        "mcp-music-studio@0.15.2"
+        "mcp-music-studio@0.16.1"
       ]
     }
   }

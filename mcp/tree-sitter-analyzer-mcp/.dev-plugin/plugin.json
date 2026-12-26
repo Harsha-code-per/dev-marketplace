@@ -1,0 +1,13 @@
+{
+  "name": "tree-sitter-analyzer-mcp",
+  "description": "Cross-language-safe code intelligence MCP. 13 languages, family-gated call graph, 100% local.",
+  "license": "MIT",
+  "mcpServers": {
+    "tree-sitter-analyzer": {
+      "command": "uvx",
+      "args": [
+        "tree-sitter-analyzer==3.3.0"
+      ]
+    }
+  }
+}

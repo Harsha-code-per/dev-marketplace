@@ -1,0 +1,13 @@
+{
+  "name": "librenms-mcp",
+  "description": "MCP server for LibreNMS network monitoring - query devices, ports, alerts, and manage infrastructure",
+  "license": "MIT",
+  "mcpServers": {
+    "librenms-mcp": {
+      "command": "uvx",
+      "args": [
+        "librenms-mcp==1.15.2"
+      ]
+    }
+  }
+}

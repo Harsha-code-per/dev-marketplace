@@ -1,0 +1,14 @@
+{
+  "name": "quotemem-mcp",
+  "description": "Auditable long-term memory for agents: source quotes, versioned updates and confirmed forgetting.",
+  "license": "MIT",
+  "mcpServers": {
+    "quotemem": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "quotemem@0.6.7"
+      ]
+    }
+  }
+}

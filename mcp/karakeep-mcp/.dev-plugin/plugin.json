@@ -1,0 +1,14 @@
+{
+  "name": "karakeep-mcp",
+  "description": "Search, read, save and organize bookmarks in Karakeep.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "karakeep": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@karakeep/mcp@0.36.1"
+      ]
+    }
+  }
+}

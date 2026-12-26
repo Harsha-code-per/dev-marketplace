@@ -6,7 +6,7 @@
     "excel-mcp-server": {
       "command": "uvx",
       "args": [
-        "excel-mcp-server==2.5.8"
+        "excel-mcp-server==2.6.1"
       ]
     }
   }

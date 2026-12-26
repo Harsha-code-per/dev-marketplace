@@ -1,12 +1,12 @@
 {
   "name": "open-computeruse-mcp",
-  "description": "Cross-platform Windows & macOS Computer Use MCP: lean UIA DSL, local OCR, Playbooks, OAuth 2.1.",
+  "description": "Windows Computer Use MCP (macOS Beta): Sidekick companion, lean UIA DSL, OCR, Playbooks, OAuth 2.1.",
   "license": "NOASSERTION",
   "mcpServers": {
     "open-computeruse": {
       "command": "uvx",
       "args": [
-        "open-computeruse==3.9.0"
+        "open-computeruse==4.4.0"
       ]
     }
   }

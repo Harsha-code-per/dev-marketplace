@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@atlassian-dc-mcp/confluence@0.47.0"
+        "@atlassian-dc-mcp/confluence@0.48.0"
       ]
     }
   }

@@ -1,0 +1,14 @@
+{
+  "name": "facebook-ads-library-mcp",
+  "description": "Facebook Ad Library MCP: search Meta ads by brand or keyword, analyze creatives, track competitors",
+  "license": "MIT",
+  "mcpServers": {
+    "facebook-ads-library": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@proxy-intell/facebook-ads-library-mcp@1.3.0"
+      ]
+    }
+  }
+}

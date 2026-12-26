@@ -6,7 +6,7 @@
     "git": {
       "command": "uvx",
       "args": [
-        "mcp-server-git==2026.12.18"
+        "mcp-server-git==2026.12.25"
       ]
     }
   }

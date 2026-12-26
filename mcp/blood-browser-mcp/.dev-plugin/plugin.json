@@ -1,0 +1,14 @@
+{
+  "name": "blood-browser-mcp",
+  "description": "A headless browser in one file: open pages, read, click, type, take screenshots. No Chromium.",
+  "license": "MIT",
+  "mcpServers": {
+    "blood-browser": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@context-dot-dev/blood-browser@0.1.1"
+      ]
+    }
+  }
+}

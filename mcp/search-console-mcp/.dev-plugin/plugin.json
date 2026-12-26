@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "search-console-mcp@2.1.5"
+        "search-console-mcp@2.1.6"
       ]
     }
   }
