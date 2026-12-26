@@ -6,7 +6,7 @@
     "msaccess-database": {
       "command": "uvx",
       "args": [
-        "mcp-msaccess-database==0.7.66"
+        "mcp-msaccess-database==0.7.67"
       ]
     }
   }

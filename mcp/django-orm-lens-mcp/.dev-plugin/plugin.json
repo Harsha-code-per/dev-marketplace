@@ -1,0 +1,13 @@
+{
+  "name": "django-orm-lens-mcp",
+  "description": "Django ORM static analysis MCP. Models, relations, migrations, indexes, signals, N+1.",
+  "license": "MIT",
+  "mcpServers": {
+    "django-orm-lens": {
+      "command": "uvx",
+      "args": [
+        "django-orm-lens==1.15.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "endnote-mcp",
+  "description": "Unofficial: search, read and cite your EndNote library from AI apps, with live Word citations",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "endnote-mcp": {
+      "command": "uvx",
+      "args": [
+        "endnote-mcp==1.6.2"
+      ]
+    }
+  }
+}

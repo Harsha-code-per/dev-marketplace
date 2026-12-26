@@ -1,0 +1,13 @@
+{
+  "name": "new-term-radar-mcp",
+  "description": "New AI model, product and repo names as they surface, and the search terms behind them, sized.",
+  "license": "MIT",
+  "mcpServers": {
+    "new-term-radar": {
+      "command": "uvx",
+      "args": [
+        "new-term-radar==0.8.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "cortexpilot-readonly-mcp",
+  "description": "Read-only MCP server for CortexPilot workflows, queue state, proof, replay, and incident summaries.",
+  "license": "MIT",
+  "mcpServers": {
+    "cortexpilot-readonly": {
+      "command": "uvx",
+      "args": [
+        "cortexpilot-orchestrator==0.1.0a4"
+      ]
+    }
+  }
+}

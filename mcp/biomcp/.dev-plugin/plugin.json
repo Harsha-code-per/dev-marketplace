@@ -1,0 +1,13 @@
+{
+  "name": "biomcp",
+  "description": "Search PubMed, ClinicalTrials.gov, ClinVar, openFDA and more: trials, drugs, genes, variants, papers",
+  "license": "MIT",
+  "mcpServers": {
+    "biomcp": {
+      "command": "uvx",
+      "args": [
+        "biomcp-cli==1.0.2"
+      ]
+    }
+  }
+}

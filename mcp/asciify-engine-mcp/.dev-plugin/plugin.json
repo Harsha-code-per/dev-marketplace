@@ -1,0 +1,14 @@
+{
+  "name": "asciify-engine-mcp",
+  "description": "ASCII, OKLab dither, WebGL2 shaders, video & MCP (26 entries: React, Vue, Svelte, Astro, Solid).",
+  "license": "MIT",
+  "mcpServers": {
+    "asciify-engine": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "asciify-engine@5.7.1"
+      ]
+    }
+  }
+}

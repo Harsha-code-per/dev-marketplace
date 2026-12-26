@@ -1,0 +1,11 @@
+{
+  "name": "lobu-mcp",
+  "description": "Your company's tools, memory and Automations for ChatGPT, Claude or any MCP agent. Open source.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "lobu": {
+      "type": "http",
+      "url": "https://lobu.ai/mcp"
+    }
+  }
+}

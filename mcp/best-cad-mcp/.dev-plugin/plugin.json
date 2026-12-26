@@ -6,7 +6,7 @@
     "best-cad-mcp": {
       "command": "uvx",
       "args": [
-        "best-cad-mcp==1.10.1"
+        "best-cad-mcp==1.10.2"
       ]
     }
   }

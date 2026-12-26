@@ -1,0 +1,14 @@
+{
+  "name": "gopeak-mcp",
+  "description": "GoPeak — The most comprehensive MCP server for Godot Engine. 95+ tools, LSP, DAP, screenshots.",
+  "license": "MIT",
+  "mcpServers": {
+    "gopeak": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "gopeak@2.0.1"
+      ]
+    }
+  }
+}

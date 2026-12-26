@@ -6,7 +6,7 @@
     "fabricator-panel-mcp": {
       "command": "uvx",
       "args": [
-        "fabricator-panel-mcp==0.1.0"
+        "fabricator-panel-mcp==0.2.0"
       ]
     }
   }

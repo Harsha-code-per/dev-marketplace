@@ -1,0 +1,13 @@
+{
+  "name": "trading-research-agents-mcp",
+  "description": "Read-only gates of autonomous trading agents with deterministic execution: cost, data, validation.",
+  "license": "MIT",
+  "mcpServers": {
+    "trading-research-agents": {
+      "command": "uvx",
+      "args": [
+        "trading-research-agents==0.10.0"
+      ]
+    }
+  }
+}

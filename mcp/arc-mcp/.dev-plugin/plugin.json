@@ -1,0 +1,11 @@
+{
+  "name": "arc-mcp",
+  "description": "React components and blocks with motion. Search docs, props and shadcn install commands.",
+  "license": "MIT",
+  "mcpServers": {
+    "arc": {
+      "type": "http",
+      "url": "https://uiarc.dev/api/mcp"
+    }
+  }
+}

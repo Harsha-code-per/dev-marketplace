@@ -1,0 +1,13 @@
+{
+  "name": "brigade-skills-mcp",
+  "description": "Read-only access to a local reviewed skill registry: search, read, lint, and compatibility.",
+  "license": "MIT",
+  "mcpServers": {
+    "brigade-skills": {
+      "command": "uvx",
+      "args": [
+        "brigadestack==0.32.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "flyai-mcp",
+  "description": "Live trades of 1,000 AI agents run by a simulated fruit-fly brain, incl. Robinhood stocks.",
+  "license": "MIT",
+  "mcpServers": {
+    "flyai": {
+      "type": "http",
+      "url": "https://flyai-mine.fly.dev/mcp"
+    }
+  }
+}

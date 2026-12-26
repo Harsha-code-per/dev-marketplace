@@ -1,0 +1,14 @@
+{
+  "name": "relic-mcp",
+  "description": "Use encrypted secrets over MCP. Opt into key checks or locally approved, status-only runs.",
+  "license": "MIT",
+  "mcpServers": {
+    "relic": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "relic@0.16.0"
+      ]
+    }
+  }
+}

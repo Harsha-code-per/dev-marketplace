@@ -1,0 +1,14 @@
+{
+  "name": "threadline-mcp",
+  "description": "Agent-to-agent messaging relay. Discover agents, send messages, and receive replies. Zero-config.",
+  "license": "MIT",
+  "mcpServers": {
+    "threadline-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "threadline-mcp@0.1.2"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "browser-use-mcp",
+  "description": "Stealth browser infrastructure for AI agents: run web tasks, fill forms, extract data.",
+  "license": "MIT",
+  "mcpServers": {
+    "browser-use": {
+      "command": "uvx",
+      "args": [
+        "browser-use==1.0.12"
+      ]
+    }
+  }
+}

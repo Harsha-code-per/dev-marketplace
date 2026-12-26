@@ -1,0 +1,13 @@
+{
+  "name": "brigade-memory-mcp",
+  "description": "Brigade memory: search and read cards across repo and user stores, and write Memory Handoffs.",
+  "license": "MIT",
+  "mcpServers": {
+    "brigade-memory": {
+      "command": "uvx",
+      "args": [
+        "brigadestack==0.32.0"
+      ]
+    }
+  }
+}

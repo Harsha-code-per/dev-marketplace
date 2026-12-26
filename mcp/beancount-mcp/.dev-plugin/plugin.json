@@ -1,0 +1,11 @@
+{
+  "name": "beancount-mcp",
+  "description": "Hosted bookkeeping at Beancount.io: BQL, reports, ledger edits, reconciliation, and bank imports.",
+  "license": "MIT",
+  "mcpServers": {
+    "beancount": {
+      "type": "http",
+      "url": "https://beancount.io/api-gateway/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fizzdoc-mcp",
+  "description": "Local PDF, audio, Office, spreadsheet and photo tools for AI agents. Files stay on your computer.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "fizzdoc": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "fizzdoc-mcp@1.3.0"
+      ]
+    }
+  }
+}

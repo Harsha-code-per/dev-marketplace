@@ -1,0 +1,13 @@
+{
+  "name": "finviz-mcp-server",
+  "description": "Screen US stocks and ETFs with Finviz. Analyze fundamentals, news, earnings and SEC filings.",
+  "license": "MIT",
+  "mcpServers": {
+    "finviz-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "finviz-mcp-server==1.0.1"
+      ]
+    }
+  }
+}

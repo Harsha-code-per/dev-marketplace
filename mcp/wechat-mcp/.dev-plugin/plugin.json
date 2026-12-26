@@ -1,0 +1,13 @@
+{
+  "name": "wechat-mcp",
+  "description": "Local-first macOS WeChat 4.x MCP server with SQLCipher 4 decryption, FTS5 search, and guardrails.",
+  "license": "GPL-3.0",
+  "mcpServers": {
+    "wechat-mcp": {
+      "command": "uvx",
+      "args": [
+        "popcornnn-wechat-mcp==0.7.0"
+      ]
+    }
+  }
+}

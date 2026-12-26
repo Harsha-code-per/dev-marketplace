@@ -1,0 +1,13 @@
+{
+  "name": "rustgis-mcp",
+  "description": "Open-source GIS: open, analyze and map geospatial data, with access control and Undo",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "rustgis": {
+      "command": "uvx",
+      "args": [
+        "rustgis-mcp==0.12.0"
+      ]
+    }
+  }
+}

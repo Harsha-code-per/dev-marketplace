@@ -1,0 +1,13 @@
+{
+  "name": "paper-radar-mcp",
+  "description": "Today's must-read papers from daily radars, arXiv/PubMed search and DOI lookup. No API key needed.",
+  "license": "MIT",
+  "mcpServers": {
+    "paper-radar": {
+      "command": "uvx",
+      "args": [
+        "paper-radar==0.4.0"
+      ]
+    }
+  }
+}

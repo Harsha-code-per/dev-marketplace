@@ -1,0 +1,11 @@
+{
+  "name": "maxoperf-mcp",
+  "description": "Load & browser performance testing — drive MaxoPerf from your AI agent with your API key.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "maxoperf": {
+      "type": "http",
+      "url": "https://app.maxoperf.com/mcp"
+    }
+  }
+}

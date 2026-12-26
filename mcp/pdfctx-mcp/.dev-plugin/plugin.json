@@ -1,0 +1,13 @@
+{
+  "name": "pdfctx-mcp",
+  "description": "Navigate, search and cite long documents (PDF, Word, slides, HTML): table rows, pages, boxes.",
+  "license": "MIT",
+  "mcpServers": {
+    "pdfctx": {
+      "command": "uvx",
+      "args": [
+        "pdfctx==0.4.1"
+      ]
+    }
+  }
+}

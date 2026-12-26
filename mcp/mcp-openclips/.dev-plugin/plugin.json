@@ -1,0 +1,11 @@
+{
+  "name": "mcp-openclips",
+  "description": "Connect Claude, ChatGPT, or Cursor over OAuth for multi-model AI video & ads. Exact Credit quotes.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://mcp.openclips.ai"
+    }
+  }
+}

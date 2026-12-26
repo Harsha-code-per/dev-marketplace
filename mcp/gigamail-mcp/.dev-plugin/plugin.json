@@ -1,0 +1,13 @@
+{
+  "name": "gigamail-mcp",
+  "description": "Your real mailbox and calendar for your agent (M365/IMAP); a human approves every send.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "gigamail": {
+      "command": "uvx",
+      "args": [
+        "gigamail==0.6.8"
+      ]
+    }
+  }
+}

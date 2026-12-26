@@ -1,0 +1,11 @@
+{
+  "name": "agent-reach-mcp",
+  "description": "Search & read 30+ social, e-commerce, hiring & web platforms (Reddit, X, Xiaohongshu, Douyin).",
+  "license": "MIT",
+  "mcpServers": {
+    "agent-reach": {
+      "type": "http",
+      "url": "https://agent-reach.ai/mcp/"
+    }
+  }
+}

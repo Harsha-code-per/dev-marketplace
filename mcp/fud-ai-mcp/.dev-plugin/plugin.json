@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "fud-ai@2.2.0"
+        "fud-ai@2.2.1"
       ]
     }
   }

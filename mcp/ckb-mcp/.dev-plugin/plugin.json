@@ -1,0 +1,14 @@
+{
+  "name": "ckb-mcp",
+  "description": "Code intelligence MCP server — 80+ tools for navigation, impact analysis, and architecture",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "ckb": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@tastehub/ckb@8.0.3"
+      ]
+    }
+  }
+}

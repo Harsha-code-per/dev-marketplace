@@ -1,0 +1,16 @@
+{
+  "name": "spreadsheet-mcp",
+  "description": "Agent-safe Excel workbook analysis, editing, recalc, and verification tools.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "spreadsheet-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/psu3d0/spreadsheet-mcp:0.11.1-full"
+      ]
+    }
+  }
+}

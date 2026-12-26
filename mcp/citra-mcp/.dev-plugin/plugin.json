@@ -1,0 +1,14 @@
+{
+  "name": "citra-mcp",
+  "description": "Citra — PDF answers with page-level proof: structure, tables, OCR, and page citations.",
+  "license": "MIT",
+  "mcpServers": {
+    "citra": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sylphx/citra@6.0.0"
+      ]
+    }
+  }
+}

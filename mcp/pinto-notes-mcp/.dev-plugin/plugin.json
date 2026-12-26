@@ -1,0 +1,11 @@
+{
+  "name": "pinto-notes-mcp",
+  "description": "Search, read and edit your notes in Pinto Notes: folders, checklists, tables and trackers.",
+  "license": "MIT",
+  "mcpServers": {
+    "pinto-notes": {
+      "type": "http",
+      "url": "https://mcp.pintonotes.com"
+    }
+  }
+}

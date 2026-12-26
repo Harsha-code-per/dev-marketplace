@@ -1,0 +1,14 @@
+{
+  "name": "pdf-reader-mcp",
+  "description": "Evidence-first PDF MCP. Agent Document Twin with citeable page+bbox evidence.",
+  "license": "MIT",
+  "mcpServers": {
+    "pdf-reader-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@sylphx/pdf-reader-mcp@4.1.2"
+      ]
+    }
+  }
+}

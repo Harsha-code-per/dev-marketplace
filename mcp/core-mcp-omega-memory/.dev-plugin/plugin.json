@@ -1,0 +1,13 @@
+{
+  "name": "core-mcp-omega-memory",
+  "description": "Persistent memory for AI coding agents. #1 on LongMemEval. Local-first.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "core": {
+      "command": "uvx",
+      "args": [
+        "omega-memory==0.9.3"
+      ]
+    }
+  }
+}

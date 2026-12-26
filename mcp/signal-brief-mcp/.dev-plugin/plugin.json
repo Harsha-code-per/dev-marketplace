@@ -1,0 +1,11 @@
+{
+  "name": "signal-brief-mcp",
+  "description": "Free bilingual (CN/EN) 116-source finance & AI news, 45 live quotes & global stock technicals.",
+  "license": "MIT",
+  "mcpServers": {
+    "signal-brief": {
+      "type": "http",
+      "url": "https://signal-brief-mcp.signal-brief-ctang.workers.dev/mcp"
+    }
+  }
+}

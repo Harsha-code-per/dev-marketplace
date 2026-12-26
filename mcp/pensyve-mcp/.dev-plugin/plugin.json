@@ -1,0 +1,16 @@
+{
+  "name": "pensyve-mcp",
+  "description": "Local MCP server for persistent AI agent memory",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "pensyve": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/major7apps/pensyve-mcp:6.0.0"
+      ]
+    }
+  }
+}

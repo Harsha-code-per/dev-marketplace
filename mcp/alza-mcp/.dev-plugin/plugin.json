@@ -1,0 +1,14 @@
+{
+  "name": "alza-mcp",
+  "description": "Unofficial MCP server for Alza.cz: catalog search plus token-guarded account and checkout.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "alza-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "alza-mcp@0.5.0"
+      ]
+    }
+  }
+}

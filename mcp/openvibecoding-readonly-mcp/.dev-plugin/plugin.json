@@ -1,0 +1,13 @@
+{
+  "name": "openvibecoding-readonly-mcp",
+  "description": "Read-only MCP for OpenVibeCoding runs, workflows, proof, queue, replay, and incident reads.",
+  "license": "MIT",
+  "mcpServers": {
+    "openvibecoding-readonly": {
+      "command": "uvx",
+      "args": [
+        "openvibecoding-orchestrator==0.1.0a4"
+      ]
+    }
+  }
+}

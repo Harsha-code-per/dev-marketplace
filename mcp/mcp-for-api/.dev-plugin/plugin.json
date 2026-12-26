@@ -1,0 +1,13 @@
+{
+  "name": "mcp-for-api",
+  "description": "MCP (Model Context Protocol) server for Appwrite",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp-for-api": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-appwrite==0.2.8"
+      ]
+    }
+  }
+}

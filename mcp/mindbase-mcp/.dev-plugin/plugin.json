@@ -1,0 +1,14 @@
+{
+  "name": "mindbase-mcp",
+  "description": "LLM-maintained personal wiki: cross-references sources, flags contradictions. Local markdown.",
+  "license": "MIT",
+  "mcpServers": {
+    "mindbase": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mindbase-mcp@0.1.3"
+      ]
+    }
+  }
+}

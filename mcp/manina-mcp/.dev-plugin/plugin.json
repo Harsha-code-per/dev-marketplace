@@ -1,0 +1,14 @@
+{
+  "name": "manina-mcp",
+  "description": "Test apps and web pages on a real iPhone or Android phone. Read the screen, tap, type and swipe.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "manina": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "manina@0.2.52"
+      ]
+    }
+  }
+}

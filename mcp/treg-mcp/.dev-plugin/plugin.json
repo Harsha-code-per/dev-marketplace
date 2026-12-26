@@ -1,0 +1,11 @@
+{
+  "name": "treg-mcp",
+  "description": "Live data for AI agents. Search the catalog, read the price, call the tool; keys stay server-side.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "treg": {
+      "type": "http",
+      "url": "https://treg.to/mcp/"
+    }
+  }
+}

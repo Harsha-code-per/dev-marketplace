@@ -1,7 +1,7 @@
 {
   "name": "bibverify-mcp",
   "description": "Verify and repair BibTeX references with DOI-first MCP tools.",
-  "license": "MIT",
+  "license": "NOASSERTION",
   "mcpServers": {
     "bibverify": {
       "command": "uvx",

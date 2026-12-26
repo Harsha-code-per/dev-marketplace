@@ -1,0 +1,14 @@
+{
+  "name": "mcp-ts-template",
+  "description": "TypeScript template for building MCP servers with declarative tooling, observability, and auth.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mcp-ts-template": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-ts-template@3.0.9"
+      ]
+    }
+  }
+}

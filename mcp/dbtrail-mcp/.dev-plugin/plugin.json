@@ -1,0 +1,11 @@
+{
+  "name": "dbtrail-mcp",
+  "description": "MySQL change tracking with instant row-level recovery and forensic attribution for compliance.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "dbtrail": {
+      "type": "http",
+      "url": "https://api.dbtrail.com/mcp"
+    }
+  }
+}

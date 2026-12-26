@@ -1,0 +1,14 @@
+{
+  "name": "mcp-butterbase-ai",
+  "description": "Butterbase MCP server — manage your backend: schemas, auth, functions, storage, RAG, deploys.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@butterbase/mcp@1.0.0"
+      ]
+    }
+  }
+}

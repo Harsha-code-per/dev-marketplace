@@ -1,0 +1,13 @@
+{
+  "name": "pfc-mcp",
+  "description": "Give AI agents full access to ITASCA PFC - documentation, simulation, and plot capture.",
+  "license": "MIT",
+  "mcpServers": {
+    "pfc": {
+      "command": "uvx",
+      "args": [
+        "pfc-mcp==0.2.5"
+      ]
+    }
+  }
+}

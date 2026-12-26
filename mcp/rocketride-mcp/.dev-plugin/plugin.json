@@ -1,0 +1,11 @@
+{
+  "name": "rocketride-mcp",
+  "description": "Open source AI meta-harness with an enterprise-grade C++ runtime. Build and run pipelines over MCP.",
+  "license": "MIT",
+  "mcpServers": {
+    "rocketride": {
+      "type": "http",
+      "url": "https://api.rocketride.ai/mcp"
+    }
+  }
+}

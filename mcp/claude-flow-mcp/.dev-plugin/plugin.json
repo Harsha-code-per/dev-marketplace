@@ -1,0 +1,14 @@
+{
+  "name": "claude-flow-mcp",
+  "description": "AI orchestration with hive-mind swarms, neural networks, and 87 MCP tools for enterprise dev.",
+  "license": "MIT",
+  "mcpServers": {
+    "claude-flow": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "claude-flow@2.0.0-alpha.107"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "claude-code-explorer-mcp",
+  "description": "Explore the Claude Code CLI source — browse tools, commands, search code, and more.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "claude-code-explorer-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "claude-code-explorer-mcp@1.1.0"
+      ]
+    }
+  }
+}

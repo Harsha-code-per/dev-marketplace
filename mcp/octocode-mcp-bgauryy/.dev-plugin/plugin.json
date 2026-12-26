@@ -1,0 +1,14 @@
+{
+  "name": "octocode-mcp-bgauryy",
+  "description": "AI code research platform. Search, analyze, and extract insights from any GitHub repository.",
+  "license": "MIT",
+  "mcpServers": {
+    "octocode-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "octocode-mcp@7.0.9"
+      ]
+    }
+  }
+}

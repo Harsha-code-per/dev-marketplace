@@ -1,0 +1,14 @@
+{
+  "name": "viberaven-mcp",
+  "description": "Run trusted local Postgres history, replay and scoped business checks with VibeRaven MCP.",
+  "license": "MIT",
+  "mcpServers": {
+    "viberaven": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@viberaven/mcp@2.0.0"
+      ]
+    }
+  }
+}

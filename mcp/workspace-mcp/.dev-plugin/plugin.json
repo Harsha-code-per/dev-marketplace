@@ -1,0 +1,13 @@
+{
+  "name": "workspace-mcp",
+  "description": "Google Workspace MCP server for Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Tasks, Chat.",
+  "license": "MIT",
+  "mcpServers": {
+    "workspace-mcp": {
+      "command": "uvx",
+      "args": [
+        "workspace-mcp==2.11.0"
+      ]
+    }
+  }
+}

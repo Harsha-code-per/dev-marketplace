@@ -1,0 +1,14 @@
+{
+  "name": "artifact-site-mcp",
+  "description": "One place for every AI agent's pages and docs: versioned links to share, search and update.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "artifact-site": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@artifact-site/cli@0.6.0"
+      ]
+    }
+  }
+}

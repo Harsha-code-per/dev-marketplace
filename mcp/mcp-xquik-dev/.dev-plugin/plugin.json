@@ -1,0 +1,11 @@
+{
+  "name": "mcp-xquik-dev",
+  "description": "Get X data from the cheapest X (Twitter) data API for tweets, profiles, followers, replies & trends.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://xquik.com/mcp"
+    }
+  }
+}
