@@ -389,7 +389,7 @@ async function main() {
       const from = pluginSource(plugin.source, repo.full, manifest.metadata?.pluginRoot)
       if (!from) continue
       const where = repoOf(from)?.toLowerCase()
-      const own = home.get(where ?? "") ?? (where && source ? undefined : repo)
+      const own = home.get(where ?? "") ?? (source && where && where !== repo.full.toLowerCase() ? undefined : repo)
       if (!own) continue // Its repo was deleted or made private, so it can't be installed any more.
       const fields = Object.fromEntries(ENTRY_FIELDS.flatMap((key) => (plugin[key] === undefined ? [] : [[key, plugin[key]]])))
       add({
