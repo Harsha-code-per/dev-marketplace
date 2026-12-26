@@ -163,9 +163,9 @@ async function repos(names: string[], withFiles: boolean) {
       await fetchBatch(batch.slice(half))
       return undefined
     })
-    for (const value of Object.values(data?.data ?? {}) as any[]) {
+    for (const [key, value] of Object.entries(data?.data ?? {}) as [string, any][]) {
       if (!value) continue
-      out.set(value.nameWithOwner.toLowerCase(), {
+      const repo: Repo = {
         full: value.nameWithOwner,
         stars: value.stargazerCount,
         license: value.licenseInfo?.spdxId ?? undefined,
@@ -175,7 +175,10 @@ async function repos(names: string[], withFiles: boolean) {
         marketplace: value.mk?.text ?? value.mk2?.text,
         skillsDir: (value.skills?.entries ?? []).some((entry: { type: string }) => entry.type === "tree"),
         rootSkill: Boolean(value.root?.id),
-      })
+      }
+      out.set(repo.full.toLowerCase(), repo)
+      // A renamed repo answers under its new name; a lookup still asks for the old one.
+      if (!withFiles) out.set(batch[Number(key.slice(1))]!.toLowerCase(), repo)
     }
   }
 }
@@ -366,6 +369,8 @@ async function main() {
     return plugins.flatMap((plugin) => repoOf(plugin.source) ?? [])
   })
   const home = await repos(elsewhere, false)
+  const lost = elsewhere.filter((name) => !home.has(name.toLowerCase())).length
+  if (lost > elsewhere.length / 4) throw new Error(`GitHub found only ${elsewhere.length - lost} of ${elsewhere.length} plugin repos`)
   const place = (repo: Repo) => always.get(repo.full.toLowerCase())?.index ?? Infinity
   for (const repo of [...withFiles.values()].sort((a, b) => place(a) - place(b) || b.stars - a.stars)) {
     if (!repo.marketplace) continue
@@ -383,7 +388,9 @@ async function main() {
       if (!listed(repo, id)) continue
       const from = pluginSource(plugin.source, repo.full, manifest.metadata?.pluginRoot)
       if (!from) continue
-      const own = home.get(repoOf(from)?.toLowerCase() ?? "") ?? repo
+      const where = repoOf(from)?.toLowerCase()
+      const own = home.get(where ?? "") ?? (where && source ? undefined : repo)
+      if (!own) continue // Its repo was deleted or made private, so it can't be installed any more.
       const fields = Object.fromEntries(ENTRY_FIELDS.flatMap((key) => (plugin[key] === undefined ? [] : [[key, plugin[key]]])))
       add({
         ...fields,
