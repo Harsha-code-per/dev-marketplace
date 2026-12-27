@@ -1,0 +1,11 @@
+{
+  "name": "isitchristmas-mcp",
+  "description": "Is it Christmas?",
+  "license": "MIT",
+  "mcpServers": {
+    "isitchristmas": {
+      "type": "http",
+      "url": "https://isitchristmas.com/mcp"
+    }
+  }
+}

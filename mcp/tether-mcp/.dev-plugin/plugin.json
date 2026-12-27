@@ -1,0 +1,14 @@
+{
+  "name": "tether-mcp",
+  "description": "The all-in-one device app: iOS simulators, Android emulators and real devices for coding agents.",
+  "license": "GPL-3.0",
+  "mcpServers": {
+    "tether": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@tether-cli/tether@0.8.0"
+      ]
+    }
+  }
+}

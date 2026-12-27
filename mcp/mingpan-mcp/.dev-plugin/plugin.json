@@ -1,0 +1,14 @@
+{
+  "name": "mingpan-mcp",
+  "description": "Deterministic Chinese metaphysics charts and calendar calculations for AI assistants.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "mingpan": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mingpan@0.1.10"
+      ]
+    }
+  }
+}

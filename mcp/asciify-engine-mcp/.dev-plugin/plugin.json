@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "asciify-engine@5.7.1"
+        "asciify-engine@5.9.5"
       ]
     }
   }

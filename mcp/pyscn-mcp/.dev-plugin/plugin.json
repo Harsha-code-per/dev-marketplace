@@ -6,7 +6,7 @@
     "pyscn": {
       "command": "uvx",
       "args": [
-        "pyscn-mcp==1.34.0"
+        "pyscn-mcp==1.35.0"
       ]
     }
   }

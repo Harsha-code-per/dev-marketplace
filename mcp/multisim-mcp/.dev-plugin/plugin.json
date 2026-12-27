@@ -6,7 +6,7 @@
     "multisim-mcp": {
       "command": "uvx",
       "args": [
-        "multisim-mcp==1.3.3"
+        "multisim-mcp==1.3.4"
       ]
     }
   }

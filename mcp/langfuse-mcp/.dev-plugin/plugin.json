@@ -6,7 +6,7 @@
     "langfuse-mcp": {
       "command": "uvx",
       "args": [
-        "langfuse-mcp==0.15.0"
+        "langfuse-mcp==0.16.0"
       ]
     }
   }

@@ -6,7 +6,7 @@
     "coscribe-mcp": {
       "command": "uvx",
       "args": [
-        "coscribe-mcp==0.2.0"
+        "coscribe-mcp==0.2.1"
       ]
     }
   }

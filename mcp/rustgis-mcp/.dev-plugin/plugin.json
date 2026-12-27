@@ -6,7 +6,7 @@
     "rustgis": {
       "command": "uvx",
       "args": [
-        "rustgis-mcp==0.12.0"
+        "rustgis-mcp==0.13.0"
       ]
     }
   }

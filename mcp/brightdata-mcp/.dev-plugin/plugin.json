@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@brightdata/mcp@5.2.0"
+        "@brightdata/mcp@5.3.0"
       ]
     }
   }

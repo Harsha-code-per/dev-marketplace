@@ -6,7 +6,7 @@
     "biomcp": {
       "command": "uvx",
       "args": [
-        "biomcp-cli==1.0.2"
+        "biomcp-cli==1.0.3"
       ]
     }
   }

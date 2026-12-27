@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "relic@0.16.0"
+        "relic@0.19.0"
       ]
     }
   }

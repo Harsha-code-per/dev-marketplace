@@ -6,7 +6,7 @@
     "dataranger": {
       "command": "uvx",
       "args": [
-        "dataranger==0.9.10"
+        "dataranger==0.10.0"
       ]
     }
   }

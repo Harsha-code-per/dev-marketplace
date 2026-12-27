@@ -6,7 +6,7 @@
     "skills": {
       "command": "uvx",
       "args": [
-        "openclips-core==0.17.1"
+        "openclips-core==0.21.0"
       ]
     }
   }

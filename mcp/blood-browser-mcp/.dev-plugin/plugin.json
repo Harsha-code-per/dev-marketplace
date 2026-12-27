@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@context-dot-dev/blood-browser@0.1.1"
+        "@context-dot-dev/blood-browser@0.1.10"
       ]
     }
   }

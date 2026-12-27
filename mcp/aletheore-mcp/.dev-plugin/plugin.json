@@ -1,0 +1,13 @@
+{
+  "name": "aletheore-mcp",
+  "description": "Query a local repository's dependency graph, symbols, ownership, and change impact from an agent.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "aletheore": {
+      "command": "uvx",
+      "args": [
+        "aletheore==0.20.0"
+      ]
+    }
+  }
+}

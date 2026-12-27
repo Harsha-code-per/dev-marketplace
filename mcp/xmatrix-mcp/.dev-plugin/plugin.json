@@ -1,7 +1,7 @@
 {
   "name": "xmatrix-mcp",
   "description": "Your xMatrix team's pages and channels, where people and their AI agents work together.",
-  "license": "NOASSERTION",
+  "license": "Apache-2.0",
   "mcpServers": {
     "xmatrix": {
       "type": "http",

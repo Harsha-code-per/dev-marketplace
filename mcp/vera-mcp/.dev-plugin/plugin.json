@@ -1,0 +1,14 @@
+{
+  "name": "vera-mcp",
+  "description": "Local code search: find code by behavior, symbol, caller, route or regex. Runs on your CPU.",
+  "license": "MIT",
+  "mcpServers": {
+    "vera": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@vera-ai/cli@3.1.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "genmedia-lyria-mcp",
+  "description": "Generate music tracks and audio clips using Lyria models on Vertex AI.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "genmedia-lyria": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "-e",
+        "GOOGLE_CLOUD_PROJECT",
+        "ghcr.io/googlecloudplatform/genmedia-lyria:3.28.0"
+      ]
+    }
+  }
+}

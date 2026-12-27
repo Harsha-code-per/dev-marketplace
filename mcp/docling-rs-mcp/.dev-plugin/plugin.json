@@ -6,7 +6,7 @@
     "docling-rs": {
       "command": "uvx",
       "args": [
-        "docling-rs-mcp==2.117.3"
+        "docling-rs-mcp==2.127.0"
       ]
     }
   }

@@ -1,0 +1,16 @@
+{
+  "name": "toolport-mcp",
+  "description": "Check every coding agent for plaintext secrets and MCP drift. Local MCP gateway and desktop app.",
+  "license": "MIT",
+  "mcpServers": {
+    "toolport": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/btsouth/toolport-gateway:v2.5.0"
+      ]
+    }
+  }
+}

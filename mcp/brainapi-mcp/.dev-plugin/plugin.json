@@ -1,0 +1,11 @@
+{
+  "name": "brainapi-mcp",
+  "description": "Search, preview and ask any live public brain through one BrainAPI connection.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "brainapi": {
+      "type": "http",
+      "url": "https://brainapi.lumen-labs.ai/api/hub/mcp"
+    }
+  }
+}

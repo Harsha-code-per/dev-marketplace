@@ -1,0 +1,14 @@
+{
+  "name": "weflow-cli-mcp",
+  "description": "本地优先的微信数据工具：聊天记录查询导出、公众号日报与个人知识库（CLI + MCP）。",
+  "license": "MIT",
+  "mcpServers": {
+    "weflow-cli": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "weflow-cli@1.39.0"
+      ]
+    }
+  }
+}
