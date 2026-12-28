@@ -6,7 +6,7 @@
     "swarmcns": {
       "command": "uvx",
       "args": [
-        "swarmcns==2.12.0"
+        "swarmcns==2.14.0"
       ]
     }
   }

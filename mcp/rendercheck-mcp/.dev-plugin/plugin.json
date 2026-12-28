@@ -1,13 +1,13 @@
 {
   "name": "rendercheck-mcp",
   "description": "Offline OCR text checks and AI-metadata provenance reads for images, with original-vs-copy diff.",
-  "license": "NOASSERTION",
+  "license": "MIT",
   "mcpServers": {
     "rendercheck": {
       "command": "npx",
       "args": [
         "-y",
-        "@rendercheck/sdk@0.8.0"
+        "@rendercheck/sdk@0.9.1"
       ]
     }
   }

@@ -1,0 +1,14 @@
+{
+  "name": "phone-cli-mcp",
+  "description": "Control real iOS 27+ iPhones without Xcode and Androids locally or on Lusor Cloud via stdio MCP.",
+  "license": "MIT",
+  "mcpServers": {
+    "phone-cli": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "phone-cli@0.6.0"
+      ]
+    }
+  }
+}

@@ -1,11 +1,14 @@
 {
   "name": "ampup-memory-mcp",
-  "description": "Team memory for coding agents: advice learned from past runs, and what your team said and decided.",
+  "description": "Shared memory for coding agents: one local entry with no account, or hosted for a team.",
   "license": "Apache-2.0",
   "mcpServers": {
     "ampup-memory": {
-      "type": "http",
-      "url": "https://memory-api.ampup.ai/mcp"
+      "command": "npx",
+      "args": [
+        "-y",
+        "ampup-memory@0.3.39"
+      ]
     }
   }
 }

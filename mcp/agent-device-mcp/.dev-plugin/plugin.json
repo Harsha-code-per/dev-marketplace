@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "agent-device@0.22.17"
+        "agent-device@0.22.20"
       ]
     }
   }

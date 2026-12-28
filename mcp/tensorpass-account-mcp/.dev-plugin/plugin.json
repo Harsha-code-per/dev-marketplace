@@ -1,0 +1,11 @@
+{
+  "name": "tensorpass-account-mcp",
+  "description": "Manage the AI Connect site keys and domain proofs of a TensorPass account after an OAuth sign in.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "tensorpass-account": {
+      "type": "http",
+      "url": "https://plan.tensorpass.app/mcp"
+    }
+  }
+}

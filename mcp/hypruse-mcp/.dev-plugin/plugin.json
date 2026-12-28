@@ -6,7 +6,7 @@
     "hypruse": {
       "command": "uvx",
       "args": [
-        "hypruse==0.17.0"
+        "hypruse==0.17.1"
       ]
     }
   }

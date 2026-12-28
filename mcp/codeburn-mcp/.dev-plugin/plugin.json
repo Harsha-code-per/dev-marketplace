@@ -1,13 +1,13 @@
 {
   "name": "codeburn-mcp",
-  "description": "AI coding spend, tokens and plan quotas across Claude Code, Codex, Cursor and 40+ more tools",
+  "description": "AI coding spend, tokens and plan quotas across Claude Code, Codex, Grok Build and 37 more tools",
   "license": "MIT",
   "mcpServers": {
     "codeburn": {
       "command": "npx",
       "args": [
         "-y",
-        "codeburn@0.9.28"
+        "codeburn@0.10.1"
       ]
     }
   }

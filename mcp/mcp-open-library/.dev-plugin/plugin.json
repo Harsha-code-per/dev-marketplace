@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mcp-open-library@2.0.0"
+        "mcp-open-library@2.1.0"
       ]
     }
   }

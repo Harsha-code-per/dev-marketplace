@@ -1,0 +1,14 @@
+{
+  "name": "postman-flow-mcp",
+  "description": "HTTP + SQL E2E API testing for agents with Git-native YAML flows and SQLite/MySQL/Postgres checks.",
+  "license": "MIT",
+  "mcpServers": {
+    "postman-flow": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "postman-flow-mcp@0.1.8"
+      ]
+    }
+  }
+}
