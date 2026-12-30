@@ -1,0 +1,13 @@
+{
+  "name": "legacy2mcp",
+  "description": "Analyze a codebase, or wrap SOAP, databases and REST APIs, as safe audit-logged MCP servers",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "legacy2mcp": {
+      "command": "uvx",
+      "args": [
+        "legacy2mcp==0.16.0"
+      ]
+    }
+  }
+}

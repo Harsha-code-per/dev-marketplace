@@ -6,7 +6,7 @@
     "ha-mcp": {
       "command": "uvx",
       "args": [
-        "ha-mcp==10.0.0"
+        "ha-mcp==10.0.1"
       ]
     }
   }

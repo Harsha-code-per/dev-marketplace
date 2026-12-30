@@ -1,0 +1,13 @@
+{
+  "name": "music-mcp",
+  "description": "Render notes, noise, auditory stimuli, songs and sonified data as sound files, and measure them.",
+  "license": "MIT",
+  "mcpServers": {
+    "music": {
+      "command": "uvx",
+      "args": [
+        "music==2.6.0"
+      ]
+    }
+  }
+}

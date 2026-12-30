@@ -1,0 +1,14 @@
+{
+  "name": "tapekeep-mcp",
+  "description": "Search your AI coding sessions from Claude Code, Codex, Cursor and more in an archive you host.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "tapekeep": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@agentoss/tapekeep@1.0.7"
+      ]
+    }
+  }
+}

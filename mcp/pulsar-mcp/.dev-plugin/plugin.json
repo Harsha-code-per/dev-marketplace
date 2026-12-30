@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "pulsar@2.8.1"
+        "pulsar@2.11.0"
       ]
     }
   }

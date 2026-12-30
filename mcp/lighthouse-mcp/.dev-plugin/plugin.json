@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "lighthouse-mcp@0.1.9"
+        "lighthouse-mcp@0.1.25"
       ]
     }
   }

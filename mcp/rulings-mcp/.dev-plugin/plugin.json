@@ -1,0 +1,14 @@
+{
+  "name": "rulings-mcp",
+  "description": "Search and record your decisions in a Git ledger, so coding agents stop asking twice.",
+  "license": "MIT",
+  "mcpServers": {
+    "rulings": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "rulings@0.4.0"
+      ]
+    }
+  }
+}

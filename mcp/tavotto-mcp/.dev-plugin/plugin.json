@@ -6,7 +6,7 @@
     "tavotto": {
       "command": "uvx",
       "args": [
-        "tavotto==1.0.3"
+        "tavotto==1.1.1"
       ]
     }
   }

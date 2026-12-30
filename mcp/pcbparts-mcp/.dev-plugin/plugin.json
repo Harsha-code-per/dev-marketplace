@@ -1,0 +1,11 @@
+{
+  "name": "pcbparts-mcp",
+  "description": "Electronic parts for PCB design: search, live stock and prices at JLCPCB, Mouser and DigiKey",
+  "license": "MIT",
+  "mcpServers": {
+    "pcbparts": {
+      "type": "http",
+      "url": "https://pcbparts.dev/mcp"
+    }
+  }
+}

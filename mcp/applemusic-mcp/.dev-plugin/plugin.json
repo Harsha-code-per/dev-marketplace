@@ -6,7 +6,7 @@
     "applemusic-mcp": {
       "command": "uvx",
       "args": [
-        "applemusic-mcp==0.25.1"
+        "applemusic-mcp==0.26.0"
       ]
     }
   }

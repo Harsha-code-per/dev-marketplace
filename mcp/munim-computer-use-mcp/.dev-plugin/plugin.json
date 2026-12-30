@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "munim-computer-use@0.20.3"
+        "munim-computer-use@0.21.0"
       ]
     }
   }

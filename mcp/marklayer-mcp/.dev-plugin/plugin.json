@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "marklayer-mcp@0.8.0"
+        "marklayer-mcp@0.9.0"
       ]
     }
   }

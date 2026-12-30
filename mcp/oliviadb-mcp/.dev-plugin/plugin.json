@@ -1,0 +1,16 @@
+{
+  "name": "oliviadb-mcp",
+  "description": "Next-generation database for the agentic enterprise: agent memory, shared state and task leases.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "oliviadb-mcp": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/oliviadb/oliviadb-mcp:0.7.1"
+      ]
+    }
+  }
+}

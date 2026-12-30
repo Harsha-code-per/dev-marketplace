@@ -1,0 +1,14 @@
+{
+  "name": "agent-comms-mcp",
+  "description": "Cross-harness communication mesh for LLM agents — rooms, DMs, presence, and visibility over TCP",
+  "license": "MIT",
+  "mcpServers": {
+    "agent-comms": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "agent-comms@12.0.0"
+      ]
+    }
+  }
+}

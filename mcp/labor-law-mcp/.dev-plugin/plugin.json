@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "labor-law-mcp@0.3.1"
+        "labor-law-mcp@0.3.2"
       ]
     }
   }

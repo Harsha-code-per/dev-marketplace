@@ -6,7 +6,7 @@
     "repowise": {
       "command": "uvx",
       "args": [
-        "repowise==0.65.0"
+        "repowise==0.66.0"
       ]
     }
   }

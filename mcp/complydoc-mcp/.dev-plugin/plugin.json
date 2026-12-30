@@ -6,7 +6,7 @@
     "complydoc": {
       "command": "uvx",
       "args": [
-        "complydoc==0.8.11"
+        "complydoc==0.8.16"
       ]
     }
   }

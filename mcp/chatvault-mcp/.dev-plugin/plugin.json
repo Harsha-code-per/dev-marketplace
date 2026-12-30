@@ -1,0 +1,13 @@
+{
+  "name": "chatvault-mcp",
+  "description": "Search local Desktop Chat 4.x history, check unread conversations and prepare meeting briefs.",
+  "license": "GPL-3.0",
+  "mcpServers": {
+    "chatvault-mcp": {
+      "command": "uvx",
+      "args": [
+        "popcornnn-chatvault-mcp==0.13.0"
+      ]
+    }
+  }
+}

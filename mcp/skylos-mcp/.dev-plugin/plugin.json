@@ -6,7 +6,7 @@
     "skylos": {
       "command": "uvx",
       "args": [
-        "skylos==5.13.0"
+        "skylos==5.14.0"
       ]
     }
   }

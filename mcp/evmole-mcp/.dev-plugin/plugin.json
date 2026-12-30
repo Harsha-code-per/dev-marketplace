@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "evmole-mcp@0.10.2"
+        "evmole-mcp@0.10.3"
       ]
     }
   }

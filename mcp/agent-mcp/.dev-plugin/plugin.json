@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@taisly/agent@0.3.2"
+        "@taisly/agent@0.4.0"
       ]
     }
   }

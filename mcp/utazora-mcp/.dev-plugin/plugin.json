@@ -1,0 +1,16 @@
+{
+  "name": "utazora-mcp",
+  "description": "Share a local chat across 36 tools including Claude Code, Codex, Cursor and ChatGPT. Zero telemetry.",
+  "license": "MIT",
+  "mcpServers": {
+    "utazora": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/utazora/utazora:0.7.2"
+      ]
+    }
+  }
+}

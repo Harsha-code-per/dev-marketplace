@@ -6,7 +6,7 @@
     "mcp": {
       "command": "uvx",
       "args": [
-        "mcp-server-appwrite==3.2.1"
+        "mcp-server-appwrite==3.2.11"
       ]
     }
   }

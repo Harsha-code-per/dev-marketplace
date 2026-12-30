@@ -6,7 +6,7 @@
     "link": {
       "command": "uvx",
       "args": [
-        "link-mcp==6.1.0"
+        "link-mcp==7.0.0"
       ]
     }
   }

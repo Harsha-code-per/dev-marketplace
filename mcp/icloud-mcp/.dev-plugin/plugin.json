@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mcp-icloud@3.6.1"
+        "mcp-icloud@3.7.0"
       ]
     }
   }

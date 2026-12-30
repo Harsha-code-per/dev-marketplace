@@ -1,7 +1,7 @@
 {
   "name": "pretrain-index-mcp",
   "description": "Pre-training knowledge base, lite-graph & 25 frontier lab fleets: 360 specs, 1,480 edges & MCP.",
-  "license": "NOASSERTION",
+  "license": "MIT",
   "mcpServers": {
     "pretrain-index": {
       "type": "http",

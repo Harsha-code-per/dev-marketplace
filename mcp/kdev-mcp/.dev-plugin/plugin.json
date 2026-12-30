@@ -1,0 +1,14 @@
+{
+  "name": "kdev-mcp",
+  "description": "Know one mobile platform, build them all with AI, and stay in charge of the code.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "kdev": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@kongpingan/kdev@0.6.1"
+      ]
+    }
+  }
+}

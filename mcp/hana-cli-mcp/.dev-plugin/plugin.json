@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "hana-cli@4.202612.2"
+        "hana-cli@4.202612.3"
       ]
     }
   }

@@ -1,0 +1,14 @@
+{
+  "name": "dkg-mcp",
+  "description": "Shared memory for AI agents: a local knowledge graph agents write, share, query and verify.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "dkg": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@origintrail-official/dkg-mcp@10.2.8"
+      ]
+    }
+  }
+}

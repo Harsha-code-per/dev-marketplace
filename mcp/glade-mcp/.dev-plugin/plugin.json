@@ -6,7 +6,7 @@
     "glade-mcp": {
       "command": "uvx",
       "args": [
-        "gladekit-mcp==0.7.26"
+        "gladekit-mcp==0.7.27"
       ]
     }
   }

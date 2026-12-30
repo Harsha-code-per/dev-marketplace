@@ -1,6 +1,6 @@
 {
   "name": "ksail-mcp",
-  "description": "SDK for creating, managing, and operating Kubernetes clusters and workloads with ease.",
+  "description": "One CLI to create Kubernetes clusters on your laptop or in the cloud and deploy to them with GitOps.",
   "license": "NOASSERTION",
   "mcpServers": {
     "ksail": {
@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/devantler-tech/ksail:v7.225.101"
+        "ghcr.io/devantler-tech/ksail:v7.232.1"
       ]
     }
   }

@@ -1,0 +1,11 @@
+{
+  "name": "supoclip-mcp",
+  "description": "Turn long videos into captioned vertical clips for Shorts, Reels and TikTok.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "supoclip": {
+      "type": "http",
+      "url": "https://mcp.supoclip.com/mcp"
+    }
+  }
+}

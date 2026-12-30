@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@coolicons/mcp@5.6.0"
+        "@coolicons/mcp@5.7.0"
       ]
     }
   }

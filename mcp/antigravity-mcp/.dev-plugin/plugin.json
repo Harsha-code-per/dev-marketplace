@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@pymodel/antigravity-mcp@2.15.3"
+        "@pymodel/antigravity-mcp@2.16.0"
       ]
     }
   }

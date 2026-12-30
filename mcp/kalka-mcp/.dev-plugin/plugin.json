@@ -1,7 +1,7 @@
 {
   "name": "kalka-mcp",
   "description": "Lets AI agents edit designs in Kalka, the design app where every layer is real HTML and CSS.",
-  "license": "MIT",
+  "license": "MPL-2.0",
   "mcpServers": {
     "kalka": {
       "command": "npx",

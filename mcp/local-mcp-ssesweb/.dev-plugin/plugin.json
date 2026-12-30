@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "localmcp-cli@0.3.0"
+        "localmcp-cli@0.3.2"
       ]
     }
   }

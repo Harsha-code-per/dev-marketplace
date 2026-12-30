@@ -6,7 +6,7 @@
     "apive": {
       "command": "uvx",
       "args": [
-        "apive-mcp==0.8.0"
+        "apive-mcp==0.10.0"
       ]
     }
   }

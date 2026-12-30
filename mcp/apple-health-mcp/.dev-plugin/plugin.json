@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@neiltron/apple-health-mcp@1.4.5"
+        "@neiltron/apple-health-mcp@1.4.7"
       ]
     }
   }

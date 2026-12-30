@@ -1,0 +1,13 @@
+{
+  "name": "unifi-drive-mcp",
+  "description": "Read UniFi NAS storage, disk health and shared drives; manage SMB/NFS file services via MCP.",
+  "license": "MIT",
+  "mcpServers": {
+    "unifi-drive-mcp": {
+      "command": "uvx",
+      "args": [
+        "unifi-drive-mcp==0.7.1"
+      ]
+    }
+  }
+}

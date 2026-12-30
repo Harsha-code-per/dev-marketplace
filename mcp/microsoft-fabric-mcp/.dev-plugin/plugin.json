@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@microsoft/fabric-mcp@1.4.0"
+        "@microsoft/fabric-mcp@1.10.0"
       ]
     }
   }

@@ -1,13 +1,13 @@
 {
   "name": "deja-vu-mcp",
-  "description": "Local memory & session search across fifty-five coding agents: Claude Code, Codex, Cursor.",
+  "description": "Local memory & session search across fifty-seven coding agents: Claude Code, Codex, Cursor.",
   "license": "MIT",
   "mcpServers": {
     "deja-vu": {
       "command": "npx",
       "args": [
         "-y",
-        "@vshulcz/deja-vu@0.26.3"
+        "@vshulcz/deja-vu@0.27.0"
       ]
     }
   }

@@ -1,13 +1,13 @@
 {
   "name": "nowaikit-mcp",
-  "description": "The #1 ServiceNow MCP server and AI app. 500+ tools and 40 AI skills for Claude, Copilot and more.",
+  "description": "The #1 ServiceNow MCP server and AI app. 600+ tools and 40 AI skills for Claude, Copilot and more.",
   "license": "NOASSERTION",
   "mcpServers": {
     "nowaikit": {
       "command": "npx",
       "args": [
         "-y",
-        "nowaikit@5.6.0"
+        "nowaikit@5.9.0"
       ]
     }
   }

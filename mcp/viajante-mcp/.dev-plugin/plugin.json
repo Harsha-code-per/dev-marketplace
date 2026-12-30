@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@viajante/mcp@1.9.0"
+        "@viajante/mcp@1.10.1"
       ]
     }
   }

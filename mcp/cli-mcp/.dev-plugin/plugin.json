@@ -1,13 +1,13 @@
 {
   "name": "cli-mcp",
-  "description": "Search 5,200+ models and APIs, inspect prices and run tasks through SandBase MCP.",
+  "description": "Search 8,500+ models and APIs, inspect prices and run tasks through SandBase MCP.",
   "license": "Apache-2.0",
   "mcpServers": {
     "cli": {
       "command": "npx",
       "args": [
         "-y",
-        "@sandbaseai/cli@0.3.27"
+        "@sandbaseai/cli@0.3.45"
       ]
     }
   }

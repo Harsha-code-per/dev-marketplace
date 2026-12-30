@@ -1,12 +1,12 @@
 {
   "name": "orm-lens-mcp",
-  "description": "Django and SQLAlchemy static analysis: models, relations, migrations, Alembic, N+1.",
+  "description": "Static ORM schema analysis: Django, SQLAlchemy, Prisma, Rails, EF Core, JPA and more. No DB.",
   "license": "MIT",
   "mcpServers": {
     "orm-lens": {
       "command": "uvx",
       "args": [
-        "orm-lens==1.19.0"
+        "orm-lens==1.19.1"
       ]
     }
   }

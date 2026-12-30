@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "tax-law-mcp@0.8.1"
+        "tax-law-mcp@0.8.2"
       ]
     }
   }

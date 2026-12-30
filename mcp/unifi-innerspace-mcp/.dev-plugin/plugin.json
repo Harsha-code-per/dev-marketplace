@@ -1,0 +1,13 @@
+{
+  "name": "unifi-innerspace-mcp",
+  "description": "Read UniFi InnerSpace floor plans, walls and devices; edit layouts, preview first, via MCP.",
+  "license": "MIT",
+  "mcpServers": {
+    "unifi-innerspace-mcp": {
+      "command": "uvx",
+      "args": [
+        "unifi-innerspace-mcp==0.6.1"
+      ]
+    }
+  }
+}

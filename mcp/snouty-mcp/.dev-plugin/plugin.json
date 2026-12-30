@@ -1,0 +1,14 @@
+{
+  "name": "snouty-mcp",
+  "description": "Launch and triage Antithesis runs, run commands at a moment of a run, and search the docs",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "snouty": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "snouty@0.11.0"
+      ]
+    }
+  }
+}

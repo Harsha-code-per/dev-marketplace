@@ -1,0 +1,13 @@
+{
+  "name": "logic-boole-16-mcp",
+  "description": "Capture, decode and measure I2C, SPI, UART and clocks with a Logic Boole 16 USB logic analyzer.",
+  "license": "CERN-OHL-S-2.0",
+  "mcpServers": {
+    "logic-boole-16": {
+      "command": "uvx",
+      "args": [
+        "logicboole==1.5.1"
+      ]
+    }
+  }
+}

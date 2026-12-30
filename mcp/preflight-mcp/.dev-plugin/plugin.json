@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@newrelic/preflight@1.83.1"
+        "@newrelic/preflight@1.84.0"
       ]
     }
   }

@@ -4,8 +4,10 @@
   "license": "Apache-2.0",
   "mcpServers": {
     "everos": {
-      "type": "http",
-      "url": "https://everos-mcp.evermind.ai/mcp"
+      "command": "uvx",
+      "args": [
+        "everos-mcp==0.2.1"
+      ]
     }
   }
 }

@@ -1,0 +1,13 @@
+{
+  "name": "revit-model-mcp",
+  "description": "Revit MCP server. Agent install: https://sharafutdinovdi.github.io/revit-model-mcp/agent-install/",
+  "license": "MIT",
+  "mcpServers": {
+    "revit-model-mcp": {
+      "command": "uvx",
+      "args": [
+        "revit-model-mcp==3.2.0"
+      ]
+    }
+  }
+}

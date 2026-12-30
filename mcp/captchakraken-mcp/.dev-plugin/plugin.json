@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "captchakraken-mcp@0.2.0"
+        "captchakraken-mcp@0.2.1"
       ]
     }
   }

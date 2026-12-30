@@ -1,6 +1,6 @@
 {
   "name": "everyinfra-mcp",
-  "description": "176 platforms (1,820 structured endpoints), 9 video transcript APIs & 17 AI search tools. $0.56/1K.",
+  "description": "184 platforms (1,903 structured APIs), 9 video transcripts & 17 AI search tools. From $0.56/1K.",
   "license": "Apache-2.0",
   "mcpServers": {
     "everyinfra": {

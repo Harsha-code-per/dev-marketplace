@@ -6,7 +6,7 @@
     "hotato": {
       "command": "uvx",
       "args": [
-        "hotato-mcp==2.11.1"
+        "hotato-mcp==2.11.3"
       ]
     }
   }

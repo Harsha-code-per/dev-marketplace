@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mearl/mcp-server@3.14.1"
+        "@mearl/mcp-server@3.15.1"
       ]
     }
   }

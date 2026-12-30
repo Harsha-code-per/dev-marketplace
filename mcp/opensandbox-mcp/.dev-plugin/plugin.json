@@ -1,0 +1,13 @@
+{
+  "name": "opensandbox-mcp",
+  "description": "Create and manage OpenSandbox sandboxes, run commands and read or write files.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "opensandbox-mcp": {
+      "command": "uvx",
+      "args": [
+        "opensandbox-mcp==1.3.2"
+      ]
+    }
+  }
+}

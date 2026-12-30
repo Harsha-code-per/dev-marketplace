@@ -1,0 +1,14 @@
+{
+  "name": "outprinted-mcp",
+  "description": "Describe a part to your coding agent, and print it: 3D CAD, checks and slicing, as MCP tools.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "outprinted": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "outprinted@2026.12.14"
+      ]
+    }
+  }
+}

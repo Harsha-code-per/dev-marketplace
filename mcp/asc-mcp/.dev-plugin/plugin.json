@@ -1,13 +1,13 @@
 {
   "name": "asc-mcp",
-  "description": "App Store Connect, TestFlight & StoreKit 2. 790 tools in 14 profiles, narrow to 17.",
+  "description": "App Store Connect, TestFlight & StoreKit 2. 801 tools in 14 profiles, narrow to 17.",
   "license": "MIT",
   "mcpServers": {
     "asc-mcp": {
       "command": "npx",
       "args": [
         "-y",
-        "@erayendes/asc-mcp@3.6.3"
+        "@erayendes/asc-mcp@3.7.0"
       ]
     }
   }

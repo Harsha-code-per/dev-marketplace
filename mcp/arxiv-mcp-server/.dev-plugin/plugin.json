@@ -6,7 +6,7 @@
     "arxiv-mcp-server": {
       "command": "uvx",
       "args": [
-        "arxiv-mcp-server==0.8.3"
+        "arxiv-mcp-server==0.8.5"
       ]
     }
   }

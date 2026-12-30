@@ -1,0 +1,14 @@
+{
+  "name": "pixel-atlas-mcp",
+  "description": "Search 1.4M sprites in English or Chinese. Return PNGs, visual matches and sprite sheets.",
+  "license": "MPL-2.0",
+  "mcpServers": {
+    "pixel-atlas": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "pixel-atlas-mcp@0.1.0"
+      ]
+    }
+  }
+}

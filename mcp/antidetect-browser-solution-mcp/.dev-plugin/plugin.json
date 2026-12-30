@@ -1,0 +1,13 @@
+{
+  "name": "antidetect-browser-solution-mcp",
+  "description": "Browser profiles with their own proxy, cookies and device: start them, read pages, fill forms",
+  "license": "MIT",
+  "mcpServers": {
+    "antidetect-browser-solution": {
+      "command": "uvx",
+      "args": [
+        "antidetect==6.1.0"
+      ]
+    }
+  }
+}

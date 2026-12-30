@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@last9/mcp-server@0.27.0"
+        "@last9/mcp-server@0.28.0"
       ]
     }
   }

@@ -1,13 +1,13 @@
 {
   "name": "loki-mode-mcp",
-  "description": "Autonomous spec-to-product coding-agent CLI with an MCP server exposing 40 tools over stdio.",
+  "description": "Autonomous spec-to-product coding-agent CLI with an MCP server exposing 41 tools over stdio.",
   "license": "NOASSERTION",
   "mcpServers": {
     "loki-mode": {
       "command": "npx",
       "args": [
         "-y",
-        "loki-mode@13.103.1"
+        "loki-mode@13.121.1"
       ]
     }
   }

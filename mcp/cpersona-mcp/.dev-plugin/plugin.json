@@ -1,0 +1,13 @@
+{
+  "name": "cpersona-mcp",
+  "description": "Local memory for AI agents over MCP. One SQLite file; no generative model stores or recalls.",
+  "license": "MIT",
+  "mcpServers": {
+    "cpersona": {
+      "command": "uvx",
+      "args": [
+        "cpersona==2.6.19"
+      ]
+    }
+  }
+}
