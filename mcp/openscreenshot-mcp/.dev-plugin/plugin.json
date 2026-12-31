@@ -1,13 +1,13 @@
 {
   "name": "openscreenshot-mcp",
-  "description": "Capture website screenshots (viewport or full page) with local Chrome, or on OpenScreenShot Cloud.",
+  "description": "Capture website screenshots (viewport or full page) with local Chrome, or on OpenScreenShot API.",
   "license": "MIT",
   "mcpServers": {
     "openscreenshot": {
       "command": "npx",
       "args": [
         "-y",
-        "openscreenshot@3.0.1"
+        "openscreenshot@3.1.0"
       ]
     }
   }

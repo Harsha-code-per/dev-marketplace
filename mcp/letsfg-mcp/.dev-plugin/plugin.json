@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "letsfg-mcp@2026.5.77"
+        "letsfg-mcp@2026.5.80"
       ]
     }
   }

@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/devantler-tech/ksail:v7.232.1"
+        "ghcr.io/devantler-tech/ksail:v8.0.0"
       ]
     }
   }

@@ -6,7 +6,7 @@
     "praisonai": {
       "command": "uvx",
       "args": [
-        "praisonai==4.13.0"
+        "praisonai==4.14.0"
       ]
     }
   }

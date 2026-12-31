@@ -1,6 +1,6 @@
 {
   "name": "monoscope-mcp",
-  "description": "Search logs, traces and API payloads, query metrics and triage issues in Monoscope. OAuth sign-in.",
+  "description": "Search logs, traces, API payloads and issues in Monoscope Cloud or your own self-hosted instance.",
   "license": "AGPL-3.0",
   "mcpServers": {
     "monoscope": {

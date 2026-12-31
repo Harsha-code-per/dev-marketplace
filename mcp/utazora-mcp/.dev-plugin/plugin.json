@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/utazora/utazora:0.7.2"
+        "ghcr.io/utazora/utazora:0.7.3"
       ]
     }
   }

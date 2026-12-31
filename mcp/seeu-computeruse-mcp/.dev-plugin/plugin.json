@@ -1,0 +1,14 @@
+{
+  "name": "seeu-computeruse-mcp",
+  "description": "Background computer use on Mac, Windows and Linux. uvx / npx on Mac and Windows; Linux: see README.",
+  "license": "MIT",
+  "mcpServers": {
+    "seeu-computeruse": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "seeu-computeruse@2.1.1"
+      ]
+    }
+  }
+}

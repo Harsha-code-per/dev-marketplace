@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/l33tdawg/sage:11.26.10"
+        "ghcr.io/l33tdawg/sage:12.0.2"
       ]
     }
   }

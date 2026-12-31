@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@makemyclip/editor@0.7.7"
+        "@makemyclip/editor@0.8.0"
       ]
     }
   }

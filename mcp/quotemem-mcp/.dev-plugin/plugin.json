@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "quotemem@0.7.3"
+        "quotemem@0.8.2"
       ]
     }
   }

@@ -1,0 +1,11 @@
+{
+  "name": "firmkit-mcp",
+  "description": "Start and run a company from your AI: website, apps, own domain, email, Stripe payments, analytics.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "firmkit": {
+      "type": "http",
+      "url": "https://firmkit.cc/mcp"
+    }
+  }
+}

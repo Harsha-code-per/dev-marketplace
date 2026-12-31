@@ -6,7 +6,7 @@
     "usb-rea": {
       "command": "uvx",
       "args": [
-        "usb-rea==0.9.1"
+        "usb-rea==0.10.3"
       ]
     }
   }

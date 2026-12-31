@@ -6,7 +6,7 @@
     "pbi-doc-generator": {
       "command": "uvx",
       "args": [
-        "pbi-doc-generator==1.3.0"
+        "pbi-doc-generator==1.3.1"
       ]
     }
   }

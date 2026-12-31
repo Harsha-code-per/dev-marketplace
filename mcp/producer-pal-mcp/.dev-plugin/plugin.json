@@ -1,0 +1,14 @@
+{
+  "name": "producer-pal-mcp",
+  "description": "AI music production assistant for Ableton Live. Edit MIDI clips, tracks, scenes and arrangement.",
+  "license": "MIT",
+  "mcpServers": {
+    "producer-pal": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "producer-pal@2.7.0"
+      ]
+    }
+  }
+}

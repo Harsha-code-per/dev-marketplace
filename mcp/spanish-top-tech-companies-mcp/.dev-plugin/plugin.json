@@ -1,7 +1,7 @@
 {
   "name": "spanish-top-tech-companies-mcp",
   "description": "Find and apply to tech jobs in Spain or remote, with salaries if known. Ofertas de empleo y sueldos.",
-  "license": "MIT",
+  "license": "NOASSERTION",
   "mcpServers": {
     "spanish-top-tech-companies": {
       "type": "http",

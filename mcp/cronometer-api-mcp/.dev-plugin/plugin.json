@@ -6,7 +6,7 @@
     "cronometer-api-mcp": {
       "command": "uvx",
       "args": [
-        "cronometer-api-mcp==0.3.1"
+        "cronometer-api-mcp==0.4.1"
       ]
     }
   }

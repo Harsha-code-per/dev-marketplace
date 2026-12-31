@@ -1,0 +1,14 @@
+{
+  "name": "bexio-mcp-server",
+  "description": "Swiss accounting integration for Bexio. 351 tools: invoices, contacts, projects, account balances",
+  "license": "MIT",
+  "mcpServers": {
+    "bexio-mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@promptpartner/bexio-mcp-server@2.7.1"
+      ]
+    }
+  }
+}

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "weflow-cli@1.39.0"
+        "weflow-cli@1.40.2"
       ]
     }
   }

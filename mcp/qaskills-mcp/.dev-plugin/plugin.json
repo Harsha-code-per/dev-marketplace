@@ -1,0 +1,14 @@
+{
+  "name": "qaskills-mcp",
+  "description": "Search, inspect, and install 400+ QA testing skills from qaskills.sh into any MCP client.",
+  "license": "MIT",
+  "mcpServers": {
+    "qaskills": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@qaskills/mcp@0.1.2"
+      ]
+    }
+  }
+}

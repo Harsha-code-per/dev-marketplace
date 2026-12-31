@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@artymclabin/gmail-mcp@1.2.4"
+        "@artymclabin/gmail-mcp@1.3.0"
       ]
     }
   }

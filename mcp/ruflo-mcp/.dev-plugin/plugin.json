@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "ruflo@3.82.1"
+        "ruflo@3.88.11"
       ]
     }
   }

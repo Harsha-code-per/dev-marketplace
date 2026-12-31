@@ -6,7 +6,7 @@
     "legacy2mcp": {
       "command": "uvx",
       "args": [
-        "legacy2mcp==0.16.0"
+        "legacy2mcp==0.17.0"
       ]
     }
   }

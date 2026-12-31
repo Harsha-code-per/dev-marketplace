@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@browserstack/mcp-server@2.13.0"
+        "@browserstack/mcp-server@2.14.0"
       ]
     }
   }

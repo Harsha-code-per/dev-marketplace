@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@agentoss/tapekeep@1.0.7"
+        "@agentoss/tapekeep@1.1.0"
       ]
     }
   }

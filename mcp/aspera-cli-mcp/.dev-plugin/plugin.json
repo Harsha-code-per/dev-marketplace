@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "docker.io/martinlaurent/ascli:4.30.0"
+        "docker.io/martinlaurent/ascli:4.31.0"
       ]
     }
   }

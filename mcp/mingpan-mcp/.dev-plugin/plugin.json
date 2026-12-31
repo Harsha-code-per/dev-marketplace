@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "mingpan@0.1.10"
+        "mingpan@0.1.11"
       ]
     }
   }

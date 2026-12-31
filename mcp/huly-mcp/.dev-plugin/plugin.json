@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@firfi/huly-mcp@0.57.2"
+        "@firfi/huly-mcp@0.58.0"
       ]
     }
   }

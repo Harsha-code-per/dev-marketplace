@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "clearcote-mcp@0.3.2"
+        "clearcote-mcp@0.6.0"
       ]
     }
   }

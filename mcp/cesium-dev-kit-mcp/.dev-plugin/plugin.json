@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "cesium-dev-kit-mcp@0.7.1"
+        "cesium-dev-kit-mcp@0.8.0"
       ]
     }
   }

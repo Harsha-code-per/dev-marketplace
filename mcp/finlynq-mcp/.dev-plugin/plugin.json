@@ -1,0 +1,11 @@
+{
+  "name": "finlynq-mcp",
+  "description": "Personal finance tracker: ask about spending, budgets, net worth and investments. Bookkeeping only.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "finlynq": {
+      "type": "http",
+      "url": "https://finlynq.com/api/mcp"
+    }
+  }
+}

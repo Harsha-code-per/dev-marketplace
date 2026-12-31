@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@emilia-protocol/mcp-server@2.1.4"
+        "@emilia-protocol/mcp-server@2.2.0"
       ]
     }
   }

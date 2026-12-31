@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@origintrail-official/dkg-mcp@10.2.8"
+        "@origintrail-official/dkg-mcp@10.2.9"
       ]
     }
   }

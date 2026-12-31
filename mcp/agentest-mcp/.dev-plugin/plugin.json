@@ -1,0 +1,13 @@
+{
+  "name": "agentest-mcp",
+  "description": "Judge agent tool-call traces offline with deterministic checks. No LLM judge, no network.",
+  "license": "Apache-2.0",
+  "mcpServers": {
+    "agentest": {
+      "command": "uvx",
+      "args": [
+        "agentest-ai==3.11.0"
+      ]
+    }
+  }
+}
