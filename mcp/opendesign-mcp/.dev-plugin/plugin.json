@@ -1,0 +1,14 @@
+{
+  "name": "opendesign-mcp",
+  "description": "Find ready-made UI components for your agent to install: 200K from shadcn, 21st.dev and UIverse",
+  "license": "MIT",
+  "mcpServers": {
+    "opendesign-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mishafyi/opendesign-mcp@0.4.1"
+      ]
+    }
+  }
+}

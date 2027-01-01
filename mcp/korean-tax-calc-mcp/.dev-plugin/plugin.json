@@ -6,7 +6,7 @@
     "korean-tax-calc-mcp": {
       "command": "uvx",
       "args": [
-        "korean-tax-calc-mcp==1.12.3"
+        "korean-tax-calc-mcp==1.13.0"
       ]
     }
   }

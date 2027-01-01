@@ -1,0 +1,11 @@
+{
+  "name": "mcp-contextstream",
+  "description": "Persistent memory and cross-session learning for AI coding assistants (hosted remote MCP).",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp": {
+      "type": "http",
+      "url": "https://mcp.contextstream.io/mcp?default_context_mode=fast&src=registry"
+    }
+  }
+}

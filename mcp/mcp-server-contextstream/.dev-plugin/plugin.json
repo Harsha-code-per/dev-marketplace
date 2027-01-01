@@ -1,0 +1,14 @@
+{
+  "name": "mcp-server-contextstream",
+  "description": "The context platform for AI agents: code search, team decisions, and grounded project context.",
+  "license": "MIT",
+  "mcpServers": {
+    "mcp-server": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@contextstream/mcp-server@1.0.233"
+      ]
+    }
+  }
+}

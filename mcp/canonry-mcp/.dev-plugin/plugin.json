@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@canonry/canonry@7.205.1"
+        "@canonry/canonry@7.218.0"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "redditapis-mcp@0.23.0"
+        "redditapis-mcp@0.23.1"
       ]
     }
   }

@@ -6,7 +6,7 @@
     "music": {
       "command": "uvx",
       "args": [
-        "music==2.6.1"
+        "music==2.7.0"
       ]
     }
   }

@@ -1,0 +1,11 @@
+{
+  "name": "server-mcp",
+  "description": "Manage Google Business Profiles: reviews, posts, hours and rankings, with human approval.",
+  "license": "MIT",
+  "mcpServers": {
+    "server": {
+      "type": "http",
+      "url": "https://opengmb.synectus.com/mcp"
+    }
+  }
+}

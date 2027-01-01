@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "three-live@2.2.2"
+        "three-live@2.3.1"
       ]
     }
   }

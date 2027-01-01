@@ -1,0 +1,13 @@
+{
+  "name": "wazuh-mcp-server",
+  "description": "Wazuh SIEM for MCP clients: alerts, vulnerabilities, compliance and active response.",
+  "license": "MIT",
+  "mcpServers": {
+    "wazuh-mcp-server": {
+      "command": "uvx",
+      "args": [
+        "wazuh-mcp-server==5.4.0"
+      ]
+    }
+  }
+}

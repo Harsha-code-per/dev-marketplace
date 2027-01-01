@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "imap-mcp-server@2.4.0"
+        "imap-mcp-server@2.5.0"
       ]
     }
   }

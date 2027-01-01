@@ -1,0 +1,13 @@
+{
+  "name": "vncdotool-mcp",
+  "description": "See and drive any machine with a VNC server: screenshots, mouse, keyboard, replayable scripts.",
+  "license": "NOASSERTION",
+  "mcpServers": {
+    "vncdotool": {
+      "command": "uvx",
+      "args": [
+        "vncdotool==2.1.0"
+      ]
+    }
+  }
+}

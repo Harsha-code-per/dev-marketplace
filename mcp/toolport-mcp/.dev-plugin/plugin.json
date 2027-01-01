@@ -9,7 +9,7 @@
         "run",
         "-i",
         "--rm",
-        "ghcr.io/btsouth/toolport-gateway:v2.5.0"
+        "ghcr.io/btsouth/toolport-gateway:v2.5.1"
       ]
     }
   }

@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "openscreenshot@3.1.0"
+        "openscreenshot@3.1.1"
       ]
     }
   }

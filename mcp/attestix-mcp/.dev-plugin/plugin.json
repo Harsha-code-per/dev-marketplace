@@ -6,7 +6,7 @@
     "attestix": {
       "command": "uvx",
       "args": [
-        "attestix==0.6.1"
+        "attestix==0.7.0"
       ]
     }
   }

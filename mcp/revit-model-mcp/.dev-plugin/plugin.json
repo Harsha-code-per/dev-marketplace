@@ -6,7 +6,7 @@
     "revit-model-mcp": {
       "command": "uvx",
       "args": [
-        "revit-model-mcp==3.2.0"
+        "revit-model-mcp==4.0.0"
       ]
     }
   }

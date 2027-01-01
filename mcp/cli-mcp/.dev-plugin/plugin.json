@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@sandbaseai/cli@0.3.45"
+        "@sandbaseai/cli@0.3.48"
       ]
     }
   }

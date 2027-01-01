@@ -1,0 +1,14 @@
+{
+  "name": "xenkio-mcp",
+  "description": "Merge, split and mark PDFs, redact personal data and convert JSON, on your own computer",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "xenkio": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "xenkio@1.15.0"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "skrape-mcp",
+  "description": "Extract data from saved pages, replay browser actions and trace each field to its source.",
+  "license": "MIT",
+  "mcpServers": {
+    "skrape": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@skrapeit/cli@0.2.0"
+      ]
+    }
+  }
+}

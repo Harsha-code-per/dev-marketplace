@@ -6,7 +6,7 @@
     "unifi-drive-mcp": {
       "command": "uvx",
       "args": [
-        "unifi-drive-mcp==0.7.1"
+        "unifi-drive-mcp==0.8.0"
       ]
     }
   }

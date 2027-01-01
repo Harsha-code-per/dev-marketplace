@@ -1,13 +1,13 @@
 {
   "name": "agent-mcp",
-  "description": "Publish videos to TikTok, Reels, Shorts, X, and Facebook through Taisly.",
+  "description": "Publish videos to TikTok, Reels, Shorts, X, Facebook, Threads, and Telegram through Taisly.",
   "license": "MIT",
   "mcpServers": {
     "agent": {
       "command": "npx",
       "args": [
         "-y",
-        "@taisly/agent@0.4.6"
+        "@taisly/agent@0.4.7"
       ]
     }
   }

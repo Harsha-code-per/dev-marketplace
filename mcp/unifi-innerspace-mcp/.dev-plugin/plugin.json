@@ -6,7 +6,7 @@
     "unifi-innerspace-mcp": {
       "command": "uvx",
       "args": [
-        "unifi-innerspace-mcp==0.6.1"
+        "unifi-innerspace-mcp==0.7.0"
       ]
     }
   }

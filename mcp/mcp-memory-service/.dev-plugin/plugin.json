@@ -6,7 +6,7 @@
     "mcp-memory-service": {
       "command": "uvx",
       "args": [
-        "mcp-memory-service==14.2.0"
+        "mcp-memory-service==15.0.1"
       ]
     }
   }

@@ -1,0 +1,16 @@
+{
+  "name": "unithroat-mcp",
+  "description": "Zero-GPU offline 3D physical vocal tract MCP server: human speech, 6 voices, beatbox & 8 species.",
+  "license": "MIT",
+  "mcpServers": {
+    "unithroat": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/babysor/unithroat-mcp:2.0.2"
+      ]
+    }
+  }
+}

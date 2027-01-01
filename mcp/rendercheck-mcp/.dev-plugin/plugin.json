@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@rendercheck/sdk@0.9.4"
+        "@rendercheck/sdk@0.10.1"
       ]
     }
   }

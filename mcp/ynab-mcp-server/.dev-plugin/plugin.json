@@ -7,7 +7,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "ynab-mcp-server@0.13.3"
+        "ynab-mcp-server@0.13.4"
       ]
     }
   }

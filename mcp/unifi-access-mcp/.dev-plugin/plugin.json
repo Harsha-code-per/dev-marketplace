@@ -6,7 +6,7 @@
     "unifi-access-mcp": {
       "command": "uvx",
       "args": [
-        "unifi-access-mcp==0.16.1"
+        "unifi-access-mcp==0.17.0"
       ]
     }
   }

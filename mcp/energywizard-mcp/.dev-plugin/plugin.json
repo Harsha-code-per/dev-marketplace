@@ -1,0 +1,11 @@
+{
+  "name": "energywizard-mcp",
+  "description": "Your house energy, live: power, plan, history and health. Owner-approved, read-only by default.",
+  "license": "AGPL-3.0",
+  "mcpServers": {
+    "energywizard": {
+      "type": "http",
+      "url": "https://energywizzard.profitalgos.com/planner/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "universal-throat-mcp",
+  "description": "Zero-GPU offline 3D physical vocal tract MCP server: human speech, 6 voices, beatbox & 8 species.",
+  "license": "MIT",
+  "mcpServers": {
+    "universal-throat": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "ghcr.io/babysor/universal-throat-mcp:2.0.2"
+      ]
+    }
+  }
+}

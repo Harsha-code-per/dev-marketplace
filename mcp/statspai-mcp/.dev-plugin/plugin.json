@@ -6,7 +6,7 @@
     "statspai": {
       "command": "uvx",
       "args": [
-        "statspai==1.69.0"
+        "statspai==2.0.0"
       ]
     }
   }
